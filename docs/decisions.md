@@ -1,5 +1,77 @@
 # Decisions
 
+## Phase 13 final chapter and reproduction scope (2026-12-01, pending team review)
+
+- Shivam extended the earlier Phase 12 stopping point: "also do the last phase"
+  and requested a complete editable IEEE-style book chapter, a literature
+  comparison, labelled editable figures and at least three reviews.
+- Preserve the frozen native protocol and all completed outcomes. Use the
+  existing 960 native cases, the authorized 40-case ablation pilot and four
+  external cases; do not manufacture held-out or full-grid evidence.
+- Create a fresh Python 3.11.15 environment from the 62 recorded native package
+  versions and an isolated source copy. This is a same-laptop clean-room check,
+  not independent-machine reproduction of the model grid. The original plan's
+  clean-machine exit criterion remains open. Record that distinction explicitly.
+- Document generation uses python-docx, python-pptx, openpyxl and their supporting
+  libraries in the reproduction environment after scientific checks. The original
+  native and external scientific runtimes remain unchanged. Charts use native
+  Word chart objects and embedded spreadsheets; vector artwork is data-generated.
+- Numbered citations credit prior verification methods, models, benchmarks and
+  infrastructure. Novelty is limited to the controlled diagnostic protocol and
+  measured tradeoff; do not claim first selective verification, equal reliability,
+  monetary/energy savings or external generalization.
+- Consolidate the authorized final deliverables on shivam/final-complete while
+  retaining the historical Phase 8 release. Publish curated frozen bundles,
+  not the entire output folder. Human authors supply names and approve submission.
+
+## Phase10 scoped pilot and external runtime (2026-12-01,pending team review)
+
+- Shivam requested equal easy/difficult task coverage in both modes for a quicker
+  general idea rather than the whole ablation grid. Use the same T03/T05 and
+  T16/T18,seed7,five variants,both roles off/on sequentially:40 episodes.
+  Report it as an exploratory development pilot;the full300-case-per-mode
+  design and held-out evaluation remain unexecuted. Original baselines stay frozen.
+- Random control matches each frozen mode's expected D original-action selection
+  rate,not exact tokens. The complementary exact-K fixed-trace diagnostic measures
+  corruption coverage only. Neither warrants equal-budget interactive claims.
+- On2026-12-01 Shivam authorized necessary work through Phase12 and stopping there.
+  The current external benchmark requires Python3.12+,whereas costaware_env is3.11.
+  Shivam allowed a separate environment copied from the current one if needed.
+  Clone to costaware_tau312_env on D:,upgrade only that runtime,and record package
+  changes. Preserve costaware_env for native reproduction;do not silently migrate it.
+- Pin an official external benchmark release and report domain,task subset,
+  agent/user/verifier settings and score components. External domain adaptation
+  must be labelled separately from the frozen procurement protocol. No native
+  fault labels or oracle state may enter external agent/verifier prompts.
+- External readiness failures remain evidence,not fabricated task scores.
+  Native and external results are never pooled. Phase13 is outside this request.
+
+## Fixed model and mode comparison protocol v1 (2026-11-28, pending team review)
+
+- Shivam requested completing the recovery and implementation checks, collecting
+  fresh non-thinking and thinking Qwen baselines under equal resources, and then
+  keeping protocols/settings fixed for later checkpoint comparisons. His reason:
+  "freeze our protocol and settings after this We will not visit it again".
+- Freeze before collection: existing T01-T20 qualified-supplier tasks, A-D, fault
+  seeds7/12/23 at0.25, model seed7/temperature0,8192 context,4096 generated tokens
+  per agent/verifier request,30 original actions,600-second request timeout.
+  Both model roles share the mode. No aggregate token cap and no mid-run tuning.
+- The original Phase8 baseline retains its smaller output caps and remains intact.
+  New matched baselines each contain240 planned episodes, including all errors.
+- Recovery delivery was reviewed offline across548 saved episodes;280 concerns
+  reached the next captured agent invocation, with no delivery mismatch or hidden
+  truth leak found. Incorrect recovery decisions remain model outcomes. No
+  production prompt, task, policy, recovery or oracle change is justified by these checks.
+- Freeze resources, task data, policy thresholds, recovery and scoring for v1.
+  Later comparisons substitute checkpoint identifiers after tool/thinking
+  compatibility checks. Unsupported modes are unavailable, not simulated.
+  The known20-task benchmark is not held out; claims remain scoped accordingly.
+- No noninferiority margin is declared. Report paired task-cluster uncertainty,
+  task success and verifier/total resource costs without claiming equivalence
+  from an unresolved difference. Genuine future defects require explicit new
+  versions, never rewriting this frozen reference. Phase10 ablations remain
+  separately labelled variants and do not overwrite the A-D baselines.
+
 ## Primary Phase 8 rule and additional-seed validation (2026-11-22)
 
 - Shivam accepted retaining the original qualified supplier rule for the primary
