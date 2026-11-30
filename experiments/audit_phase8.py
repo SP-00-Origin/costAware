@@ -215,7 +215,7 @@ def frontiers(summary):
 
 
 def write_short_report(path, data):
-    text = ['# Phase 8 local Qwen baseline', '', f"Run {data['run_id']}.",
+    text = [f"# Phase {data['phase']} local Qwen collection", '', f"Run {data['run_id']}. Fault rate {data['fault_rate']}.",
             'Twenty synthetic procurement tasks, policies A–D, fault seeds 7, 12 and 23. Each policy ran 60 episodes.',
             '', '| Policy | Pass / 60 | Success (95% task-cluster interval) | Selected actions | Verifier calls | Tokens | Mean wall seconds |',
             '|---|---:|---|---:|---:|---:|---:|']
@@ -245,7 +245,7 @@ def write_short_report(path, data):
              'The chronological review lists every fault, selection, verdict, subsequent action and failed oracle requirement. '
              'Faults followed by failures are associations. An agent can miss a requirement despite an accurate reread or finish correctly after a corrupted receipt.',
              '', 'With the frozen generation sources, rebuild the audit from the repository root.', '',
-             '```powershell', f'python experiments/audit_phase8.py output/experiments/{data["run_id"]}/events.jsonl', '```']
+             '```powershell', f'python experiments/audit_phase8.py output/experiments/{data["run_id"]}/events.jsonl --config {data["config_path"]}', '```']
     path.write_text('\n'.join(text) + '\n', encoding='utf8')
 
 
@@ -283,10 +283,10 @@ def episode_ledger(ep, row):
     return '\n'.join(lines)
 
 
-def main(path):
+def main(path, config_path=None):
     header, episodes = read_run(path)
-    config = load_config(ROOT / 'experiments/configs/phase8_ollama_baseline.json')
-    require(config == header['config'], 'Configuration differs from the primary baseline')
+    config = load_config(config_path or ROOT / 'experiments/configs/phase8_ollama_baseline.json')
+    require(config == header['config'], 'Configuration differs from the selected configuration')
     tasks = config['tasks']
     expected = set(itertools.product(tasks, config['seeds'], config['policies']))
     actual = [(e['task_id'], e['seed'], e['policy']) for e in episodes]
@@ -334,7 +334,9 @@ def main(path):
                 verdict = s.get('verifier_verdict')
                 status = 'error' if s.get('verifier_error') else 'unchecked' if not verdict else 'warned' if verdict['suspicious'] else 'accepted'
                 counts[status] += 1
-    data = dict(run_id=header['run_id'], replayed_steps=sum(r['agent_actions'] + r['retries'] for r in rows),
+    data = dict(run_id=header['run_id'],phase=config['phase'],fault_rate=config['fault_rate'],
+                config_path=str((config_path or ROOT/'experiments/configs/phase8_ollama_baseline.json').resolve().relative_to(ROOT)).replace('\\','/'),
+                replayed_steps=sum(r['agent_actions'] + r['retries'] for r in rows),
                 negative_controls=sum(len(t.negatives) for t in snapshots.values()), metrics=metrics, paired=paired,
                 frontiers=frontiers(metrics), diagnostics=summary, fault_types=fault_types,
                 failure_counts=dict(Counter(label for row in rows if row['outcome']=='FAIL' for label in row['failed_conditions'])),
@@ -356,8 +358,9 @@ def main(path):
     export_rows = [{**r, 'oracle_failures': compact(r['oracle_failures']), 'trigger_reasons': compact(r['trigger_reasons'])} for r in rows]
     write_csv(path.with_name('episode_index.csv'), export_rows)
     ledger = [episode_ledger(e, r) for e, r in zip(episodes, rows)]
-    path.with_name('episode_review.md').write_text('# Phase 8 episode evidence\n\n' + '\n\n'.join(ledger), encoding='utf8')
-    write_short_report(path.with_name('phase8_report.md'), data)
+    path.with_name('episode_review.md').write_text(f"# Phase {config['phase']} episode evidence\n\n" + '\n\n'.join(ledger), encoding='utf8')
+    report_name = 'phase8_report.md' if config['phase']==8 else 'collection_report.md'
+    write_short_report(path.with_name(report_name), data)
     print(f"Audited {len(rows)} episodes, {data['replayed_steps']} tool events and {len(tasks)} reference controls.")
     for p in 'ABCD':
         print(p, summary[p]['passed'], '/', summary[p]['planned'], 'calls', summary[p]['verifier_calls'])
@@ -366,4 +369,6 @@ def main(path):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('log', type=Path)
-    main(parser.parse_args().log)
+    parser.add_argument('--config', type=Path, help='Expected 20-task A-D configuration; defaults to Phase 8 baseline')
+    args = parser.parse_args()
+    main(args.log, args.config)

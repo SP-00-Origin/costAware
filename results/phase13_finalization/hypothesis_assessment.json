@@ -1,0 +1,12 @@
+{
+  "source": "docs/Cost_Aware_Adaptive_Verification_Updated_Implementation_Plan.md section 1",
+  "registration": "Motivating hypotheses from the plan; not preregistered statistical tests or a retrospective noninferiority margin.",
+  "assessments": {
+    "H1": "Horizon/fault-exposure trend not isolated by fixed-rate known-task grid.",
+    "H2": "Descriptive Qwen thinking B-versus-A completion benefit with verification overhead; model dependent.",
+    "H3": "Qwen verifier-token saving demonstrated; observed close completion counts do not prove equivalent reliability. D-versus-C and D-versus-A show different cost-success tradeoffs.",
+    "H4": "Marginal trigger contributions unresolved in small overlapping-trigger pilot; confidence never activates in full-D pilot traces."
+  },
+  "outcomes_changed": false,
+  "new_inference": false
+}

@@ -11,6 +11,28 @@ This project asks: **can an agent select when to verify, approaching the reliabi
 of checking every action while using fewer verification resources?** Policy D is the
 proposed adaptive method. Its advantage must be measured, not assumed.
 
+## Current evidence and book chapter
+
+The consolidated editable chapter is [costAware Book Chapter](docs/costAware_Book_Chapter.docx).
+It includes the complete setup, metric definitions, 20 literature comparisons,
+46 references, 12 editable tables and five native Word charts with editable data.
+Separate vector artwork and reference metadata are in [docs/book_chapter](docs/book_chapter/).
+
+- [Native model and mode results](results/phase9/README.md): 960 audited Qwen/Nemotron episodes.
+- [Trigger pilot review](results/phase10_review_v1/review.md): 40 exploratory episodes; the full ablation grid was not run.
+- [External retail pilot](results/phase11_tau_retail_v1/phase11_report.md): four cases, with state and conversation-termination outcomes distinguished.
+- [Separate native/external comparison](results/phase12_native_external_v1/comparison.md): no pooled benchmark score.
+- [Final audit and reproduction](results/phase13_finalization/README.md): failure taxonomy, source-only checks, deterministic scripted reruns and chapter review records.
+
+Qwen thinking D used 59.3% fewer verifier tokens than B, with 51/60 versus 53/60
+passes. Equal reliability remains unproven. Held-out evaluation, the full trigger
+grid and independent-machine model replication remain outside the completed scope.
+
+Native experiments use `costaware_env`. The external benchmark uses the separately
+cloned `costaware_tau312_env` with Python 3.12 and `python -s`; the original environment
+was preserved. The external evidence ZIP is split into two Git-sized parts. Reassemble
+it with `python experiments/restore_external_archive.py results/phase11_tau_retail_v1 --output output/frozen_external_pilot.zip`.
+
 ## Experimental setup and policies
 
 The environment is a synthetic enterprise procurement simulator with vendors,
@@ -143,12 +165,13 @@ The original Section 10 Phase 7 harness gate passed on **2026-11-21**: 387 tests
 20 validated tasks, and a 16-episode scripted batch whose reports rebuild and whose
 actions replay exactly. This validates engineering, not live-model reliability.
 
-Phase 8 has pilot runs but no completed full research baseline. In the latest
-five-task local validation, every policy passed 4/5 tasks in both clean and faulted
-conditions. T18 failed even without injected faults; faulted T18/B also approached
-the configured 8192-token context capacity. Review those limitations before freezing
-a larger study. See [Phase 7 checks and Phase 8 startup](docs/PHASE7_CHECKS_AND_PHASE8_START.md)
-and [PROGRESS.md](PROGRESS.md).
+Phase 8's full baseline and replication are frozen in
+[the historical release](results/phase8_qwen_baseline/README.md). Later Phase 9
+profiles collected fresh non-thinking and thinking baselines with identical
+resource allowances; their results are linked above. The earlier
+[Phase 7 startup guide](docs/PHASE7_CHECKS_AND_PHASE8_START.md) records development
+checks rather than current collection status. Consult [PROGRESS.md](PROGRESS.md)
+for the completed work and remaining research limits.
 
 ## Documentation and folders
 
@@ -166,5 +189,6 @@ and [PROGRESS.md](PROGRESS.md).
 ## Team and contribution
 
 
-members. Read [repo_instructions.md](repo_instructions.md) before contributing.
-Never commit keys or generated run output. AI assistants never push; the user pushes.
+Read [repo_instructions.md](repo_instructions.md) before contributing. Keep keys,
+model weights and scratch output out of Git; share reviewed evidence through the
+curated `results/` bundles. AI assistants never push; the user pushes.

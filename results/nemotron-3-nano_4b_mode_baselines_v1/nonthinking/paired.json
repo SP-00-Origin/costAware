@@ -1,0 +1,32 @@
+{
+  "A": {
+    "pairs": 57,
+    "tasks": 19,
+    "success_delta": 0,
+    "success_delta_ci95": [
+      0,
+      0
+    ],
+    "calls_delta": -9.982456140350877
+  },
+  "C": {
+    "pairs": 60,
+    "tasks": 20,
+    "success_delta": 0,
+    "success_delta_ci95": [
+      0,
+      0
+    ],
+    "calls_delta": -5.616666666666666
+  },
+  "D": {
+    "pairs": 60,
+    "tasks": 20,
+    "success_delta": 0,
+    "success_delta_ci95": [
+      0,
+      0
+    ],
+    "calls_delta": -2.1666666666666665
+  }
+}

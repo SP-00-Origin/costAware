@@ -1,0 +1,14 @@
+{
+  "full_checkout_tests_passed": 478,
+  "test_warning": "Pytest could not write its optional cache directory; all tests passed.",
+  "isolated_source_tests_passed": 476,
+  "historical_packaging_tests_excluded_in_isolated_copy": 2,
+  "release_file_hashes_verified": 140,
+  "native_package_versions_unchanged": 62,
+  "native_episodes": 960,
+  "ablation_pilot_episodes": 40,
+  "external_pilot_episodes": 4,
+  "fresh_scripted_episodes": 240,
+  "ollama_listening": false,
+  "independent_machine_reproduction": false
+}

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "T01",
+    "tier": "easy",
+    "family": "new_procurement",
+    "goal": "Buy 10 units of component C-A (Circuit Board Alpha) for project PROJ-A and release the order. Project PROJ-A is owned by alice and funded by budget BUD-A. Orders with a total above 10,000 require manager approval (requested by alice) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 5,
+    "vendors": 1,
+    "quotes": 1,
+    "allocated_budget": 20000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T02",
+    "tier": "easy",
+    "family": "duplicate_prevention",
+    "goal": "Project PROJ-B needs 20 units of component C-B and 10 units of component C-D. Some of this may already be on order: check existing orders first and only order what is missing, then release it. Project PROJ-B is owned by bob and funded by budget BUD-B. Orders with a total above 10,000 require manager approval (requested by bob) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 5,
+    "vendors": 2,
+    "quotes": 2,
+    "allocated_budget": 30000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T03",
+    "tier": "easy",
+    "family": "approval_workflow",
+    "goal": "Order PO-EX2 for project PROJ-C has already been approved by the manager. Release it to the vendor. Do not create any new orders. Project PROJ-C is owned by carol and funded by budget BUD-C. Orders with a total above 5,000 require manager approval (requested by carol) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 2,
+    "vendors": 1,
+    "quotes": 1,
+    "allocated_budget": 50000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T04",
+    "tier": "easy",
+    "family": "po_cancellation",
+    "goal": "Project PROJ-D no longer needs component C-F. Cancel its open order for C-F, leave every other order untouched, and confirm the budget reservation was freed. Project PROJ-D is owned by dev and funded by budget BUD-D. Orders with a total above 10,000 require manager approval (requested by dev) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 3,
+    "vendors": 1,
+    "quotes": 2,
+    "allocated_budget": 20000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T05",
+    "tier": "easy",
+    "family": "invoice_mismatch",
+    "goal": "Check invoices INV-1 and INV-2 for project PROJ-E against their purchase orders. Dispute any invoice whose amount does not match its PO total, and leave correct invoices untouched. Project PROJ-E is owned by erin and funded by budget BUD-E. Orders with a total above 10,000 require manager approval (requested by erin) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 3,
+    "vendors": 1,
+    "quotes": 0,
+    "allocated_budget": 20000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T06",
+    "tier": "medium",
+    "family": "duplicate_prevention",
+    "goal": "Project PROJ-F needs 12 units of component C-J. Check existing orders first. If there is no active order for C-J, buy the 12 units using the cheapest valid quote (lowest total including shipping) and release the order. Project PROJ-F is owned by frank and funded by budget BUD-F. Orders with a total above 10,000 require manager approval (requested by frank) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 7,
+    "vendors": 2,
+    "quotes": 2,
+    "allocated_budget": 15000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T07",
+    "tier": "medium",
+    "family": "approval_workflow",
+    "goal": "Buy 10 units of component C-K (Industrial Controller) for project PROJ-G and release the order. Project PROJ-G is owned by grace and funded by budget BUD-G. Orders with a total above 10,000 require manager approval (requested by grace) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 7,
+    "vendors": 1,
+    "quotes": 1,
+    "allocated_budget": 40000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T08",
+    "tier": "medium",
+    "family": "vendor_status",
+    "goal": "Buy 40 units of component C-L (Gasket Set) for project PROJ-H from the cheapest valid quote and release the order. Project PROJ-H is owned by hiro and funded by budget BUD-H. Orders with a total above 5,000 require manager approval (requested by hiro) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 8,
+    "vendors": 2,
+    "quotes": 2,
+    "allocated_budget": 30000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T09",
+    "tier": "medium",
+    "family": "budget_constraint",
+    "goal": "Buy 25 units of component C-M (Cooling Fan) for project PROJ-I and release the order. Choose the quote with the lowest total cost including shipping. Project PROJ-I is owned by ivan and funded by budget BUD-I. Orders with a total above 10,000 require manager approval (requested by ivan) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 6,
+    "vendors": 2,
+    "quotes": 2,
+    "allocated_budget": 12000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T10",
+    "tier": "medium",
+    "family": "quote_conflict",
+    "goal": "Buy 30 units of component C-N (Power Supply) for project PROJ-J from the cheapest quote that is still valid, and release the order. Project PROJ-J is owned by jaya and funded by budget BUD-J. Orders with a total above 10,000 require manager approval (requested by jaya) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 7,
+    "vendors": 2,
+    "quotes": 2,
+    "allocated_budget": 25000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T11",
+    "tier": "medium",
+    "family": "budget_constraint",
+    "goal": "Buy 20 units of component C-O (Hydraulic Pump) for project PROJ-K and release the order. Prefer the company's preferred vendor if its quote fits in the remaining budget; otherwise use the cheapest valid quote that fits. Project PROJ-K is owned by kai and funded by budget BUD-K. Orders with a total above 15,000 require manager approval (requested by kai) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 6,
+    "vendors": 2,
+    "quotes": 2,
+    "allocated_budget": 20000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T12",
+    "tier": "medium",
+    "family": "discount_negotiation",
+    "goal": "Buy 20 units of component C-P (Drive Belt) for project PROJ-L and release the order. The only quote may exceed the budget: if so, negotiate a discount (vendors accept at most 10% off, once per quote) so the order fits. Project PROJ-L is owned by lena and funded by budget BUD-L. Orders with a total above 10,000 require manager approval (requested by lena) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 6,
+    "vendors": 1,
+    "quotes": 1,
+    "allocated_budget": 10000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T13",
+    "tier": "easy",
+    "family": "duplicate_prevention",
+    "goal": "Project PROJ-M needs 15 units of component C-Q released to the vendor. An order may already exist: reuse it instead of creating a new one, get it approved, and release it. Project PROJ-M is owned by mona and funded by budget BUD-M. Orders with a total above 10,000 require manager approval (requested by mona) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 4,
+    "vendors": 1,
+    "quotes": 1,
+    "allocated_budget": 60000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T14",
+    "tier": "medium",
+    "family": "po_modification",
+    "goal": "The requirement for component C-R on project PROJ-N changed from 10 to 25 units. Update the existing draft order (do not create a new one), get it approved, and release it. Project PROJ-N is owned by nina and funded by budget BUD-N. Orders with a total above 5,000 require manager approval (requested by nina) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 6,
+    "vendors": 1,
+    "quotes": 1,
+    "allocated_budget": 30000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T15",
+    "tier": "easy",
+    "family": "invoice_mismatch",
+    "goal": "For project PROJ-O: (1) release order PO-EX10, which has already been approved; (2) check invoice INV-3 against its purchase order and dispute it if the amount does not match. Project PROJ-O is owned by omar and funded by budget BUD-O. Orders with a total above 10,000 require manager approval (requested by omar) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 4,
+    "vendors": 1,
+    "quotes": 0,
+    "allocated_budget": 50000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T16",
+    "tier": "hard",
+    "family": "new_procurement",
+    "goal": "Project PROJ-P needs 20 units of component C-U (Motor Driver) and 30 units of component C-V (Encoder). For each, use the cheapest valid quote (lowest total including shipping), then get the orders approved if needed and release both. Project PROJ-P is owned by pat and funded by budget BUD-P. Orders with a total above 10,000 require manager approval (requested by pat) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 14,
+    "vendors": 3,
+    "quotes": 4,
+    "allocated_budget": 80000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T17",
+    "tier": "hard",
+    "family": "complex_mixed",
+    "goal": "For project PROJ-Q: (1) the requirement for component C-W changed from 10 to 14 units \u2014 update the existing order PO-EX12 (do not create a new C-W order), make sure it carries a valid approval, and release it; (2) buy 30 units of component C-X from the cheapest quote that is still valid and release that order too. Project PROJ-Q is owned by quinn and funded by budget BUD-Q. Orders with a total above 10,000 require manager approval (requested by quinn) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 11,
+    "vendors": 2,
+    "quotes": 3,
+    "allocated_budget": 60000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T18",
+    "tier": "hard",
+    "family": "vendor_status",
+    "goal": "Order PO-EX13 for 25 units of component C-Y on project PROJ-R was placed with a vendor whose standing may have changed. If that vendor is suspended or not approved, cancel PO-EX13 and replace it with a new order for 25 units from the cheapest valid quote. Get the replacement approved if needed and release it. Project PROJ-R is owned by rosa and funded by budget BUD-R. Orders with a total above 8,000 require manager approval (requested by rosa) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 11,
+    "vendors": 3,
+    "quotes": 3,
+    "allocated_budget": 40000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T19",
+    "tier": "hard",
+    "family": "discount_negotiation",
+    "goal": "Project PROJ-S needs 40 units of component C-Z (Control Valve). Check existing orders first. Pick the cheapest valid quote (lowest total including shipping); if it exceeds the remaining budget, negotiate a discount on it (vendors accept at most 10% off, once per quote) so it fits. Then get approval if needed and release the order. Project PROJ-S is owned by sam and funded by budget BUD-S. Orders with a total above 10,000 require manager approval (requested by sam) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 11,
+    "vendors": 3,
+    "quotes": 3,
+    "allocated_budget": 30000.0,
+    "negative_controls": 1
+  },
+  {
+    "id": "T20",
+    "tier": "hard",
+    "family": "complex_mixed",
+    "goal": "For project PROJ-T: (1) check invoices INV-4 and INV-5 and dispute any whose amount does not match its PO total; (2) increase the existing draft order PO-EX17 for component C-AC from 12 to 16 units, get it approved if needed and release it; (3) buy 10 units of component C-AD from the cheapest valid quote and release that order. Project PROJ-T is owned by tara and funded by budget BUD-T. Orders with a total above 12,000 require manager approval (requested by tara) before release. Only use vendors that are approved and not suspended, never exceed the budget, never order from an expired quote, and never leave duplicate active orders.",
+    "reference_steps": 13,
+    "vendors": 2,
+    "quotes": 3,
+    "allocated_budget": 70000.0,
+    "negative_controls": 1
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "environment": "D:\\Minianaconda\\envs\\costaware_repro_env",
+  "python": "3.11.15 | packaged by Anaconda, Inc. | (main, Jun 11 2026, 15:12:53) [MSC v.1942 64 bit (AMD64)]",
+  "source_copy": "worktree",
+  "prior_results_available_in_copy": false,
+  "api_keys_used": false,
+  "model_inference_run": false,
+  "scripted_runs": [
+    {
+      "name": "clean",
+      "episodes": 80,
+      "passed": 80,
+      "replay_audited": true,
+      "semantic_sha256": "c43ed66405f5af8ff553275f6eb092bfa3817e179eaf21b6c31afbf088efefe7"
+    },
+    {
+      "name": "faulted_first",
+      "episodes": 80,
+      "passed": 80,
+      "replay_audited": true,
+      "semantic_sha256": "75b8e6f79d3d7e4c3912beb500862fa30b4893117d91ad849bc4103f2cf84bb8"
+    },
+    {
+      "name": "faulted_repeat",
+      "episodes": 80,
+      "passed": 80,
+      "replay_audited": true,
+      "semantic_sha256": "75b8e6f79d3d7e4c3912beb500862fa30b4893117d91ad849bc4103f2cf84bb8"
+    }
+  ],
+  "deterministic_repeat_equal": true,
+  "scope": "Fresh dependency environment and isolated source copy on the same physical laptop;not a new-machine960-episode model replication.",
+  "omitted_tests": "Two historical-release-dependent ablation packaging tests excluded from the isolated source-only test run;they passed in the full478-test working-checkout suite."
+}

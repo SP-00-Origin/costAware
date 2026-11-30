@@ -1,0 +1,79 @@
+{
+  "protocol_id": "model_comparison_v1",
+  "status": "frozen_before_collection",
+  "authorized_by": "Shivam",
+  "date": "2026-11-28",
+  "purpose": "Measure task success and verification resource tradeoffs for policies A-D across checkpoints and thinking modes under fixed resources.",
+  "benchmark": {
+    "task_ids": ["T01", "T02", "T03", "T04", "T05", "T06", "T07", "T08", "T09", "T10", "T11", "T12", "T13", "T14", "T15", "T16", "T17", "T18", "T19", "T20"],
+    "task_file": "tasks/tasks.jsonl",
+    "vendor_rule": "qualified",
+    "scope": "The existing20-task synthetic procurement benchmark. These tasks have been examined during development and are not held out. Claims must remain scoped accordingly.",
+    "policies": ["A", "B", "C", "D"],
+    "fault_seeds": [7, 12, 23],
+    "fault_probability": 0.25,
+    "episodes_per_checkpoint_per_mode": 240,
+    "episodes_per_policy_per_mode": 60
+  },
+  "inference": {
+    "provider": "ollama",
+    "context_length": 8192,
+    "agent_max_generated_tokens_per_request": 4096,
+    "verifier_max_generated_tokens_per_request": 4096,
+    "max_original_agent_actions_per_episode": 30,
+    "request_timeout_seconds": 600,
+    "model_seed": 7,
+    "temperature": 0.0,
+    "aggregate_token_cap": null,
+    "modes": {
+      "nonthinking": {"agent_thinking": false, "verifier_thinking": false},
+      "thinking": {"agent_thinking": true, "verifier_thinking": true}
+    },
+    "reasoning_tokens": "Provider-reported generated tokens include reasoning. Input and generated tokens are kept separately for each role. This study does not infer a separate thinking-token count from visible answer length.",
+    "native_defaults": "Explicit settings above are fixed. Save the model definition, native template/defaults and backend version. Checkpoint-specific native defaults and tokenization are part of the recorded model deployment, not assumed identical across families.",
+    "policy_A": "No verifier calls. The mode label describes its acting model; there is no separate verifier condition for A."
+  },
+  "execution": {
+    "checkpoint": "qwen3:8b for the first paired collection",
+    "checkpoint_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "mode_order": ["nonthinking", "thinking"],
+    "episode_order": "Task ID, then trial seed7/12/23, then policyA/B/C/D. Disclose this fixed order rather than claiming randomized execution.",
+    "concurrency": "One model request at a time and one local checkpoint loaded. Unload between collections and after completion.",
+    "hardware": "Record available CPU/GPU, model memory placement, backend version and runtime metadata. Latency can depend on execution order, caching, temperature and host activity.",
+    "randomness": "Fault seed aligns comparable tool/argument/occurrence draws, not identical fault exposure after trajectories diverge. Fixed generation seed and temperature0 do not guarantee bit-identical responses.",
+    "configuration_guards": "Verify protocol/config/source/dataset hashes before collection and after completion. Record model identity before inference. Do not tune prompts, policies, task rules, recovery or budgets during collection."
+  },
+  "recovery": {
+    "selected_read": "At most one automatic reread of the same tool and arguments after suspicion, followed by verification of that reread.",
+    "selected_write": "No automatic write repeat. Deliver the observed evidence and concern to the agent, including advice to inspect write effects. Correction remains an agent decision.",
+    "persistent_error": "Request replanning rather than unchanged retries of invalid arguments or persistent tool errors.",
+    "verifier_failure": "Record the error, treat the check as unresolved and replan. Do not count it as an accepted verdict.",
+    "agent_truncation": "One existing retry if a length-limited response has no tool call; if repeated, retain the terminal TruncatedResponse outcome and both request costs.",
+    "information_boundary": "Agent and verifier receive observations only. Injection labels, true simulator records, reference solutions and oracle requirements/results remain evaluation-only."
+  },
+  "evaluation": {
+    "oracle": "Existing deterministic final-state oracle, including supplier standing, budgets, valid quotes, duplicate active orders and task-specific requirements. Neither finish nor verifier acceptance has oracle authority.",
+    "success_denominator": "All60 planned episodes per policy/mode. Runtime errors remain in this denominator; report ordinary FAIL and ERROR separately.",
+    "primary_measures": ["Oracle task success", "Verifier input plus generated tokens per planned episode"],
+    "other_measures": ["Agent input/generated tokens", "Total tokens", "Elapsed and verifier time", "Selected actions", "Actual verifier calls including rechecks", "Retries and replan requests", "Trigger precision/recall", "Verifier confusion counts/rates", "Fault exposure", "Runtime/verifier errors", "Generation-limit stops", "Context warnings", "Final-state failure requirements"],
+    "cost_claim": "Report actual calls, tokens and time separately. No measured local energy or monetary cost is available. A lower-cost failure is not successful efficiency.",
+    "comparisons": "D versus B and D versus C within each checkpoint/mode; paired thinking versus nonthinking within a checkpoint; compare these tradeoffs across checkpoints. Keep all outcomes and strata visible.",
+    "uncertainty": "Task-cluster bootstrap with2000 resamples, resampling seed0, retaining all three trials and compared policies/modes within each sampled task. Report paired differences and95% percentile intervals.",
+    "reliability_claim": "No noninferiority margin is declared and no automatic equivalence claim is permitted. Similar observed success or an interval including zero is not proof of equivalence. Report the measured tradeoff and uncertainty.",
+    "verifier_rates": "Offline corruption labels define detection counts only among valid checked verdicts; selected original actions define trigger rates. Selection misses, verifier false negatives and downstream task failures remain separate.",
+    "conditional_fault_rates": "Fault recovery and propagation dashboard labels are conditional pass/fail rates among exposed completed episodes, not causal repair/propagation estimates."
+  },
+  "validation_and_retention": {
+    "before_collection": "Offline suite, reference/negative/empty controls and captured recovery-delivery review must pass. No unresolved confirmed implementation defect may be hidden as a model error.",
+    "after_collection": "Audit the full planned grid, replay executed tools/faults, recompute oracle and routing, reconcile usage/counters, verify hashes and preserve dashboards, raw telemetry and failure reviews.",
+    "errors": "Retain first completed outcomes including errors. Do not rerun failures for replacement or drop unfavourable cases. Unknown failed-request usage is not interpreted as zero actual cost.",
+    "administrative_interruptions": "Preserve partial logs and request telemetry, label collection incomplete and document any continuation separately. Do not present an interrupted grid as complete.",
+    "freeze": "This version is not retuned after results. A genuine future defect or unavailable model capability requires explicit disclosure and a separately versioned study, never silent edits to this protocol or its archived results."
+  },
+  "future_checkpoints": {
+    "allowed_substitution": "Only checkpoint identifiers and their recorded native deployment metadata change for a model comparison under this protocol. Both acting and verifying roles use the same checkpoint within a collection.",
+    "readiness": "Pilot structured tool use, finish behaviour, verifier JSON and native thinking controls before the full grid. Unsupported thinking is unavailable, not simulated or labelled as supported.",
+    "no_automatic_download": "Selection and download of the two additional models are deferred until the Qwen paired baselines are reviewed."
+  },
+  "phase_boundary": "The current model comparison retains this benchmark, resource envelope, recovery and scoring. Phase10 trigger ablations remain separately labelled experimental variants using these fixed reference settings; they do not overwrite the A-D baselines."
+}

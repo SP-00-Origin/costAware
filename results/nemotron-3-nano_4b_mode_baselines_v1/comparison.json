@@ -1,0 +1,146 @@
+{
+  "protocol_sha256": "4e5e643b3d7035fcabef1216c72812a53226961c670325b8001b4c6919013a59",
+  "study": "D:\\costAware\\output\\qwen_mode_baselines_v1_e1e339f4ccb749d486a1a33b7e934d2a",
+  "run_ids": {
+    "nonthinking": "f92def94541a4542b08e8b521a33517b",
+    "thinking": "b0426acbc8494502a4c35c99eb7642bb"
+  },
+  "paired_thinking_minus_nonthinking": {
+    "A": {
+      "success": {
+        "estimate": 0.15,
+        "ci95": [
+          0.03333333333333333,
+          0.2833333333333333
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "total_tokens": {
+        "estimate": -25833.85,
+        "ci95": [
+          -40435.86541666666,
+          -10379.26541666667
+        ]
+      },
+      "seconds": {
+        "estimate": 31.7305,
+        "ci95": [
+          13.620205416666671,
+          54.07554874999999
+        ]
+      }
+    },
+    "B": {
+      "success": {
+        "estimate": 0.23333333333333334,
+        "ci95": [
+          0.1,
+          0.38333333333333336
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": -2350.85,
+        "ci95": [
+          -7193.672916666666,
+          2615.100833333321
+        ]
+      },
+      "total_tokens": {
+        "estimate": -11952.216666666667,
+        "ci95": [
+          -30516.040833333333,
+          4854.154583333324
+        ]
+      },
+      "seconds": {
+        "estimate": 60.01744999999999,
+        "ci95": [
+          35.03834875000002,
+          87.29006208333332
+        ]
+      }
+    },
+    "C": {
+      "success": {
+        "estimate": 0.16666666666666666,
+        "ci95": [
+          0.05,
+          0.31666666666666665
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 134.45,
+        "ci95": [
+          -2352.599166666667,
+          2399.8029166666643
+        ]
+      },
+      "total_tokens": {
+        "estimate": -9165.433333333332,
+        "ci95": [
+          -28893.630833333333,
+          8278.242499999993
+        ]
+      },
+      "seconds": {
+        "estimate": 56.34305000000001,
+        "ci95": [
+          34.58797916666667,
+          79.74525458333333
+        ]
+      }
+    },
+    "D": {
+      "success": {
+        "estimate": 0.2,
+        "ci95": [
+          0.0829166666666667,
+          0.35
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": -4140.6,
+        "ci95": [
+          -8727.906666666668,
+          -51.512083333333635
+        ]
+      },
+      "total_tokens": {
+        "estimate": -19242.083333333332,
+        "ci95": [
+          -41996.05583333333,
+          -90.46541666667177
+        ]
+      },
+      "seconds": {
+        "estimate": 42.238099999999996,
+        "ci95": [
+          22.294842083333336,
+          65.6603216666667
+        ]
+      }
+    }
+  },
+  "telemetry": {
+    "nonthinking": {
+      "finished_requests": 3725,
+      "request_errors": 3,
+      "length_stops": 0,
+      "near_context_requests": 97,
+      "repeated_administrative_attempts": []
+    },
+    "thinking": {
+      "finished_requests": 2405,
+      "request_errors": 0,
+      "length_stops": 89,
+      "near_context_requests": 105,
+      "repeated_administrative_attempts": []
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "categories": [
+    "D",
+    "No risk",
+    "No schema",
+    "No confidence",
+    "Random"
+  ],
+  "series": {
+    "nonthinking": [
+      2,
+      2,
+      3,
+      2,
+      2
+    ],
+    "thinking": [
+      3,
+      3,
+      4,
+      3,
+      3
+    ]
+  },
+  "ylabel": "Passed episodes out of four"
+}

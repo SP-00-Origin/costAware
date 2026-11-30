@@ -1,0 +1,30 @@
+[
+  {
+    "model": "qwen3:8b",
+    "mode": "nonthinking",
+    "run": "ce653999e8b44536b782ab391943e688",
+    "planned": 240,
+    "log_sha256": "8facf9b58425a1266418d8b80347938957a800117fab02d600e39da83cf1aa31"
+  },
+  {
+    "model": "qwen3:8b",
+    "mode": "thinking",
+    "run": "bdf7b8cb0d0f4f8e893f6b2285a4f9e9",
+    "planned": 240,
+    "log_sha256": "882cb2f33944f5aff2a97f872fdbe27ea8b3361ae1a99f8319c31d83ceaa5ce5"
+  },
+  {
+    "model": "nemotron-3-nano:4b",
+    "mode": "nonthinking",
+    "run": "f92def94541a4542b08e8b521a33517b",
+    "planned": 240,
+    "log_sha256": "e7406c5d02123d6d401cc6653453159b8e905d1cdedd612e46ac54291472a154"
+  },
+  {
+    "model": "nemotron-3-nano:4b",
+    "mode": "thinking",
+    "run": "b0426acbc8494502a4c35c99eb7642bb",
+    "planned": 240,
+    "log_sha256": "9e228af5cbf20ec98dd0bdeeb9fb7e877513bd6fb44e2ea77c051967edcf8d23"
+  }
+]

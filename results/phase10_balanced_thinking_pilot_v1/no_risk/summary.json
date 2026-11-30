@@ -1,0 +1,60 @@
+{
+  "D": {
+    "planned": 4,
+    "completed": 4,
+    "passed": 3,
+    "errors": 0,
+    "incomplete": 0,
+    "completion_rate": 1.0,
+    "success_rate": 0.75,
+    "faulted_completed": 3,
+    "fault_recovery_rate": 0.6666666666666666,
+    "error_propagation_rate": 0.3333333333333333,
+    "selection_rate": 0.2631578947368421,
+    "verifier_calls_per_action": 0.3684210526315789,
+    "recovery_calls_per_action": 0.10526315789473684,
+    "verifier_errors": 0,
+    "verifier_error_rate": 0.0,
+    "diagnostics": {
+      "selected_actions": 10,
+      "faulted_actions": 7,
+      "selected_faulted_actions": 7,
+      "triggers": {
+        "schema_fail": 10
+      },
+      "trigger_precision": 0.7,
+      "trigger_recall": 1.0,
+      "verdict_counts": {
+        "tp": 7,
+        "fn": 0,
+        "fp": 3,
+        "tn": 4
+      },
+      "verifier_true_positive_rate": 1.0,
+      "verifier_false_negative_rate": 0.0,
+      "verifier_false_positive_rate": 0.42857142857142855,
+      "corrupted_checks": 7,
+      "uncorrupted_checks": 7,
+      "uncorrupted_tool_error_warnings": 3,
+      "underlying_tool_errors": 3,
+      "invalid_argument_calls": 1
+    },
+    "agent_claimed_done": 4,
+    "agent_gave_up": 0,
+    "near_context_calls": 0,
+    "steps": 38,
+    "verify_triggered": 10,
+    "verifier_calls": 14,
+    "recovery_attempts": 4,
+    "verifier_latency_ms": 171885.62900000002,
+    "wall_time_s": 934.256,
+    "agent_usage": {
+      "input_tokens": 139258,
+      "output_tokens": 31202
+    },
+    "verifier_usage": {
+      "input_tokens": 17639,
+      "output_tokens": 7246
+    }
+  }
+}

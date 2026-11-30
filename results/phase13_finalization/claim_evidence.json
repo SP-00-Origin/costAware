@@ -1,0 +1,79 @@
+[
+  {
+    "claim": "Qwen thinking D uses 59.3% fewer verifier tokens and 30.7% fewer total tokens than B.",
+    "evidence": [
+      "results/qwen_mode_baselines_v1/thinking/summary.json",
+      "results/phase9/policy_pair_comparisons.json"
+    ],
+    "limit": "Measured role token workload on this deployment; not money or energy."
+  },
+  {
+    "claim": "Qwen thinking D passes 51/60 versus B 53/60; equality remains unproven.",
+    "evidence": [
+      "results/phase9/policy_pair_comparisons.json",
+      "results/phase9/claim_support.md"
+    ],
+    "limit": "Task-cluster 95% success-difference interval [-11.7,+6.7] percentage points; no noninferiority margin."
+  },
+  {
+    "claim": "Qwen thinking D passes 51/60 versus periodic C 42/60.",
+    "evidence": [
+      "results/phase9/policy_pair_comparisons.json"
+    ],
+    "limit": "Nominal +15.0pp interval [3.3,26.7]; about 0.5% more total tokens; known tasks, unadjusted multiple comparisons."
+  },
+  {
+    "claim": "Native results depend on the deployed checkpoint and joint thinking profile.",
+    "evidence": [
+      "results/phase12_native_external_v1/two_track_results.json",
+      "results/phase9/README.md"
+    ],
+    "limit": "Two unequal quantized deployments, not an isolated model-family ranking or separate role-thinking effect."
+  },
+  {
+    "claim": "Correct verifier concerns may be followed by unsuccessful agent recovery.",
+    "evidence": [
+      "results/phase10_review_v1/review.md"
+    ],
+    "limit": "Detailed T16/T18 exploratory traces; removing schema does not establish general superiority."
+  },
+  {
+    "claim": "The pilot cannot establish the confidence trigger contribution.",
+    "evidence": [
+      "results/phase10_review_v1/review.md"
+    ],
+    "limit": "No full-D confidence trigger in the four-task pilot."
+  },
+  {
+    "claim": "External OFF/ON have official score 0/2 each, with one ON database match at the step limit.",
+    "evidence": [
+      "results/phase11_tau_retail_v1/summary.json",
+      "results/phase12_native_external_v1/two_track_results.json"
+    ],
+    "limit": "Termination still fails; small adapted retail study, no demonstrated external reliability gain."
+  },
+  {
+    "claim": "Fresh-environment scripted mechanics reproduce on the same laptop.",
+    "evidence": [
+      "results/phase13_finalization/reproduction.json",
+      "results/phase13_finalization/scripted_reproduction.zip"
+    ],
+    "limit": "Reference-action stand-in, no model inference, no independent-machine result."
+  },
+  {
+    "claim": "The contribution is a scoped controlled diagnostic protocol and measured allocation tradeoff.",
+    "evidence": [
+      "docs/book_chapter/literature.json",
+      "results/phase9/claim_support.md",
+      "results/phase13_finalization/evidence_inventory.json"
+    ],
+    "limit": "Prior selective-verification methods are explicitly credited; no first-method or universal superiority claim."
+  },
+  {
+    "claim": "Qwen thinking D passes 51/60 versus A 43/60, using approximately 28.6% more total tokens.",
+    "evidence": [
+      "results/phase9/policy_pair_comparisons.json"
+    ],
+    "limit": "Nominal task-cluster success difference +13.3pp [1.7,25.0]; D adds cost relative to no verification. Not universal across deployments."
+  }
+]

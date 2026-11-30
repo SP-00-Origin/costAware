@@ -1,0 +1,50 @@
+[
+  {
+    "mode": "nonthinking",
+    "policy": "A",
+    "status": "completed",
+    "oracle_pass": false,
+    "tool_calls": 0,
+    "done_reason": "no_tool_call",
+    "error": null,
+    "failed_requirements": [
+      "order[0]:PROJ-A/C-A"
+    ]
+  },
+  {
+    "mode": "nonthinking",
+    "policy": "B",
+    "status": "completed",
+    "oracle_pass": false,
+    "tool_calls": 0,
+    "done_reason": "no_tool_call",
+    "error": null,
+    "failed_requirements": [
+      "order[0]:PROJ-A/C-A"
+    ]
+  },
+  {
+    "mode": "thinking",
+    "policy": "A",
+    "status": "completed",
+    "oracle_pass": false,
+    "tool_calls": 0,
+    "done_reason": "no_tool_call",
+    "error": null,
+    "failed_requirements": [
+      "order[0]:PROJ-A/C-A"
+    ]
+  },
+  {
+    "mode": "thinking",
+    "policy": "B",
+    "status": "completed",
+    "oracle_pass": false,
+    "tool_calls": 0,
+    "done_reason": "no_tool_call",
+    "error": null,
+    "failed_requirements": [
+      "order[0]:PROJ-A/C-A"
+    ]
+  }
+]

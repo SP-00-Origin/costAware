@@ -1,0 +1,39 @@
+{
+  "protocol_id": "phase10_balanced_pilot_v1",
+  "status": "fixed_before_collection",
+  "tasks": [
+    "T03",
+    "T05",
+    "T16",
+    "T18"
+  ],
+  "easy": [
+    "T03",
+    "T05"
+  ],
+  "hard": [
+    "T16",
+    "T18"
+  ],
+  "seeds": [
+    7
+  ],
+  "modes": [
+    "nonthinking",
+    "thinking"
+  ],
+  "variants": [
+    "D",
+    "no_risk",
+    "no_schema",
+    "no_confidence",
+    "random_rate_matched"
+  ],
+  "total_episodes": 40,
+  "cohort_protocols": {
+    "nonthinking": "experiments/protocols/phase10_balanced_nonthinking_pilot_v1.json",
+    "thinking": "experiments/protocols/phase10_balanced_thinking_pilot_v1.json"
+  },
+  "reason": "Shivam requested equal easy/difficult coverage in both modes for a quicker general idea rather than running the whole grid.",
+  "limits": "Matched tasks across modes;development pilot only. One seed,four tasks per variant/mode. Full-grid and held-out conclusions are not claimed."
+}

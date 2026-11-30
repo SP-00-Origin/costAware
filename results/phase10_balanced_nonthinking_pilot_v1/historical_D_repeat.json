@@ -1,0 +1,41 @@
+{
+  "available": true,
+  "historical_run": "ce653999e8b44536b782ab391943e688",
+  "pairs": [
+    {
+      "task": "T03",
+      "seed": 7,
+      "historical_pass": true,
+      "fresh_pass": true
+    },
+    {
+      "task": "T05",
+      "seed": 7,
+      "historical_pass": true,
+      "fresh_pass": true
+    },
+    {
+      "task": "T16",
+      "seed": 7,
+      "historical_pass": false,
+      "fresh_pass": false
+    },
+    {
+      "task": "T18",
+      "seed": 7,
+      "historical_pass": false,
+      "fresh_pass": false
+    }
+  ],
+  "historical_passed": 2,
+  "fresh_passed": 2,
+  "agreeing_outcomes": 4,
+  "fresh_minus_historical": {
+    "estimate": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "scope": "Repeat variability only;historical outcomes are not pooled into the fresh ablation control."
+}

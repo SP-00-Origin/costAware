@@ -1,0 +1,51 @@
+{
+  "phases": [
+    {
+      "phase": "0-7",
+      "status": "implemented",
+      "evidence": "Offline simulator, oracle, fault, verifier, policy and harness tests; API-free full suite."
+    },
+    {
+      "phase": "8",
+      "status": "historical_frozen_release",
+      "evidence": "results/phase8_qwen_baseline; six original checksums retained."
+    },
+    {
+      "phase": "9",
+      "status": "native_grid_complete",
+      "evidence": "960 audited planned episodes, two deployments, two joint modes; known development tasks."
+    },
+    {
+      "phase": "10",
+      "status": "authorized_exploratory_pilot_complete",
+      "evidence": "40 cases on four known tasks, one seed; full grid unexecuted and confidence contribution untested."
+    },
+    {
+      "phase": "11",
+      "status": "external_adapter_and_pilot_complete",
+      "evidence": "Four retail OFF/ON cases, official reward zero in all; no native D transfer claim."
+    },
+    {
+      "phase": "12",
+      "status": "separate_two_track_analysis_complete",
+      "evidence": "Native and external scores and costs remain separate."
+    },
+    {
+      "phase": "13",
+      "status": "manuscript_and_same_host_reproduction_complete",
+      "evidence": "960-case taxonomy, paired intervals, 26-page editable chapter, 240 fresh scripted checks.",
+      "original_exit_criterion": "Clean-machine reproduction succeeds.",
+      "original_exit_criterion_fully_demonstrated": false,
+      "qualification": "Fresh environment and isolated source on the same laptop; independent-machine or model-grid reproduction not demonstrated."
+    }
+  ],
+  "unexecuted_extensions": [
+    "Full matched clean real-model grid",
+    "Held-out task evaluation",
+    "Full 300-case-per-mode ablations",
+    "Larger model-generation repetitions and fault-rate sweep",
+    "Independent-machine reproduction",
+    "Predeclared noninferiority/equivalence study",
+    "Heterogeneous verifiers and optional Policy E extensions"
+  ]
+}

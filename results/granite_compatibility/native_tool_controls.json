@@ -1,0 +1,66 @@
+[
+  {
+    "control": "same tools/options/user message; custom system omitted",
+    "thinking": false,
+    "tool_calls": [
+      {
+        "id": "call_tjjih190",
+        "function": {
+          "index": 0,
+          "name": "check_vendor_status",
+          "arguments": {
+            "vendor_id": "V1"
+          }
+        }
+      },
+      {
+        "id": "call_qd5xwif6",
+        "function": {
+          "index": 1,
+          "name": "finish",
+          "arguments": {
+            "status": "done",
+            "summary": "Checked vendor V1 status"
+          }
+        }
+      }
+    ],
+    "public_content": "",
+    "thinking_characters": 0,
+    "input_tokens": 1538,
+    "generated_tokens": 49,
+    "seconds": 5.069909799989546
+  },
+  {
+    "control": "same tools/options/user message; custom system omitted",
+    "thinking": true,
+    "tool_calls": [
+      {
+        "id": "call_0xw7btzf",
+        "function": {
+          "index": 0,
+          "name": "check_vendor_status",
+          "arguments": {
+            "vendor_id": "V1"
+          }
+        }
+      },
+      {
+        "id": "call_y12qmqv4",
+        "function": {
+          "index": 1,
+          "name": "finish",
+          "arguments": {
+            "status": "done",
+            "summary": "Checked vendor V1 status"
+          }
+        }
+      }
+    ],
+    "public_content": "",
+    "thinking_characters": 0,
+    "input_tokens": 1538,
+    "generated_tokens": 49,
+    "seconds": 1.3946701000095345
+  }
+]

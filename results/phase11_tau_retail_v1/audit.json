@@ -1,0 +1,73 @@
+{
+  "task_controls": [
+    {
+      "task_id": "33",
+      "reference": 1.0,
+      "empty": 0.0
+    },
+    {
+      "task_id": "34",
+      "reference": 1.0,
+      "empty": 0.0
+    }
+  ],
+  "replay": [
+    {
+      "task_id": "33",
+      "policy": "OFF",
+      "termination": "max_steps",
+      "recorded_reward": 0.0,
+      "replayed_database_reward": 0.0,
+      "db_check": {
+        "db_match": false,
+        "db_reward": 0.0
+      },
+      "messages": 31,
+      "strict_tool_output_replay": true
+    },
+    {
+      "task_id": "33",
+      "policy": "ON",
+      "termination": "max_steps",
+      "recorded_reward": 0.0,
+      "replayed_database_reward": 0.0,
+      "db_check": {
+        "db_match": false,
+        "db_reward": 0.0
+      },
+      "messages": 31,
+      "strict_tool_output_replay": true
+    },
+    {
+      "task_id": "34",
+      "policy": "OFF",
+      "termination": "max_steps",
+      "recorded_reward": 0.0,
+      "replayed_database_reward": 0.0,
+      "db_check": {
+        "db_match": false,
+        "db_reward": 0.0
+      },
+      "messages": 31,
+      "strict_tool_output_replay": true
+    },
+    {
+      "task_id": "34",
+      "policy": "ON",
+      "termination": "max_steps",
+      "recorded_reward": 0.0,
+      "replayed_database_reward": 1.0,
+      "db_check": {
+        "db_match": true,
+        "db_reward": 1.0
+      },
+      "messages": 31,
+      "strict_tool_output_replay": true
+    }
+  ],
+  "recorded_request_inputs": 105,
+  "source_archives_verified": true,
+  "verifier_evidence_allowlist_checked": true,
+  "external_reward_basis": "DB only;official strict ENV replay",
+  "native_fault_confusion_matrix": "not applicable;no injected fault labels"
+}

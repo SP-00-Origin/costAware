@@ -1,0 +1,60 @@
+{
+  "protocol_id": "phase10_balanced_nonthinking_pilot_v1",
+  "status": "fixed_before_collection",
+  "primary_scope": "Balanced development pilot:two easy and two hard tasks,one fault seed,five variants. Same tasks in both modes. Not the full300-case ablation or a held-out validation.",
+  "base_config": "experiments/configs/phase10_balanced_nonthinking.json",
+  "variants": [
+    "D",
+    "no_risk",
+    "no_schema",
+    "no_confidence",
+    "random_rate_matched"
+  ],
+  "episodes_per_variant": 4,
+  "total_episodes": 20,
+  "order": "Task ID,then fault seed7,then the five variants in listed order. Nonthinking cohort precedes thinking;one request/model at a time.",
+  "intervention": "Change selection only. Disabling schema means removing its selection trigger,not removing observable diagnostics from the verifier. Verifier,recovery,prompts,tools,task data,oracle and budgets remain fixed.",
+  "random_control": {
+    "reference_run": "ce653999e8b44536b782ab391943e688",
+    "reference_policy": "D",
+    "selected_original_actions": 264,
+    "original_actions": 573,
+    "probability": 0.4607329842931937,
+    "random_seed": 1030,
+    "algorithm": "First64 bits of SHA256(random_seed|task_id|fault_seed|zero_based_agent_step),mapped uniformly to[0,1);select when below probability.",
+    "budget_definition": "Match the frozen D expected original-action selection rate. Actual selections,rechecks,calls,tokens and latency can differ because trajectories and check lengths change. This is not an exact token-budget match.",
+    "information_boundary": "Assignment uses task/seed/step and the declared constant only;never fault labels,true state,oracle outcomes or observed risk/error/confidence.",
+    "reference_mode": "nonthinking"
+  },
+  "analysis": {
+    "primary": [
+      "Oracle success per4 planned episodes per variant/mode",
+      "Verifier input plus generated tokens per planned episode"
+    ],
+    "comparisons": "Each variant minus fresh D within this mode,paired by task and seed. Four task clusters;report wide uncertainty and do not infer broad equivalence.",
+    "uncertainty": "Task-cluster percentile bootstrap,2000 draws,seed0;retain paired variants within each of four sampled tasks. One fault seed;intervals are exploratory and coarse.",
+    "other_outputs": [
+      "Selection rate and achieved random budget",
+      "Actual verifier calls including rechecks",
+      "Total tokens and latency",
+      "Trigger overlaps",
+      "Fault exposure",
+      "Verifier confusion counts",
+      "Terminal/verifier errors",
+      "Context warnings and generation-length stops",
+      "Readable per-episode failure requirements and recovery traces"
+    ],
+    "limits": "No noninferiority margin,no equivalence claim and no claim of exact token-matched placement causality. Known development benchmark;no held-out generalization claim."
+  },
+  "fixed_trace_random_diagnostic": {
+    "reference_run": "ce653999e8b44536b782ab391943e688",
+    "reference_policy": "B",
+    "method": "On each frozen B trajectory,apply the D selector to original observed actions to obtain K selected slots among N. Compare injected-observation coverage with uniform random selection of exactly K of those same N slots;its expected covered faults are K*F/N.",
+    "purpose": "An exact selection-slot budget comparison conditional on identical logged trajectories. Fault labels are used only for offline scoring after selections are formed.",
+    "limits": "Not an interactive counterfactual or token-matched experiment;it does not predict oracle success or agent correction. Uncorrupted actions can still merit verification for workflow safety."
+  },
+  "retention": "Preserve first completed outcomes,errors and administrative partial attempts. Archive source/configs before inference;guard hashes and checkpoint identity. No mid-run tuning. Replay tools/faults,oracle,routing and counters before declaring complete.",
+  "release_name": "phase10_balanced_nonthinking_pilot_v1",
+  "mode": "nonthinking",
+  "task_selection": "Two simpler workflow tasks T03/T05 and two difficult development tasks T16/T18,chosen before this pilot. Difficulty labels are descriptive,not randomized strata or held-out data."
+}

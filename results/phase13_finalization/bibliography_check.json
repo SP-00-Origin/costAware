@@ -1,0 +1,390 @@
+[
+  {
+    "id": 1,
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "url": "https://arxiv.org/abs/2210.03629",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2210.03629",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 2,
+    "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+    "url": "https://arxiv.org/abs/2302.04761",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2302.04761",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 3,
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2303.11366",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2303.11366",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 4,
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "url": "https://arxiv.org/abs/2303.17651",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2303.17651",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 5,
+    "title": "CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing",
+    "url": "https://arxiv.org/abs/2305.11738",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2305.11738",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 6,
+    "title": "Chain-of-Verification Reduces Hallucination in Large Language Models",
+    "url": "https://arxiv.org/abs/2309.11495",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2309.11495",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 7,
+    "title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models",
+    "url": "https://arxiv.org/abs/2303.08896",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2303.08896",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 8,
+    "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+    "url": "https://arxiv.org/abs/2310.01798",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2310.01798",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 9,
+    "title": "Identifying the Risks of LM Agents with an LM-Emulated Sandbox",
+    "url": "https://arxiv.org/abs/2309.15817",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2309.15817",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 10,
+    "title": "AgentBench: Evaluating LLMs as Agents",
+    "url": "https://arxiv.org/abs/2308.03688",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2308.03688",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 11,
+    "title": "ToolSandbox: A Stateful,Conversational,Interactive Evaluation Benchmark for LLM Tool Use Capabilities",
+    "url": "https://arxiv.org/abs/2408.04682",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2408.04682",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 12,
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+    "url": "https://arxiv.org/abs/2406.13352",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2406.13352",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 13,
+    "title": "tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+    "url": "https://arxiv.org/abs/2406.12045",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2406.12045",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 14,
+    "title": "tau2-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+    "url": "https://arxiv.org/abs/2506.07982",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2506.07982",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 15,
+    "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+    "url": "https://arxiv.org/abs/2305.05176",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2305.05176",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 16,
+    "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+    "url": "https://arxiv.org/abs/2406.18665",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2406.18665",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 17,
+    "title": "SWE-VERIFIER: Selective Verification for Cost-Efficient Coding Agents",
+    "url": "https://arxiv.org/abs/2610.30284",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2610.30284",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 18,
+    "title": "CASEL: Consequence-Aware Selective Execution for Reliable Long-Horizon Tool-Using Agents",
+    "url": "https://arxiv.org/abs/2610.36570",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2610.36570",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 19,
+    "title": "VReAct: Verification as an Architectural Layer for LLM Agents: A V-Model Design,and a Pilot Study of Its Deterministic Core",
+    "url": "https://arxiv.org/abs/2609.31937",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2609.31937",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 20,
+    "title": "Strategic Verification for Long-Running LLM Agents",
+    "url": "https://www.preprints.org/manuscript/202608.2057/v2",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://www.preprints.org/manuscript/202608.2057/v2",
+    "primary_page_retrieved": true
+  },
+  {
+    "id": 21,
+    "title": "Secure Hash Standard,FIPS PUB180-4",
+    "url": "https://doi.org/10.6028/NIST.FIPS.180-4",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.180-4.pdf"
+  },
+  {
+    "id": 22,
+    "title": "Qwen3 Technical Report",
+    "url": "https://arxiv.org/abs/2505.09388",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/abs/2505.09388"
+  },
+  {
+    "id": 23,
+    "title": "NVIDIA Nemotron3 Nano4B model card",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16"
+  },
+  {
+    "id": 24,
+    "title": "Thinking and local model API documentation",
+    "url": "https://docs.ollama.com/capabilities/thinking",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://docs.ollama.com/capabilities/thinking"
+  },
+  {
+    "id": 25,
+    "title": "LangGraph overview",
+    "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://docs.langchain.com/oss/python/langgraph/overview"
+  },
+  {
+    "id": 26,
+    "title": "LangChain Python documentation",
+    "url": "https://docs.langchain.com/oss/python/langchain/overview",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://docs.langchain.com/oss/python/langchain/overview"
+  },
+  {
+    "id": 27,
+    "title": "Pydantic documentation",
+    "url": "https://docs.pydantic.dev/latest/",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://pydantic.dev/docs/validation/latest/get-started/"
+  },
+  {
+    "id": 28,
+    "title": "Python3 documentation",
+    "url": "https://docs.python.org/3/",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://docs.python.org/3/"
+  },
+  {
+    "id": 29,
+    "title": "pytest documentation",
+    "url": "https://docs.pytest.org/en/stable/",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://docs.pytest.org/en/stable/"
+  },
+  {
+    "id": 30,
+    "title": "NumPy documentation",
+    "url": "https://numpy.org/doc/",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://numpy.org/doc/"
+  },
+  {
+    "id": 31,
+    "title": "Matplotlib documentation",
+    "url": "https://matplotlib.org/stable/",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://matplotlib.org/stable/"
+  },
+  {
+    "id": 32,
+    "title": "python-docx documentation",
+    "url": "https://python-docx.readthedocs.io/en/latest/",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://python-docx.readthedocs.io/en/latest/"
+  },
+  {
+    "id": 33,
+    "title": "python-pptx documentation",
+    "url": "https://python-pptx.readthedocs.io/en/latest/",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://python-pptx.readthedocs.io/en/latest/"
+  },
+  {
+    "id": 34,
+    "title": "openpyxl documentation",
+    "url": "https://openpyxl.readthedocs.io/en/stable/",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://openpyxl.readthedocs.io/en/stable/"
+  },
+  {
+    "id": 35,
+    "title": "Managing environments",
+    "url": "https://docs.conda.io/projects/conda/en/stable/user-guide/tasks/manage-environments.html",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://docs.conda.io/projects/conda/en/stable/user-guide/tasks/manage-environments.html"
+  },
+  {
+    "id": 36,
+    "title": "Git documentation",
+    "url": "https://git-scm.com/doc",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://git-scm.com/doc"
+  },
+  {
+    "id": 37,
+    "title": "Word Document.ExportAsFixedFormat method",
+    "url": "https://learn.microsoft.com/en-us/office/vba/api/word.document.exportasfixedformat",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://learn.microsoft.com/en-us/office/vba/api/word.document.exportasfixedformat"
+  },
+  {
+    "id": 38,
+    "title": "PyMuPDF documentation",
+    "url": "https://pymupdf.readthedocs.io/en/latest/",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://pymupdf.readthedocs.io/en/latest/"
+  },
+  {
+    "id": 39,
+    "title": "Groq API documentation",
+    "url": "https://console.groq.com/docs/overview",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://console.groq.com/docs/overview"
+  },
+  {
+    "id": 40,
+    "title": "Gemini API documentation",
+    "url": "https://ai.google.dev/gemini-api/docs",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://aistudio.google.com/docs"
+  },
+  {
+    "id": 41,
+    "title": "Bootstrap Methods:Another Look at the Jackknife",
+    "url": "https://doi.org/10.1214/aos/1176344552",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://projecteuclid.org/journals/annals-of-statistics/volume-7/issue-1/Bootstrap-Methods-Another-Look-at-the-Jackknife/10.1214/aos/1176344552.full"
+  },
+  {
+    "id": 42,
+    "title": "tau2-bench release v2.0.0",
+    "url": "https://github.com/sierra-research/tau2-bench/releases/tag/v2.0.0",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://github.com/sierra-research/tau2-bench/releases/tag/v2.0.0"
+  },
+  {
+    "id": 43,
+    "title": "costAware source and frozen experiment artifacts",
+    "url": "https://github.com/SP-00-Origin/costAware",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://github.com/SP-00-Origin/costAware"
+  },
+  {
+    "id": 44,
+    "title": "Book templates and original graphics guidance",
+    "url": "https://books.ieeeauthorcenter.ieee.org/prepare-your-book-manuscript/",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://books.ieeeauthorcenter.ieee.org/prepare-your-book-manuscript/"
+  },
+  {
+    "id": 45,
+    "title": "ChatGPT and Codex user documentation",
+    "url": "https://developers.openai.com/codex/",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://learn.chatgpt.com/docs"
+  },
+  {
+    "id": 46,
+    "title": "IEEE submission policies and AI-generated content disclosure",
+    "url": "https://books.ieeeauthorcenter.ieee.org/book-publishing-at-ieee/publishing-ethics/guidelines-and-policies/ieee-submission-policies/",
+    "checked": "2026-12-01",
+    "status": 200,
+    "resolved_url": "https://books.ieeeauthorcenter.ieee.org/book-publishing-at-ieee/publishing-ethics/guidelines-and-policies/ieee-submission-policies/"
+  }
+]

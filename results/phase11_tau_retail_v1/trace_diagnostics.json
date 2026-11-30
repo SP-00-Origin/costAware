@@ -1,0 +1,126 @@
+[
+  {
+    "task_id": "33",
+    "policy": "OFF",
+    "termination": "max_steps",
+    "invalid_order_id_calls": [
+      {
+        "order_id": "ORD123456",
+        "tool": "get_order_details",
+        "mentioned_by_user_before_call": true
+      },
+      {
+        "order_id": "ORD789012",
+        "tool": "get_order_details",
+        "mentioned_by_user_before_call": true
+      },
+      {
+        "order_id": "ORD123456",
+        "tool": "get_order_details",
+        "mentioned_by_user_before_call": true
+      },
+      {
+        "order_id": "ORD123456",
+        "tool": "get_order_details",
+        "mentioned_by_user_before_call": true
+      },
+      {
+        "order_id": "ORD123456",
+        "tool": "get_order_details",
+        "mentioned_by_user_before_call": true
+      }
+    ],
+    "tool_errors": 6,
+    "tools": [
+      "find_user_id_by_email",
+      "find_user_id_by_name_zip",
+      "get_order_details",
+      "get_order_details",
+      "get_order_details",
+      "get_order_details",
+      "get_order_details"
+    ]
+  },
+  {
+    "task_id": "33",
+    "policy": "ON",
+    "termination": "max_steps",
+    "invalid_order_id_calls": [
+      {
+        "order_id": "ORD-789456",
+        "tool": "get_order_details",
+        "mentioned_by_user_before_call": true
+      },
+      {
+        "order_id": "ORD-789457",
+        "tool": "get_order_details",
+        "mentioned_by_user_before_call": true
+      },
+      {
+        "order_id": "ORD-789457",
+        "tool": "get_order_details",
+        "mentioned_by_user_before_call": true
+      },
+      {
+        "order_id": "ORD-789457",
+        "tool": "return_delivered_order_items",
+        "mentioned_by_user_before_call": true
+      }
+    ],
+    "tool_errors": 6,
+    "tools": [
+      "find_user_id_by_email",
+      "find_user_id_by_name_zip",
+      "find_user_id_by_name_zip",
+      "get_order_details",
+      "get_order_details",
+      "list_all_product_types",
+      "get_order_details",
+      "return_delivered_order_items"
+    ]
+  },
+  {
+    "task_id": "34",
+    "policy": "OFF",
+    "termination": "max_steps",
+    "invalid_order_id_calls": [
+      {
+        "order_id": "ORD-789456",
+        "tool": "get_order_details",
+        "mentioned_by_user_before_call": true
+      }
+    ],
+    "tool_errors": 6,
+    "tools": [
+      "find_user_id_by_email",
+      "find_user_id_by_name_zip",
+      "get_order_details",
+      "list_all_product_types",
+      "get_product_details",
+      "get_product_details",
+      "get_product_details",
+      "get_product_details"
+    ]
+  },
+  {
+    "task_id": "34",
+    "policy": "ON",
+    "termination": "max_steps",
+    "invalid_order_id_calls": [
+      {
+        "order_id": "789456",
+        "tool": "get_order_details",
+        "mentioned_by_user_before_call": true
+      }
+    ],
+    "tool_errors": 2,
+    "tools": [
+      "find_user_id_by_email",
+      "find_user_id_by_name_zip",
+      "get_order_details",
+      "get_user_details",
+      "get_order_details",
+      "modify_pending_order_address"
+    ]
+  }
+]

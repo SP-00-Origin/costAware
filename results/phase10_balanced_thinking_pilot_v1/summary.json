@@ -1,0 +1,604 @@
+{
+  "D": {
+    "summary": {
+      "planned": 4,
+      "completed": 4,
+      "passed": 3,
+      "errors": 0,
+      "incomplete": 0,
+      "completion_rate": 1.0,
+      "success_rate": 0.75,
+      "faulted_completed": 3,
+      "fault_recovery_rate": 0.6666666666666666,
+      "error_propagation_rate": 0.3333333333333333,
+      "selection_rate": 0.5142857142857142,
+      "verifier_calls_per_action": 0.6,
+      "recovery_calls_per_action": 0.08571428571428572,
+      "verifier_errors": 0,
+      "verifier_error_rate": 0.0,
+      "diagnostics": {
+        "selected_actions": 18,
+        "faulted_actions": 5,
+        "selected_faulted_actions": 5,
+        "triggers": {
+          "high_risk_tool": 13,
+          "schema_fail": 5
+        },
+        "trigger_precision": 0.2777777777777778,
+        "trigger_recall": 1.0,
+        "verdict_counts": {
+          "tp": 5,
+          "fn": 0,
+          "fp": 3,
+          "tn": 13
+        },
+        "verifier_true_positive_rate": 1.0,
+        "verifier_false_negative_rate": 0.0,
+        "verifier_false_positive_rate": 0.1875,
+        "corrupted_checks": 5,
+        "uncorrupted_checks": 16,
+        "uncorrupted_tool_error_warnings": 1,
+        "underlying_tool_errors": 1,
+        "invalid_argument_calls": 1
+      },
+      "agent_claimed_done": 4,
+      "agent_gave_up": 0,
+      "near_context_calls": 1,
+      "steps": 35,
+      "verify_triggered": 18,
+      "verifier_calls": 21,
+      "recovery_attempts": 3,
+      "verifier_latency_ms": 356537.533,
+      "wall_time_s": 1114.443,
+      "agent_usage": {
+        "input_tokens": 127136,
+        "output_tokens": 30775
+      },
+      "verifier_usage": {
+        "input_tokens": 32200,
+        "output_tokens": 14808
+      }
+    },
+    "marginal": {
+      "success": {
+        "estimate": 0.75,
+        "ci95": [
+          0.25,
+          1.0
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 11752.0,
+        "ci95": [
+          2939.5,
+          20564.5
+        ]
+      },
+      "total_tokens": {
+        "estimate": 51229.75,
+        "ci95": [
+          14064.0,
+          88395.5
+        ]
+      },
+      "seconds": {
+        "estimate": 278.61075,
+        "ci95": [
+          82.5625,
+          474.659
+        ]
+      }
+    },
+    "paired_minus_D": {
+      "success": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "total_tokens": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "seconds": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "no_risk": {
+    "summary": {
+      "planned": 4,
+      "completed": 4,
+      "passed": 3,
+      "errors": 0,
+      "incomplete": 0,
+      "completion_rate": 1.0,
+      "success_rate": 0.75,
+      "faulted_completed": 3,
+      "fault_recovery_rate": 0.6666666666666666,
+      "error_propagation_rate": 0.3333333333333333,
+      "selection_rate": 0.2631578947368421,
+      "verifier_calls_per_action": 0.3684210526315789,
+      "recovery_calls_per_action": 0.10526315789473684,
+      "verifier_errors": 0,
+      "verifier_error_rate": 0.0,
+      "diagnostics": {
+        "selected_actions": 10,
+        "faulted_actions": 7,
+        "selected_faulted_actions": 7,
+        "triggers": {
+          "schema_fail": 10
+        },
+        "trigger_precision": 0.7,
+        "trigger_recall": 1.0,
+        "verdict_counts": {
+          "tp": 7,
+          "fn": 0,
+          "fp": 3,
+          "tn": 4
+        },
+        "verifier_true_positive_rate": 1.0,
+        "verifier_false_negative_rate": 0.0,
+        "verifier_false_positive_rate": 0.42857142857142855,
+        "corrupted_checks": 7,
+        "uncorrupted_checks": 7,
+        "uncorrupted_tool_error_warnings": 3,
+        "underlying_tool_errors": 3,
+        "invalid_argument_calls": 1
+      },
+      "agent_claimed_done": 4,
+      "agent_gave_up": 0,
+      "near_context_calls": 0,
+      "steps": 38,
+      "verify_triggered": 10,
+      "verifier_calls": 14,
+      "recovery_attempts": 4,
+      "verifier_latency_ms": 171885.62900000002,
+      "wall_time_s": 934.256,
+      "agent_usage": {
+        "input_tokens": 139258,
+        "output_tokens": 31202
+      },
+      "verifier_usage": {
+        "input_tokens": 17639,
+        "output_tokens": 7246
+      }
+    },
+    "marginal": {
+      "success": {
+        "estimate": 0.75,
+        "ci95": [
+          0.25,
+          1.0
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 6221.25,
+        "ci95": [
+          1755.5,
+          11546.25
+        ]
+      },
+      "total_tokens": {
+        "estimate": 48836.25,
+        "ci95": [
+          15504.0,
+          82168.5
+        ]
+      },
+      "seconds": {
+        "estimate": 233.564,
+        "ci95": [
+          67.51950000000001,
+          399.6085
+        ]
+      }
+    },
+    "paired_minus_D": {
+      "success": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": -5530.75,
+        "ci95": [
+          -13983.5,
+          571.5
+        ]
+      },
+      "total_tokens": {
+        "estimate": -2393.5,
+        "ci95": [
+          -12529.75,
+          4785.5
+        ]
+      },
+      "seconds": {
+        "estimate": -45.04675000000001,
+        "ci95": [
+          -99.77775000000003,
+          -15.042999999999992
+        ]
+      }
+    }
+  },
+  "no_schema": {
+    "summary": {
+      "planned": 4,
+      "completed": 4,
+      "passed": 4,
+      "errors": 0,
+      "incomplete": 0,
+      "completion_rate": 1.0,
+      "success_rate": 1.0,
+      "faulted_completed": 3,
+      "fault_recovery_rate": 1.0,
+      "error_propagation_rate": 0.0,
+      "selection_rate": 0.3235294117647059,
+      "verifier_calls_per_action": 0.3235294117647059,
+      "recovery_calls_per_action": 0.0,
+      "verifier_errors": 0,
+      "verifier_error_rate": 0.0,
+      "diagnostics": {
+        "selected_actions": 11,
+        "faulted_actions": 5,
+        "selected_faulted_actions": 1,
+        "triggers": {
+          "high_risk_tool": 11
+        },
+        "trigger_precision": 0.09090909090909091,
+        "trigger_recall": 0.2,
+        "verdict_counts": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 2,
+          "tn": 8
+        },
+        "verifier_true_positive_rate": 1.0,
+        "verifier_false_negative_rate": 0.0,
+        "verifier_false_positive_rate": 0.2,
+        "corrupted_checks": 1,
+        "uncorrupted_checks": 10,
+        "uncorrupted_tool_error_warnings": 0,
+        "underlying_tool_errors": 1,
+        "invalid_argument_calls": 1
+      },
+      "agent_claimed_done": 4,
+      "agent_gave_up": 0,
+      "near_context_calls": 0,
+      "steps": 34,
+      "verify_triggered": 11,
+      "verifier_calls": 11,
+      "recovery_attempts": 0,
+      "verifier_latency_ms": 216896.40399999998,
+      "wall_time_s": 844.695,
+      "agent_usage": {
+        "input_tokens": 113859,
+        "output_tokens": 25897
+      },
+      "verifier_usage": {
+        "input_tokens": 19099,
+        "output_tokens": 8993
+      }
+    },
+    "marginal": {
+      "success": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 7023.0,
+        "ci95": [
+          524.5,
+          13832.0
+        ]
+      },
+      "total_tokens": {
+        "estimate": 41962.0,
+        "ci95": [
+          9288.5,
+          74635.5
+        ]
+      },
+      "seconds": {
+        "estimate": 211.17375,
+        "ci95": [
+          52.2655,
+          384.477
+        ]
+      }
+    },
+    "paired_minus_D": {
+      "success": {
+        "estimate": 0.25,
+        "ci95": [
+          0.0,
+          0.75
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": -4729.0,
+        "ci95": [
+          -8622.5,
+          -1237.5
+        ]
+      },
+      "total_tokens": {
+        "estimate": -9267.75,
+        "ci95": [
+          -13760.0,
+          -3476.0
+        ]
+      },
+      "seconds": {
+        "estimate": -67.43700000000001,
+        "ci95": [
+          -104.57700000000003,
+          -28.288000000000014
+        ]
+      }
+    }
+  },
+  "no_confidence": {
+    "summary": {
+      "planned": 4,
+      "completed": 4,
+      "passed": 3,
+      "errors": 0,
+      "incomplete": 0,
+      "completion_rate": 1.0,
+      "success_rate": 0.75,
+      "faulted_completed": 3,
+      "fault_recovery_rate": 0.6666666666666666,
+      "error_propagation_rate": 0.3333333333333333,
+      "selection_rate": 0.5294117647058824,
+      "verifier_calls_per_action": 0.6470588235294118,
+      "recovery_calls_per_action": 0.11764705882352941,
+      "verifier_errors": 0,
+      "verifier_error_rate": 0.0,
+      "diagnostics": {
+        "selected_actions": 18,
+        "faulted_actions": 6,
+        "selected_faulted_actions": 6,
+        "triggers": {
+          "high_risk_tool": 13,
+          "schema_fail": 5
+        },
+        "trigger_precision": 0.3333333333333333,
+        "trigger_recall": 1.0,
+        "verdict_counts": {
+          "tp": 6,
+          "fn": 0,
+          "fp": 1,
+          "tn": 15
+        },
+        "verifier_true_positive_rate": 1.0,
+        "verifier_false_negative_rate": 0.0,
+        "verifier_false_positive_rate": 0.0625,
+        "corrupted_checks": 6,
+        "uncorrupted_checks": 16,
+        "uncorrupted_tool_error_warnings": 0,
+        "underlying_tool_errors": 0,
+        "invalid_argument_calls": 0
+      },
+      "agent_claimed_done": 4,
+      "agent_gave_up": 0,
+      "near_context_calls": 0,
+      "steps": 34,
+      "verify_triggered": 18,
+      "verifier_calls": 22,
+      "recovery_attempts": 4,
+      "verifier_latency_ms": 332499.341,
+      "wall_time_s": 921.881,
+      "agent_usage": {
+        "input_tokens": 117169,
+        "output_tokens": 24257
+      },
+      "verifier_usage": {
+        "input_tokens": 32208,
+        "output_tokens": 13874
+      }
+    },
+    "marginal": {
+      "success": {
+        "estimate": 0.75,
+        "ci95": [
+          0.25,
+          1.0
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 11520.5,
+        "ci95": [
+          3961.0,
+          19080.0
+        ]
+      },
+      "total_tokens": {
+        "estimate": 46877.0,
+        "ci95": [
+          15958.0,
+          77796.0
+        ]
+      },
+      "seconds": {
+        "estimate": 230.47025,
+        "ci95": [
+          70.271,
+          390.66949999999997
+        ]
+      }
+    },
+    "paired_minus_D": {
+      "success": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": -231.5,
+        "ci95": [
+          -1944.0,
+          1478.0
+        ]
+      },
+      "total_tokens": {
+        "estimate": -4352.75,
+        "ci95": [
+          -15039.0,
+          2594.25
+        ]
+      },
+      "seconds": {
+        "estimate": -48.14050000000001,
+        "ci95": [
+          -108.81250000000006,
+          -12.2915
+        ]
+      }
+    }
+  },
+  "random_rate_matched": {
+    "summary": {
+      "planned": 4,
+      "completed": 4,
+      "passed": 3,
+      "errors": 0,
+      "incomplete": 0,
+      "completion_rate": 1.0,
+      "success_rate": 0.75,
+      "faulted_completed": 3,
+      "fault_recovery_rate": 0.6666666666666666,
+      "error_propagation_rate": 0.3333333333333333,
+      "selection_rate": 0.45,
+      "verifier_calls_per_action": 0.55,
+      "recovery_calls_per_action": 0.1,
+      "verifier_errors": 0,
+      "verifier_error_rate": 0.0,
+      "diagnostics": {
+        "selected_actions": 18,
+        "faulted_actions": 9,
+        "selected_faulted_actions": 5,
+        "triggers": {
+          "random_selected": 18
+        },
+        "trigger_precision": 0.2777777777777778,
+        "trigger_recall": 0.5555555555555556,
+        "verdict_counts": {
+          "tp": 4,
+          "fn": 1,
+          "fp": 5,
+          "tn": 12
+        },
+        "verifier_true_positive_rate": 0.8,
+        "verifier_false_negative_rate": 0.2,
+        "verifier_false_positive_rate": 0.29411764705882354,
+        "corrupted_checks": 5,
+        "uncorrupted_checks": 17,
+        "uncorrupted_tool_error_warnings": 3,
+        "underlying_tool_errors": 6,
+        "invalid_argument_calls": 0
+      },
+      "agent_claimed_done": 3,
+      "agent_gave_up": 1,
+      "near_context_calls": 0,
+      "steps": 40,
+      "verify_triggered": 18,
+      "verifier_calls": 22,
+      "recovery_attempts": 4,
+      "verifier_latency_ms": 418365.85900000005,
+      "wall_time_s": 1590.5639999999999,
+      "agent_usage": {
+        "input_tokens": 150038,
+        "output_tokens": 47718
+      },
+      "verifier_usage": {
+        "input_tokens": 32550,
+        "output_tokens": 17579
+      }
+    },
+    "marginal": {
+      "success": {
+        "estimate": 0.75,
+        "ci95": [
+          0.25,
+          1.0
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 12532.25,
+        "ci95": [
+          2904.25,
+          24499.0
+        ]
+      },
+      "total_tokens": {
+        "estimate": 61971.25,
+        "ci95": [
+          16382.0,
+          107560.5
+        ]
+      },
+      "seconds": {
+        "estimate": 397.64099999999996,
+        "ci95": [
+          77.30149999999999,
+          717.9805
+        ]
+      }
+    },
+    "paired_minus_D": {
+      "success": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 780.25,
+        "ci95": [
+          -6770.0,
+          7665.25
+        ]
+      },
+      "total_tokens": {
+        "estimate": 10741.5,
+        "ci95": [
+          -1914.0,
+          30509.5
+        ]
+      },
+      "seconds": {
+        "estimate": 119.03025,
+        "ci95": [
+          -5.261000000000001,
+          243.32150000000001
+        ]
+      }
+    }
+  }
+}

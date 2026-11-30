@@ -14,6 +14,12 @@ What is done, what is next, and what to know before starting. Updated after each
 | 5 | Self-verifier, one-retry recovery, replanning concerns, logs and offline demo | Krish | `src/verifier/`, `src/agent/graph.py`, `scripts/demo_recovery.py` |
 | 6 | Configurable A–D timing, observed-result checks, action confidence and comparison demo | Krish | `src/policies/`, `src/agent/`, `scripts/demo_policies.py` |
 | 7 | Core config-driven harness, JSONL/parser, metrics, dashboard and readable traces; final engineering gate passed 2026-11-21 | Siddharth; Shivam (local validation) | `experiments/`, `src/evaluation/`, `docs/PHASE7_CHECKS_AND_PHASE8_START.md` |
+| 8 | Audited Qwen baseline and full replication, frozen evidence and continuing report; merged at 125182c | Shivam | `results/phase8_qwen_baseline/`, `docs/costAware_Research_Report.docx` |
+| 9 | Frozen native model/mode grid: Qwen and Nemotron,960 audited episodes; no held-out claim | Shivam | `results/phase9/README.md` |
+| 10 | Authorized40-episode exploratory trigger pilot complete and reviewed;full grid remains unexecuted | Shivam | `results/phase10_balanced_pilot_v1/`, `results/phase10_review_v1/review.md` |
+| 11 | Pinned external retail adapter and4-episode OFF/ON pilot complete;strict replay,controls and limitations recorded | Shivam | `results/phase11_tau_retail_v1/` |
+| 12 | Separate native/external evaluation tables and measurement limitations complete;no pooled score or generalization claim | Shivam | `results/phase12_native_external_v1/comparison.md` |
+| 13 | Final taxonomy, paired statistics, editable chapter and fresh-environment same-laptop scripted reproduction complete; independent-machine exit criterion remains open | Shivam | `results/phase13_finalization/`, `docs/costAware_Book_Chapter.docx` |
 
 When a phase is finished, add its row with who did it. The AI uses "Done by" to decide whether to test the next person (`repo_instructions.md` §3a).
 
@@ -114,6 +120,86 @@ When a phase is finished, add its row with who did it. The AI uses "Done by" to 
 - The revised pilot recorded one completed oracle pass (T01/A) and seven episode-level HTTP 429 errors. T01/B logged 17 verifier calls and zero automatic retries on writes flagged for replanning. Both D episodes stopped at the provider rate limit before tool execution. No complete matched comparison is available.
 
 ## Next
+
+### Teacher presentation and Llama diagnosis — 2026-11-25
+
+- Verified results/phase8_qwen_baseline/dashboard.html against SHA256.json and
+  served it through an ephemeral local HTTP server. HTTP200 response bytes match
+  the frozen file and identify fbe4b0bd3309497da33ee617c1fe2983. Phase9 IDs are absent.
+  Presentation command from repo root: python -m http.server 8765 --bind 127.0.0.1
+  --directory results/phase8_qwen_baseline; open /dashboard.html at that port.
+- Confirmed max_steps30 is an experiment action cap, configurable through the
+  CLI/config. It counts original agent tool actions, with recovery calls separate.
+- Inspected Llama T01 inputs: one tool call per response, finish tool available,
+  observed summary reports a usable vendor and RELEASED quantity10 order by action8.
+- Four next-action probes from saved observed histories compared original inputs
+  with generic observed-only reconciliation/replan cues. T01 original rereads vendor
+  status and cue reads budget. T14 original repeats premature release and cue reads
+  vendor status. No finish/approval obtained in these single-step probes. This does
+  not establish that longer replanning can never work. No tool actions executed.
+- Probe evidence output/llama_replanning_probe_2ab7a9edae6e42489c6b42516d644173/probe.json.
+  Same model digest/options/source; Llama unloaded afterward. Frozen results retained.
+- Before a full Llama grid, use a separately versioned development experiment on
+  goal completion, ID grounding and loop response. Qwen remains the primary measured
+  model. A different-family pilot is an alternative if Llama remains inefficient.
+
+### Phase 9 first controls and sequential Llama pilot — 2026-11-25
+
+- Shivam approved the Qwen clean control followed by a Llama 3.1 8B pilot and
+  explicitly required running checkpoints one at a time. Both were unloaded
+  after collection. Ollama is idle; both model downloads are stored on D:.
+- Qwen clean run 09ace5ea462d4e51bc88c65c4ee8a5f2 completed all240 episodes.
+  A/B/C/D passes39/39/41/39 of60; verifier calls0/521/186/186.
+  All2063 tool events replay, oracle/routing/counters agree; no injected faults,
+  runtime errors, verifier errors or agent context warnings.
+- Compared to frozen faulted run fbe4b0bd3309497da33ee617c1fe2983, clean-minus-
+  faulted success differences A/B/C/D were +10/+3.3/+8.3/+1.7 percentage points.
+  All task-cluster95% intervals include zero. Clean trial seeds are stability
+  repeats with fixed generation seed7 and temperature0, not random model samples.
+- Git checkout changed only LF/CRLF in prompts/evidence/variants. Both archived
+  source byte hashes remain recorded. Content equality was verified against
+  archives before comparing conditions; actual prompt changes are rejected.
+- Llama downloaded to D:/Ollama/models. llama3.1:8b digest46e0c10c039e...
+  Q4_K_M. Clean pilot1a7871aab25a4d94afaececfe6f2d8b4 ran T01/T08/T14/T16,
+  A–D, seed7, same context/output/action settings:16 cases. A/B/C/D pass1/2/1/1
+  of4; matched Qwen subset2/3/3/3. Zero runtime/verifier errors or context warnings.
+- All16 Llama episodes hit30 actions. T01 reaches correct state then loops on
+  vendor reads; T08 invents PO1 IDs without the purchase; T14 repeats premature
+  releases, with B correcting one case. Valid API/JSON does not imply robust
+  planning or completion. Full Llama grid should await a separately versioned
+  diagnosis/decision. No model-specific prompt or oracle changes were made.
+- Added explicit clean/pilot configs, matched-condition comparison, and --config
+  support in the20-task auditor. Full suite453 passed, including three regression
+  tests rejecting source-content/hash mismatches. All240 frozen Phase8 trajectories
+  still replay and their numerical intervals are preserved with current source.
+- Local reports: output/phase9_qwen_clean_vs_faulted/clean_vs_faulted.md and
+  output/phase9_llama_vs_qwen_pilot/matched_pilot.md. Per-run dashboards rebuilt.
+  Verified evidence bundle output/phase9_local_model_validation.zip (31 artifacts)
+  preserves both new collections, comparisons, source and frozen Phase8 reference.
+- Phase9 remains in progress. Held-out tasks, additional generation repetitions
+  and full cross-model evaluation remain prospective. No commits or pushes.
+
+### Phase 9 design review — 2026-11-25
+
+- main and origin/main match 125182c after fetch. The Phase 8 changes are committed
+  and shared. Earlier chronological notes about uncommitted work are historical.
+- Shared-file and archived-artifact SHA-256 checks pass. Final passes A/B/C/D
+  33/37/36/38 of 60, calls 0/642/241/322. Preserve both complete collections.
+- Proposed first step is a matched fault-free control on explicit T01–T20,
+  A–D, original trial seeds 7/12/23, fixed model seed 7 and unchanged generation
+  settings: 240 episodes. Clean trial seeds serve as stability repeats.
+- Further design proposals need approval before implementation: generation-seed
+  repetitions in matched clean/faulted pairs; 30 new validated cases spanning
+  multiple families, with 10 development and 20 held-out cases declared before
+  agent evaluation; then cross-model evaluation and optional fault-rate sweep.
+- Temperature-zero generation repetitions do not guarantee distinct random
+  samples. Keep model-generation seeds separate from task/fault seeds in reports.
+- A single-family generated task template exists. More parameter variants from
+  that template alone do not supply coverage of the other task families.
+- Phase 10 retains trigger ablations and matched-budget random selection. Phase 9
+  should preserve full observations and declared splits so those tests are feasible.
+- No Phase 9 collection or generation-code edits started. Branch/implementation
+  choices await discussion. All commands use costaware_env; Shivam pushes.
 
 ### Additional-seed readiness completed — 2026-11-22 (latest)
 
@@ -482,3 +568,193 @@ Renamed the manuscript to costAware_Research_Report.docx. Expanded the hypothesi
   Phases 11–12 optional external benchmark pilot/comparison; Phase 13 final
   statistics, failure taxonomy and clean-machine reproduction.
 - Source changes remain uncommitted on main. Shivam decides commit/branch and pushes.
+
+
+## Report metric explanations and paused development on 2026-11-25
+
+Added only an explanatory metric section to the continuing Word report before the results. Definitions, expanded abbreviations, denominators, worked examples and interpretation limits are editable and black. All existing report body elements and other package parts preserved;23-page render checked.
+Llama planning development d38fb1c837ba4f45836ff12685d73e79 paused at user request after 13/16 finalized episodes. Partial collection is not a final comparison. No production prompt or frozen result changed. All local models unloaded and Ollama stopped. Granite alternative configured but not downloaded or tested. No commit or push.
+
+
+## T18 thinking diagnostic stopped on 2026-11-25
+
+Shivam requested thinking-only T18 with unlimited generation, all four policies, then stopped the work. Context8192, action cap30, fault seed7/rate0.25 retained. A in7964f51811aa45799305aaafb833240c passed:49,739 tokens,308.798 seconds. An interrupted B attempt was retained after an assistant scope misunderstanding; the B/C/D continuation7e4094548cc945a1bf872aef500d51a1 was stopped by the user. This is not a completed four-policy comparison. Partial logs, protocols and source archives retained. All models unloaded and Ollama stopped, with no listener on11434. No new non-thinking run, production setting change, commit or push.
+
+
+## Phase9 thinking mode development pilot on2026-11-28
+
+Done with Shivam.32 episodes on T03/T05 (straightforward) and T12/T18 (difficult), A-D, thinking on/off for both roles, fault seed7/rate0.25. Equal4096 output allowances, 8192 context,30 actions,600s request timeout. No production-source or task rule changes. Non-thinking passes A/B/C/D2/2/2/2 of4; thinking3/3/3/4. Verifier tokens non-thinking0/38309/13495/18617; thinking0/93314/36788/22598. D saves51.4% verifier tokens versus B without thinking and75.8% with thinking. Thinking D versus non-thinking D increases verifier tokens21.4%, total tokens18.7%, elapsed time11.1x while improving success2/4 to4/4. T12 thinking negotiates and passes under all policies; T18 thinking D alone passes, while A stops without replacement and B/C leave duplicates. This is selected single-seed development evidence, not held-out or statistically conclusive.
+All32 episodes audited,237 calls replay and367 model requests accounted for. Zero runtime/verifier errors, generation-length stops or context warnings. Report, CSV, full trajectories, protocols/source and verified ZIP under output/thinking_pilot_8e97b81e10804d4b8efe8ce4d881ac16; ZIP SHA256 4a837b52ede9e7f52de1c18ae580c2ca220bac4ac3919f0526b35d70f701ebeb. Local dashboards refreshed; frozen baseline and Word report unchanged. Models unloaded and Ollama stopped. Next evaluate role-specific thinking, then repetitions/held-out tasks. No commit or push.
+
+## Role-specific thinking comparison designed on 2026-11-28
+
+Design only, requested by Shivam. Add agent-only and verifier-only thinking on T03/T05/T12/T18 under B/C/D,24 new episodes, preserving the earlier equal4096 allowances and other settings. Existing both-off/both-on conditions are development controls subject to source/model/task identity checks and collection-time disclosure. A has no verifier and only two distinct agent conditions, already collected. Primary screening question is whether agent-only thinking retains D's four observed passes with lower verifier and total tokens than both-on. Compare D/B and retain C in each condition; report every failure, role-specific usage, runtime and execution limit. This is not statistical equivalence evidence. Repeat with fresh controls, more seeds and held-out tasks before adopting a setting. Protocol in output/role_thinking_design.json. No inference, source implementation, commit or push for this design; main and origin/main match125182c after fetch.
+
+
+## Role-specific thinking tests completed on2026-11-28
+
+Done with Shivam.24 new episodes completed under the approved design, combining with32 old controls for56 unique cases. Agent-only B/C/D pass4/3/3 of4; verifier-only2/2/2. Agent-only D T18 ends in a terminal TruncatedResponse after two capped agent responses; the retained-success screen is not met. Agent-only verifier tokens B/C/D32168/16437/11484; verifier-only105373/27595/27282. D saves64.3% versus B verifier tokens in agent-only mode, but3/4 versus4/4 success prevents an equivalence claim. Agent-only B passed4/4 using123756 total tokens versus prior both-on B3/4 and228751. All56 re-audited;310 new model requests,one terminal agent error,four verifier errors,seven generation-limit stops,one context warning. Four offline role/identity checks passed. Role settings stored explicitly in every header and request log. Isolated diagnostic runner only; no production prompt, task, simulator or oracle change. Evidence and verified ZIP output/role_thinking_3e3d2bea30d0480287435219d698925a, finalSHA in bundle_manifest.json. Inspect T18 and generation-budget effects before a separately declared follow-up; selected single-seed evidence requires fresh controls, repetitions and held-out tasks. Word report and frozen results unchanged. Models unloaded, Ollama stopped. No branch, commit or push.
+
+
+## Fresh budget follow-up completed on2026-11-28
+
+With Shivam,12 selected development episodes tested T12/D and T18/B,D, agent-only/both-on thinking at4096/6144 agent caps. Context12288 and verifier cap4096 fixed across fresh conditions; other seed/fault/action settings retained. T12 agent-only passes both caps,both-on passes4096 and fails6144 for budget/price. T18 both-on B passes both caps; all other T18 combinations fail,including D in both modes/caps. All six T18 failures leave duplicates;three also violate vendor standing. No truncation/error/context warning reproduced:261 requests,156 tool calls replay, max agent generation2431. Thus no evidence that6144 was needed in these fresh conditions, and increased context is not a separately isolated fix for the earlier8192-context error. Recorded trace shows verifier warning on corrupt quantity0 receipt, then agent creates another order before checking write effects and leaves duplicates. Detection and recovery differ. Two offline budget-setting checks passed. Source/model/task identities and per-role budgets verified. Full report/CSV/trajectories/protocol/source and verified ZIP at output/budget_followup_d7fbaf7337fc46f4b03b99a9fe84e6ab; finalSHA in bundle_manifest.json. Frozen results and Word report unchanged. Qwen unloaded,Ollama stopped. Discuss distinct thinking/non-thinking conditions and verify two model candidates before further comparisons. No new checkpoint,branch,commit or push.
+
+
+## Fixed model/mode protocol v1 and full collection started2026-11-28
+
+Shivam approved all checks and fresh matched non-thinking/thinking Qwen baselines. Protocol experiments/protocols/model_comparison_v1.json frozen before inference. Both modes use8192 context,4096 generated tokens per agent/verifier request,30 actions, model seed7,temp0,600s request timeout. T01-T20,A-D,fault seeds7/12/23,rate0.25. Each mode240 planned episodes;480 total. Preserve failures/errors and do not tune. Production prompts,task rules,policies,recovery and oracle unchanged. 460 offline tests passed.548 saved episodes audited;545 captured-input replays, 280 delivered replanning messages,zero delivery mismatches or detected hidden-state leaks. Nine warnings followed by another creation;model recovery decisions remain outcomes. Durable per-episode collector and frozen source/config hashes added; first completed outcomes cannot be replaced by retries. Active study output/qwen_mode_baselines_v1_2bf05dc9e50d459d90ee780a0bc30342. Check live status.json. Collections are not yet complete. Run IDs {"nonthinking": "ce653999e8b44536b782ab391943e688", "thinking": "bdf7b8cb0d0f4f8e893f6b2285a4f9e9"}. Next finish both collections, run full audit/comparison and publish immutable result bundle. Existing Phase8 release and Word report preserved. No branch,commit or push.
+
+
+## Non-thinking cohort audited on 2026-11-29
+
+Run ce653999e8b44536b782ab391943e688 completed all240 episodes. Offline audit replayed2471 tool events and passed20 reference controls plus negative/empty controls. A/B/C/D passed33/37/36/38 of60; verifier calls0/643/245/323; verifier tokens0/902223/317272/488715. Zero runtime/verifier errors. Thinking bdf7b8cb0d0f4f8e893f6b2285a4f9e9 remains running; consult study/status.json. Do not mark the480-case study complete. Frozen production/source/protocol unchanged; originalPhase8 and Word report preserved. No commit or push.
+
+
+## Active collection checked on2026-11-29
+
+Thinking has 67/240 completed outcomes at this checkpoint. All frozen hashes match; collector session90523 and automatic finalizer32539 are active. Partial telemetry: 5 generation-limit stops; 1 logged verifier error(s); no terminal episode error yet. Capped verifier JSON remains unresolved and prompts replanning. These are incomplete-cohort observations, not final comparisons. Settings unchanged; no new inference worker,commit or push. Consult live status rather than this static count.
+
+
+## User-requested cooling pause on2026-11-29
+
+Shivam requested a pause because the laptop was heated and needed rest. Stopped collector and finalizer,unloaded Qwen and stopped Ollama;verified zero loaded models,processes and11434 listeners. Non-thinking240/240 complete and audited;thinking70/240 complete. Interrupted episode0071,T06/C/seed23, raw attempt retained. Study status is paused;administrative pause ledger saved. Resume only when requested using collector --resume;completed outcomes must not be replaced. Frozen settings unchanged. Automatic finalizer must be restarted with the new server PID or use manual analysis after collection. No commit or push.
+
+
+## Frozen thinking collection resumed on2026-11-29
+
+Shivam explicitly requested resume after cooling pause. All frozen hashes and checkpoint digest verified. Idle Ollama app/server could not see models; restarted with D:/Ollama/models,server20508,single model/request. Collector session43592 resumes episode0071,T06/C/seed23 as attempt0002;original partial attempt and all70 completed thinking outcomes retained. Non-thinking240/240 is already complete and skipped. Automatic finalizer89392 restarted with new server PID;full audit,packaging and shutdown pending collection. Administrative pause/resume/continuation ledgers retained;no protocol retuning,branch,commit or push.
+
+
+## Second user-requested collection pause on2026-11-29
+
+Stopped collector and finalizer,unloaded Qwen and stopped Ollama;verified zero loaded models,processes and listeners11434. Non-thinking240/240 complete and audited;thinking134/240 completed. Interrupted episode-0135, T12/C/seed7,attempt1,raw evidence retained. Study status paused and administrative pause recorded. Resume only on request;preserve completed outcomes and disclose partial-attempt costs. Frozen settings unchanged;no commit or push.
+
+
+## Second frozen thinking resume on2026-11-29
+
+User requested continuing.All frozen hashes and Qwen digest verified;no existing worker/server before restart. Server18812 uses D:/Ollama/models,single model/request.Collector91923 resumed episode-0135, T12/C/seed7,attempt2,preserving old raw attempt and 134 completed thinking outcomes.Non-thinking 240/240 remains complete and skipped.Finalizer40047 targets new server for audit,packaging,shutdown after full collection.No protocol changes,commit or push.
+
+
+## IBM Granite candidate downloaded on2026-11-29
+
+User approved downloading ibm/granite3.3:8b. Ollama pull completed successfully;manifest digest 840c9066413c33c17057926ca491bbc82b1c4072341940ede658f76ea3b54198 and 5 referenced blob sizes verified under D:/Ollama/models. Native metadata saved without loading Granite;Qwen remains the only loaded inference checkpoint. Frozen hashes unchanged. Download overlapped the active Qwen thinking run;coactivity recorded in study/concurrent_activity.jsonl for latency interpretation. Tool/JSON/thinking compatibility is still pending;this is a downloaded candidate,not a completed comparison. Publisher tag ibm/granite3.3:8b differs from older draft granite3.3:8b config;do not use that draft configuration as the frozen comparison profile. No commit or push.
+
+
+## User-requested collection pause on2026-11-30
+
+Stopped collector and finalizer,unloaded Qwen and stopped Ollama;verified zero loaded models,processes and listeners11434. Non-thinking240/240 complete and audited;thinking197/240 completed. Interrupted episode-0198, T17/B/seed12,attempt1,raw evidence retained. Study status paused and administrative pause recorded. Resume only on request;preserve completed outcomes and disclose partial-attempt costs. Frozen settings unchanged;no commit or push.
+
+
+## Frozen thinking resume on2026-11-30
+
+User requested continuing.All frozen hashes and Qwen digest verified;no existing worker/server before restart. Server15200 uses D:/Ollama/models,single model/request.Collector50252 resumed episode-0198, T17/B/seed12,attempt2,preserving old raw attempt and 197 completed thinking outcomes.Non-thinking 240/240 remains complete and skipped.Finalizer66173 targets new server for audit,packaging,shutdown after full collection.No protocol changes,commit or push.
+
+
+## Fresh frozen Qwen mode baselines completed on2026-11-30
+
+Done with Shivam.All480 planned episodes complete and audited under model_comparison_v1;no generation/protocol tuning.Nonthinking run ce653999e8b44536b782ab391943e688 passes A/B/C/D33/37/36/38 of60;thinking bdf7b8cb0d0f4f8e893f6b2285a4f9e9 passes43/53/42/51 of60.Verifier tokens nonthinking0/902223/317272/488715;thinking0/1433175/471706/582857.D saves 45.8% and59.3% versus B respectively,with thinking D51/60 versus B53/60;no equivalence claim.Paired thinking-minus-off D success+21.7pp [8.3,38.3] task-cluster95% interval.All4737 tool events replayed;20 reference controls per mode and negative/empty controls pass.Zero terminal episode errors.Thinking19 length stops,9 near-context requests,6 verifier errors(B5,C1) retained.Nonthinking has zero for these.Administrative partials0071/0135/0198 retained;download/inference coactivity recorded for latency interpretation.Shared release results/qwen_mode_baselines_v1 contains dashboards,per-episode evidence,comparison report and full frozen ZIP SHA256 7d687f51e827dfc66b3eb3832a6ba8bf063221d4533490dc63ce89500b37eaa2.All release checksums verified.Windows initially denied final shutdown;permissioned rerun unloaded/stopped Ollama and verified no listener.OriginalPhase8 release and Word report unchanged.No commit/push.Next review findings and run Granite tool/JSON/thinking compatibility before any new full comparison;other models and held-out work mean Phase9 overall remains incomplete.
+
+
+## Granite readiness did not pass on2026-11-30
+
+IBM ibm/granite3.3:8b tested through unchanged frozen adapter/prompts. Verifier JSON passed;agent returned plain text instead of structured calls;actual agent/verifier thinking switch not verified. Ordinary-chat thinking control worked. Four clean T01 cases(A/B,both modes) failed with zero executed tools and no_tool_call. Native default-template control emitted structured calls but multiple premature actions and missing confidence;not a passing production workflow. No full Granite baseline launched and no template/parser workaround applied. Evidence results/granite_compatibility with source,raw probes,workflow logs and verified ZIP. Shivam chose Nemotron3Nano4B under unchanged protocol;download and compatibility checks next. Original Qwen baseline intact. No commit or push.
+
+
+## Nemotron ready for fixed comparison on2026-11-30
+
+Shivam selected nemotron-3-nano:4b after Granite readiness failure. Downloaded and verified in D:/Ollama/models,digest d94b6dfae26d340fd16599d8cd5301945bb42b6bd7a7c70f2078559562f60cbe. Tools,finish,verifier JSON and actual role-specific thinking switch passed under frozen prompts/adapter. Four clean T01 probes:nonthinking A/B fail with DRAFT orders;thinking A fails after6 tools and B passes. These are performance outcomes,not retuned or pooled into baseline. Full480-case collection authorized;Qwen resources/tasks/policies/seeds/source retained, only model IDs/native metadata substituted. New comparison code passed cluster-dependence,invalid-grid and identical-data end-to-end checks. Analysis plan recorded before candidate baseline inference in output/nemotron_collection_preflight.json. No commit/push.
+
+
+## nemotron-3-nano:4b collection running on2026-11-30
+
+Saved counts nonthinking240/240,thinking28/240;case {"episode_id": "episode-0029", "task_id": "T03", "trial": 2, "seed": 12, "policy": "A"},attempt1.Study qwen_mode_baselines_v1_e1e339f4ccb749d486a1a33b7e934d2a. Collector99986,finalizer17795,server14652 for active sessions;paused workers/server are stopped.Preserve completed outcomes and partial attempts.No frozen settings/source changes,commit or push.
+
+
+## Nemotron non-thinking cohort audited on2026-11-30
+
+All240 episodes completed.A/B/C/D0/0/0/0 passes of60;A has3 runtime HTTP500 errors,B/C/D zero. All2478 logged tool events replay;20 reference controls and negative/empty controls pass.632 invalid calls observed, including invented tool names and whitespace-contaminated quote IDs. No multi-call agent responses observed.Three A/T11 HTTP500 cases have contemporaneous Ollama XML tool-parser failures;cost/quality implications remain distinct from task failures.No confirmed new simulator/oracle defect established and no protocol tuning applied. Detailed diagnostics saved in candidate study/nonthinking_failure_diagnostics.json. Thinking collection continues;do not report a completed comparison yet.
+
+
+## nemotron-3-nano:4b collection running on2026-11-30
+
+Saved counts nonthinking240/240,thinking34/240;case {"episode_id": "episode-0035", "task_id": "T03", "trial": 3, "seed": 23, "policy": "C"},attempt1.Study qwen_mode_baselines_v1_e1e339f4ccb749d486a1a33b7e934d2a. Collector99986,finalizer17795,server14652 for active sessions;paused workers/server are stopped.Preserve completed outcomes and partial attempts.No frozen settings/source changes,commit or push.
+
+
+## Phase9 fixed native comparison verified for publication on2026-11-30
+
+Done by Shivam.Model-comparison grid complete:Qwen480 plusNemotron480 outcomes,all audits and release checksums verified.Nemotron thinking A/B/C/D9/14/10/12 of60;nonthinking all0.Nemotron has27 terminal errors across modes and7 thinking verifier errors,retained. Shared index results/phase9/README.md links both frozen releases,cross-model comparison and Granite exclusion evidence. Existing originalPhase8 release intact. No held-out evaluation or new full matched clean controls claimed. 475 offline tests passed before publication,including the separate Phase10 harness smoke tests. Supplemental planned D-versus-B/C estimates and all model/mode results are indexed in results/phase9/claim_support.md;no equivalence claim is supported.Shivam requested branch shivam/phase9 and then Phase10;branch created from currentmain125182c carrying existing edits.No commit or push yet.
+
+
+## Balanced Phase10 pilot started on2026-11-30
+
+Shivam requested equal easy/difficult coverage in thinking and nonthinking for a quicker general idea instead of the full grid. Fixed before collection:the same T03/T05 and T16/T18 in both modes,seed7,five variants(D,minus risk,minus schema,minus confidence,and expected-rate-matched random),40 episodes total. Nonthinking runs first,then thinking;one Qwen request/model at a time. Existing protocol budgets,prompts,task data,verifier,recovery and oracle unchanged. Both roles change mode together. Full475-test offline suite passed,including scripted collection/audit and resume preservation. Source/config hashes guard real collection. This is an exploratory development pilot,not a full300-case ablation or held-out validation. Random matching concerns expected original-action selection rate,not exact token costs. Results and complete per-episode evidence will be published only after replay audits. Consult output/phase10_balanced_path.txt and child status files for live progress. Phase9 publication remains separate;no push performed.
+
+
+## Scoped Phases10-12 completed on2026-12-01
+
+Done by Shivam.Phase10's40-episode exploratory development pilot is audited and interpreted in results/phase10_review_v1/review.md. The two improved no-schema cases reflect differing agent recovery histories;the schema repair itself was correct. Confidence never activates in full-D pilot traces,so its contribution is not established. Full300-case-per-mode ablations remain unexecuted. No frozen native prompt,task,selector,recovery or oracle was retuned.
+
+Phase11 pins official tau2-bench v2.0.0,commit989d3285ae669e49503324bdb9981bf14fccedeb. Current costaware_env remains Python3.11.15. Shivam authorized a separate clone:costaware_tau312_env,Python3.12.14,with all62 native package versions preserved,18 ABI wheels repaired at the same versions,and48 benchmark/dependency additions. Commands in that runtime use python -s;user-site packages are excluded. Dependency check and official reference/empty-trajectory controls pass. Setup provenance is in results/phase11_tau_retail_v1/environment_setup.json.
+
+The four external episodes use base retail tasks33/34,one seed,local Qwen nonthinking,verificationOFF/ON. These are the two tasks scored only on DB state,selected before inference;not the50-task text-v1 leaderboard frame. All three model roles run sequentially. External ON adds an observation-only verifier with replanning concerns,no automatic tool retry;it is not frozen native D. No native faults or LLM reward judge are used. A startup adapter assumption about absent retail user tools failed before inference;the official user builder fixed it,and the record is retained separately. No completed model outcome was replaced.
+
+All four cases reach the30-step interaction limit and have official reward0. OFF0/2,ON0/2. Strict replay finds the expected database state in34/ON only;its nonterminating farewell exchange still makes official reward0. The other three states fail. OFF uses150436 agent tokens and15623 user tokens;ON uses160491 agent,46231 verifier and17569 user tokens. No runtime/verifier errors or generation/context warnings in this external collection. Local user fabrication of order IDs/purchase details,agent mistakes and14 concerns in14 verifier calls constrain interpretation. Do not claim external reliability gains or assign every failure to the policy.
+
+Shared external release results/phase11_tau_retail_v1 includes full source/data/inputs/traces/usage/verdicts in a frozen ZIP,reference/negative controls and strict replay. Live study output/phase11_tau_pilot_18ed3b9e3baa478bb36a4bde10e8e6ea is complete. Models unloaded/server stopped. Phase12 results/phase12_native_external_v1/comparison.md keeps native and external outcome/cost tables separate,including the extra user-simulator cost and termination-versus-state distinction. No pooled score,equivalence or generalization claim.
+
+Final checks:478 offline tests passed;134 release-file hashes and original62 package versions verified. Working branch shivam/phase12;all work remains uncommitted at base125182c,with earlier Phase9 files staged separately. Branches shivam/phase9,shivam/phase10 andshivam/phase11 also exist but no new commits were made. No push or PR. Required precommit understanding check remains pending;do not commit before it is resolved. Stopped at Phase12 as requested.Phase13 final statistics,clean-machine reproduction and manuscript revision were not started;the existing Word report has not been updated with these new results.
+
+Publication packaging:the115MB external archive is shared as two sub100MB parts with archive_parts.json and experiments/restore_external_archive.py. Reassembly reproduced the original archive hash exactly;the full original is retained locally. All134 current release-file hashes plus the originalPhase8 six hashes verify. No experiment outcomes changed.
+
+## Final research audit and editable chapter, 2026-12-01
+
+Shivam subsequently extended the scope through Phase 13 and requested a concluding
+IEEE-style book chapter. The final working branch is `shivam/final-complete`,
+still at base `125182c` with the authorized changes uncommitted. No push or PR was
+performed. The earlier Phase 12 stopping note describes the prior scope.
+
+`docs/costAware_Book_Chapter.docx` is a 27-page editable manuscript with 20 research
+comparisons, 46 references, 12 native Word tables and five native charts with
+embedded workbooks. All typography and charts use black. The manuscript explains
+the general problem, synthetic data, all tasks, tools, faults, policies, recovery,
+oracle, hardware, models, budgets, metric denominators, results and limitations.
+Three review passes and a final every-page inspection were completed. Its author
+and affiliation lines remain editable blanks pending the team's details.
+
+The Phase 13 release adds all 960 native cases' nonexclusive failure categories,
+claim-to-evidence links, task/hardware inventories, coverage audit, reproduction
+guide, requirements and checksums. Qwen thinking D's 51/60 versus B's 53/60 and
+59.3% verifier-token saving support a scoped tradeoff, not equal reliability.
+All adverse model outcomes, verifier errors and external zero rewards remain.
+
+A newly installed Python 3.11.15 environment, rather than a clone, exercised an
+isolated 118-file source copy. Its source-only suite passed 476 tests; two
+historical-release packaging tests passed in the full 478-test checkout instead.
+The new clean and two faulted scripted grids each passed 80/80, with identical
+faulted semantic fingerprints and replay checks. This is same-host engineering
+reproduction with a reference-action stand-in, not a new model baseline or an
+independent-machine experiment. The original clean-machine exit criterion remains
+open, alongside held-out tasks, full clean real-model controls and full ablations.
+
+Final checks passed 478 tests (one optional pytest-cache permission warning),
+verified 140 prior release hashes including the historical Phase 8 release,
+and confirmed all 62 original native package versions remain unchanged. All 46
+primary reference links responded successfully. Models remain unloaded and the
+Ollama endpoint is stopped. Consult `results/phase13_finalization/README.md` and
+`REPRODUCTION.md` for review and rebuilding. Human authors must review claims and
+publisher requirements before submission. The reviewed release is prepared on
+`shivam/final-complete`; Git history records its local publication commits.
+Shivam performs the remote push. No push or PR was performed by the assistant.
+
+### Hypotheses and complete policy comparisons
+
+At Shivam's request, the chapter now states the plan's original H1-H4 in
+Section 3.1 and assesses their evidence in Section 11.1. Results and conclusions
+explicitly compare D with A, B and C. In Qwen thinking, D's 51/60 versus A's
+43/60 costs approximately 28.6% more total tokens; it is not a saving against
+no verification. The central B/C tradeoffs remain unchanged. H1's trend and
+H4's marginal trigger values remain unresolved; H3 has demonstrated token savings
+but no reliability-equivalence result. All original experimental records remain
+unchanged. The revised manuscript passed numeric/structural reconciliation and
+every page was visually inspected; revision evidence and hashes were refreshed.

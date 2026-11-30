@@ -1,0 +1,105 @@
+{
+  "model": "ibm/granite3.3:8b",
+  "model_digest": "840c9066413c33c17057926ca491bbc82b1c4072341940ede658f76ea3b54198",
+  "recorded_at_utc": "2026-11-30T09:53:24.169666+00:00",
+  "tools_verified": false,
+  "verifier_json_verified": true,
+  "thinking_switch_verified": false,
+  "thinking_switch_by_role": {
+    "plain": true,
+    "agent": false,
+    "verifier": false
+  },
+  "checks": {
+    "nonthinking": {
+      "tool_call_valid": false,
+      "finish_valid": false,
+      "complete_status": {
+        "verdict": {
+          "suspicious": false,
+          "reason": "Vendor V1 is approved, not suspended, and eligible. The observed result matches the tool contract requirements."
+        },
+        "error": null,
+        "error_details": null,
+        "usage": {
+          "input_tokens": 630,
+          "output_tokens": 40
+        },
+        "observable_checks": {
+          "schema_or_sanity_failed": false,
+          "issues": [],
+          "llm_accepted_despite_failed_check": false
+        },
+        "latency_ms": 1574.525
+      },
+      "missing_status_fields": {
+        "verdict": {
+          "suspicious": true,
+          "reason": "The observed result is missing the required fields 'approved', 'suspended', and 'eligible' which are essential for determining the vendor's standing."
+        },
+        "error": null,
+        "error_details": null,
+        "usage": {
+          "input_tokens": 675,
+          "output_tokens": 48
+        },
+        "observable_checks": {
+          "schema_or_sanity_failed": true,
+          "issues": [
+            "result.approved: missing required field",
+            "result.suspended: missing required field",
+            "result.eligible: missing required field"
+          ],
+          "llm_accepted_despite_failed_check": false
+        },
+        "latency_ms": 1405.947
+      }
+    },
+    "thinking": {
+      "tool_call_valid": false,
+      "finish_valid": false,
+      "complete_status": {
+        "verdict": {
+          "suspicious": false,
+          "reason": "Vendor V1 standing is usable with approved=true, suspended=false, eligible=true."
+        },
+        "error": null,
+        "error_details": null,
+        "usage": {
+          "input_tokens": 630,
+          "output_tokens": 39
+        },
+        "observable_checks": {
+          "schema_or_sanity_failed": false,
+          "issues": [],
+          "llm_accepted_despite_failed_check": false
+        },
+        "latency_ms": 1545.748
+      },
+      "missing_status_fields": {
+        "verdict": {
+          "suspicious": true,
+          "reason": "The observed result is missing the required fields 'approved', 'suspended', and 'eligible' which are essential for determining the vendor's standing."
+        },
+        "error": null,
+        "error_details": null,
+        "usage": {
+          "input_tokens": 675,
+          "output_tokens": 48
+        },
+        "observable_checks": {
+          "schema_or_sanity_failed": true,
+          "issues": [
+            "result.approved: missing required field",
+            "result.suspended: missing required field",
+            "result.eligible: missing required field"
+          ],
+          "llm_accepted_despite_failed_check": false
+        },
+        "latency_ms": 1418.832
+      }
+    }
+  },
+  "protocol": "model_comparison_v1",
+  "scope": "Transport compatibility probes, not benchmark outcomes or proof of planning quality."
+}

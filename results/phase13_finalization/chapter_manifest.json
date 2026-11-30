@@ -1,0 +1,17 @@
+{
+  "document": "D:\\costAware\\docs\\costAware_Book_Chapter.docx",
+  "tables": 12,
+  "figures": 5,
+  "literature_papers": 20,
+  "references": 46,
+  "native_episodes": 960,
+  "pilot_episodes": 40,
+  "external_episodes": 4,
+  "source_sha256": {
+    "scripts\\build_book_chapter.py": "ff047e1c180bf29ae617dbf211020fdba12e7e9f114521f74fbdae928d7a1b20",
+    "scripts\\chapter_layout.py": "de8183f7cef298ac330de692ad521a7f110421418a55d3f6e45e8ae5172a8f9c",
+    "docs\\book_chapter\\literature.json": "97062a36742161cd900f84d09ed74105cbdbb0c5a28b2d91fc43590317693442",
+    "results\\phase9\\policy_pair_comparisons.json": "3be6b8cd4d8826508a4b752898abe4bedc279d62ef28b51d693451e89b884c88",
+    "results\\phase12_native_external_v1\\two_track_results.json": "992a5e76b549c3ae0c8183f7d13bbee66c0be2098c9b4c1f6b7e26170cd0db66"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-01",
+  "document": "docs/costAware_Book_Chapter.docx",
+  "reviews": [
+    {
+      "pass_number": 1,
+      "focus": "Initial content and layout review",
+      "corrections": "Removed inherited title color/border and improved table pagination."
+    },
+    {
+      "pass_number": 2,
+      "focus": "Scientific and structural reconciliation",
+      "corrections": "Reconciled 16 native cells and pilot cells; distinguished verifier errors from terminal errors; renumbered references by first appearance and narrowed claims."
+    },
+    {
+      "pass_number": 3,
+      "focus": "Every rendered page, captions and bibliographic presentation",
+      "corrections": "Corrected punctuation spacing, preserved identifiers and paths, removed repeated rounded chart ticks; rechecked corrected manuscript."
+    }
+  ],
+  "final_pages": 27,
+  "final_every_page_visually_inspected": true,
+  "editing": "Native editable Word text, 12 tables and five charts with embedded workbooks; all-black styles.",
+  "primary_reference_links_checked": 46,
+  "primary_reference_http200": 46,
+  "rendered_review_sha256": {
+    "pass1": "1c652761316359f193b7ebe875e0551baf7ab67f781a070ff44d987e40fbe0c4",
+    "pass2": "0cd6477dd3295e424aef0a644292b409e1783d878a4341141cdadf51c218239d",
+    "pass3": "727a80adaf7bf56908f7db829a2907695577f0a5380924a0ca0e2220295845d5",
+    "final": "a32005cd0fd17f064579de9988fb9c1184953ba55a3b188d0968376fc0c947a4",
+    "hypotheses_revision": "46ec5d9aca997e3db9e7183d34d45612fd242aed0b219bb73901327be96c2a63"
+  },
+  "final_docx_sha256": "60eb91142c62bd7cd0c7d86b27269341688711f674b903562697996cb685e04b",
+  "author_block": "Editable blanks pending human author details",
+  "submission_status": "Human author review and publisher-specific submission requirements remain.",
+  "revision_history": [
+    {
+      "previous_document_sha256": "0f4ddb74cf89272f5ff021ff9d87e2fbee89474817ffbd8955b0de809529ba8e",
+      "previous_pages": 26,
+      "revision": "Original H1-H4 hypotheses and explicit A/B/C comparisons",
+      "scope": "Interpretation only; no new experiments or changed recorded outcomes.",
+      "checks": [
+        "Original hypotheses checked against implementation plan section 1",
+        "D-minus-A/B/C values reconciled against frozen paired comparisons",
+        "Revised conclusion distinguishes token savings from reliability equivalence",
+        "Structural audit and every rendered page inspected"
+      ]
+    }
+  ]
+}

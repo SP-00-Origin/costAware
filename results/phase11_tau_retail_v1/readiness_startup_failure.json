@@ -1,0 +1,8 @@
+{
+  "state": "readiness_failed_before_inference",
+  "cause": "Adapter assumed retail had user tools;official get_user_tools raises ValueError when unavailable.",
+  "correction": "Use official build_user helper,which handles domains without user tools. Extend offline check to instantiate the user.",
+  "completed_episodes": 0,
+  "model_requests": 0,
+  "retained": true
+}

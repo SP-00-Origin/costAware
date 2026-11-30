@@ -1,0 +1,56 @@
+{
+  "protocol_id": "phase10_trigger_ablations_v1",
+  "status": "unexecuted_full_grid_design",
+  "primary_scope": "Qwen3 8B non-thinking;fresh D control and four selection variants. Thinking and other-checkpoint ablations are separate extensions,not part of this grid.",
+  "base_config": "experiments/configs/phase10_qwen_trigger_ablations.json",
+  "variants": [
+    "D",
+    "no_risk",
+    "no_schema",
+    "no_confidence",
+    "random_rate_matched"
+  ],
+  "episodes_per_variant": 60,
+  "total_episodes": 300,
+  "order": "Task ID,then fault seed7/12/23,then the five variants in listed order. One request/model at a time.",
+  "intervention": "Change selection only. Disabling schema means removing its selection trigger,not removing observable diagnostics from the verifier. Verifier,recovery,prompts,tools,task data,oracle and budgets remain fixed.",
+  "random_control": {
+    "reference_run": "ce653999e8b44536b782ab391943e688",
+    "reference_policy": "D",
+    "selected_original_actions": 264,
+    "original_actions": 573,
+    "probability": 0.4607329842931937,
+    "random_seed": 1030,
+    "algorithm": "First64 bits of SHA256(random_seed|task_id|fault_seed|zero_based_agent_step),mapped uniformly to[0,1);select when below probability.",
+    "budget_definition": "Match the frozen D expected original-action selection rate. Actual selections,rechecks,calls,tokens and latency can differ because trajectories and check lengths change. This is not an exact token-budget match.",
+    "information_boundary": "Assignment uses task/seed/step and the declared constant only;never fault labels,true state,oracle outcomes or observed risk/error/confidence."
+  },
+  "analysis": {
+    "primary": [
+      "Oracle success per60 planned episodes",
+      "Verifier input plus generated tokens per planned episode"
+    ],
+    "comparisons": "Each variant minus the fresh D control,paired by task and seed. Report historical D separately as repeat variability evidence.",
+    "uncertainty": "Task-cluster percentile bootstrap,2000 draws,seed0;retain all three seeds and paired variants within each sampled task.",
+    "other_outputs": [
+      "Selection rate and achieved random budget",
+      "Actual verifier calls including rechecks",
+      "Total tokens and latency",
+      "Trigger overlaps",
+      "Fault exposure",
+      "Verifier confusion counts",
+      "Terminal/verifier errors",
+      "Context warnings and generation-length stops",
+      "Readable per-episode failure requirements and recovery traces"
+    ],
+    "limits": "No noninferiority margin,no equivalence claim and no claim of exact token-matched placement causality. Known development benchmark;no held-out generalization claim."
+  },
+  "fixed_trace_random_diagnostic": {
+    "reference_run": "ce653999e8b44536b782ab391943e688",
+    "reference_policy": "B",
+    "method": "On each frozen B trajectory,apply the D selector to original observed actions to obtain K selected slots among N. Compare injected-observation coverage with uniform random selection of exactly K of those same N slots;its expected covered faults are K*F/N.",
+    "purpose": "An exact selection-slot budget comparison conditional on identical logged trajectories. Fault labels are used only for offline scoring after selections are formed.",
+    "limits": "Not an interactive counterfactual or token-matched experiment;it does not predict oracle success or agent correction. Uncorrupted actions can still merit verification for workflow safety."
+  },
+  "retention": "Preserve first completed outcomes,errors and administrative partial attempts. Archive source/configs before inference;guard hashes and checkpoint identity. No mid-run tuning. Replay tools/faults,oracle,routing and counters before declaring complete."
+}

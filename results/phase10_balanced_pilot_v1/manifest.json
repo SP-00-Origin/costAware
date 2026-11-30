@@ -1,0 +1,50 @@
+{
+  "protocol": {
+    "protocol_id": "phase10_balanced_pilot_v1",
+    "status": "fixed_before_collection",
+    "tasks": [
+      "T03",
+      "T05",
+      "T16",
+      "T18"
+    ],
+    "easy": [
+      "T03",
+      "T05"
+    ],
+    "hard": [
+      "T16",
+      "T18"
+    ],
+    "seeds": [
+      7
+    ],
+    "modes": [
+      "nonthinking",
+      "thinking"
+    ],
+    "variants": [
+      "D",
+      "no_risk",
+      "no_schema",
+      "no_confidence",
+      "random_rate_matched"
+    ],
+    "total_episodes": 40,
+    "cohort_protocols": {
+      "nonthinking": "experiments/protocols/phase10_balanced_nonthinking_pilot_v1.json",
+      "thinking": "experiments/protocols/phase10_balanced_thinking_pilot_v1.json"
+    },
+    "reason": "Shivam requested equal easy/difficult coverage in both modes for a quicker general idea rather than running the whole grid.",
+    "limits": "Matched tasks across modes;development pilot only. One seed,four tasks per variant/mode. Full-grid and held-out conclusions are not claimed."
+  },
+  "scripted_smoke": false,
+  "file_sha256": {
+    "experiments/run_balanced_ablation_pilot.py": "0a8797e641ecb9cde284be9c0866112ca1afbfc8d517b07c974c021478913fc3",
+    "experiments\\protocols\\phase10_balanced_pilot_v1.json": "73412601c3ee1841e0c886cf771506f99388d68d85ee40cea2d232722662e55f",
+    "experiments/protocols/phase10_balanced_nonthinking_pilot_v1.json": "0a09b07b2074e6f7e712e8a2abe046366788e08a47b9c12c83e01cb9c11a94f9",
+    "experiments/configs/phase10_balanced_nonthinking.json": "7ecb352c83ea78d104baf8aa930e769f88c8bd60029896aa48f156f8daceff7f",
+    "experiments/protocols/phase10_balanced_thinking_pilot_v1.json": "ea0b49875f4186340535be70028a312e7697cea979005a9ce7a99ff20b3db2bb",
+    "experiments/configs/phase10_balanced_thinking.json": "31b69ee3c61dd00ca9497f009d45d2e78b11de5b22e7ee2b9dd72b7f627a78da"
+  }
+}

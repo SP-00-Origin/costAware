@@ -1,0 +1,16 @@
+{
+  "episodes": 20,
+  "replayed_tool_events": 181,
+  "reference_and_negative_controls": 4,
+  "runtime_errors": 0,
+  "length_stops": 0,
+  "context_warnings": 0,
+  "provider_request_errors": 0,
+  "D_signal_overlaps": {
+    "risk": 9,
+    "schema": 4,
+    "none": 18,
+    "risk+schema": 1
+  },
+  "frozen_hashes_verified": true
+}

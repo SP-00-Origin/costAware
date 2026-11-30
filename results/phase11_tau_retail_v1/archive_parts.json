@@ -1,0 +1,19 @@
+{
+  "original_file": "frozen_external_pilot.zip",
+  "original_sha256": "d4e6f3fa577e242ba7c336016245cbd6daae84f5218b5f931f7ab24990b8f0da",
+  "original_bytes": 115232051,
+  "parts": [
+    {
+      "name": "frozen_external_pilot.zip.part01",
+      "bytes": 67108864,
+      "sha256": "932f8bde6fefcfef9fa78d8a3171a94bca84374f617fd3dd4ef52e6fd7ba46a5"
+    },
+    {
+      "name": "frozen_external_pilot.zip.part02",
+      "bytes": 48123187,
+      "sha256": "3a07ced8bc674bb2034ad48e3620b96a42d0bee17b69ba5f234f84d0c7c9ae48"
+    }
+  ],
+  "reason": "GitHub single-file publication limit;byte-identical evidence retained locally and reconstructed from parts.",
+  "retained_original": "D:\\costAware\\output\\phase11_tau_pilot_18ed3b9e3baa478bb36a4bde10e8e6ea\\publication_archive\\frozen_external_pilot.zip"
+}

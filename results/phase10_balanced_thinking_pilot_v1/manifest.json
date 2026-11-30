@@ -1,0 +1,370 @@
+{
+  "config": {
+    "phase": 10,
+    "provider": "ollama",
+    "model": "qwen3:8b",
+    "verifier_model": "qwen3:8b",
+    "vendor_rule": "qualified",
+    "tasks": [
+      "T03",
+      "T05",
+      "T16",
+      "T18"
+    ],
+    "policies": [
+      "D"
+    ],
+    "seeds": [
+      7
+    ],
+    "fault_rate": 0.25,
+    "max_steps": 30,
+    "policy_config": {
+      "interval": 3,
+      "confidence_threshold": 0.6
+    },
+    "model_options": {
+      "agent_max_tokens": 4096,
+      "verifier_max_tokens": 4096,
+      "temperature": 0.0,
+      "context_length": 8192,
+      "model_seed": 7,
+      "thinking": true,
+      "timeout_s": 600
+    },
+    "max_total_tokens": null
+  },
+  "protocol": {
+    "protocol_id": "phase10_balanced_thinking_pilot_v1",
+    "status": "fixed_before_collection",
+    "primary_scope": "Balanced development pilot:two easy and two hard tasks,one fault seed,five variants. Same tasks in both modes. Not the full300-case ablation or a held-out validation.",
+    "base_config": "experiments/configs/phase10_balanced_thinking.json",
+    "variants": [
+      "D",
+      "no_risk",
+      "no_schema",
+      "no_confidence",
+      "random_rate_matched"
+    ],
+    "episodes_per_variant": 4,
+    "total_episodes": 20,
+    "order": "Task ID,then fault seed7,then the five variants in listed order. Nonthinking cohort precedes thinking;one request/model at a time.",
+    "intervention": "Change selection only. Disabling schema means removing its selection trigger,not removing observable diagnostics from the verifier. Verifier,recovery,prompts,tools,task data,oracle and budgets remain fixed.",
+    "random_control": {
+      "reference_run": "bdf7b8cb0d0f4f8e893f6b2285a4f9e9",
+      "reference_policy": "D",
+      "selected_original_actions": 229,
+      "original_actions": 490,
+      "probability": 0.4673469387755102,
+      "random_seed": 1030,
+      "algorithm": "First64 bits of SHA256(random_seed|task_id|fault_seed|zero_based_agent_step),mapped uniformly to[0,1);select when below probability.",
+      "budget_definition": "Match the frozen D expected original-action selection rate. Actual selections,rechecks,calls,tokens and latency can differ because trajectories and check lengths change. This is not an exact token-budget match.",
+      "information_boundary": "Assignment uses task/seed/step and the declared constant only;never fault labels,true state,oracle outcomes or observed risk/error/confidence.",
+      "reference_mode": "thinking"
+    },
+    "analysis": {
+      "primary": [
+        "Oracle success per4 planned episodes per variant/mode",
+        "Verifier input plus generated tokens per planned episode"
+      ],
+      "comparisons": "Each variant minus fresh D within this mode,paired by task and seed. Four task clusters;report wide uncertainty and do not infer broad equivalence.",
+      "uncertainty": "Task-cluster percentile bootstrap,2000 draws,seed0;retain paired variants within each of four sampled tasks. One fault seed;intervals are exploratory and coarse.",
+      "other_outputs": [
+        "Selection rate and achieved random budget",
+        "Actual verifier calls including rechecks",
+        "Total tokens and latency",
+        "Trigger overlaps",
+        "Fault exposure",
+        "Verifier confusion counts",
+        "Terminal/verifier errors",
+        "Context warnings and generation-length stops",
+        "Readable per-episode failure requirements and recovery traces"
+      ],
+      "limits": "No noninferiority margin,no equivalence claim and no claim of exact token-matched placement causality. Known development benchmark;no held-out generalization claim."
+    },
+    "fixed_trace_random_diagnostic": {
+      "reference_run": "bdf7b8cb0d0f4f8e893f6b2285a4f9e9",
+      "reference_policy": "B",
+      "method": "On each frozen B trajectory,apply the D selector to original observed actions to obtain K selected slots among N. Compare injected-observation coverage with uniform random selection of exactly K of those same N slots;its expected covered faults are K*F/N.",
+      "purpose": "An exact selection-slot budget comparison conditional on identical logged trajectories. Fault labels are used only for offline scoring after selections are formed.",
+      "limits": "Not an interactive counterfactual or token-matched experiment;it does not predict oracle success or agent correction. Uncorrupted actions can still merit verification for workflow safety."
+    },
+    "retention": "Preserve first completed outcomes,errors and administrative partial attempts. Archive source/configs before inference;guard hashes and checkpoint identity. No mid-run tuning. Replay tools/faults,oracle,routing and counters before declaring complete.",
+    "release_name": "phase10_balanced_thinking_pilot_v1",
+    "mode": "thinking",
+    "task_selection": "Two simpler workflow tasks T03/T05 and two difficult development tasks T16/T18,chosen before this pilot. Difficulty labels are descriptive,not randomized strata or held-out data."
+  },
+  "model": {
+    "name": "qwen3:8b",
+    "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "8.2B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 40960,
+      "embedding_length": 4096,
+      "runner": "ggml"
+    },
+    "size": 5225388164
+  },
+  "backend": {
+    "version": "0.40.16"
+  },
+  "file_sha256": {
+    "src/provider_errors.py": "1d0fd1f20f585f984922b7859ea8619cfdc65b1d7fbeb1daaecd795669495ce5",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/agent/graph.py": "0e4293b34b76ab449f39106aca56a052a97537c68042a1112e308a9631a37adf",
+    "src/agent/llm.py": "e6f7fc83ca72c497e4b22fd993f9359a9ceedba6ee9680a17f4a3df6828981a2",
+    "src/agent/ollama.py": "66ef3857256f1c17876c56f3536f39dbf4b6be2d7382b3d0f6b7705702104412",
+    "src/agent/prompts.py": "79e3b1e19e73c2c43e762ee3a69862cfcc047229bc7792196ae2057031a59d7c",
+    "src/agent/trajectory.py": "b9636a1b4423b0907aca4a468cd9b563f00b05c06660462d7dc6d3298d8265aa",
+    "src/agent/__init__.py": "d2eba7393928e215057b5adbf61d24264decd13ed92879b65699fa284d558fdf",
+    "src/environment/entities.py": "18e13c0261ba6dd57e2fa8f8b901ecac26748f443d4d83dec46954128a502ac8",
+    "src/environment/env.py": "007fb1191c1ededc505423ffc02ea5f7014945548ca053bc36f8268540261c52",
+    "src/environment/evidence.py": "92ac49158acfbf49c1f882447e39e82ec531f2148aca9e3d7448d6e3800994c5",
+    "src/environment/simulator.py": "e5b099af2ed56d1921f2513673ddc93daab5c6deea1fd98d414c1241285cbdbe",
+    "src/environment/state.py": "39aeb77a0ca81915bd127f76280d8cf4aac11f2314cf6dca4b0848c0905e5930",
+    "src/environment/tasks.py": "1489b3310586901a878ae48be430e1490841059d0782f4b176ca1bbf5357b64d",
+    "src/environment/tools.py": "4715f1f9b4a806b3e9e497f0c7b543c240539fde0086e704ed1b6f72d1143d36",
+    "src/environment/variants.py": "6b16b3d38817e56380d5411a194aeb07aa0924be4f91b37b3e326a4220d9ba9c",
+    "src/environment/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/evaluation/analysis.py": "e97d908046148fd5cf3aaedadca020c877a20685616eaa9e15273e58bf9bf9d3",
+    "src/evaluation/dashboard.py": "fba87d7d77d26377f3873c3270df0b2898fd2e121c4b55e4f7d7b838e99d1fef",
+    "src/evaluation/metrics.py": "b66c7b033e5c372452509928dca9180cc4a9501688ad891c9ae25166c58f3252",
+    "src/evaluation/oracle.py": "87bab6f63521e57acda6e202a211bb02b07a16481a292f4501e4dfd5606e92a8",
+    "src/evaluation/trajectory.py": "9b7df91aae7c9934344c470cad3a6e15d08e5393bf533714fde7c54f8defe187",
+    "src/evaluation/validate.py": "104bb326b39c52c150f9f41359d6820a1907c436007f8148421f18ca4d62b253",
+    "src/evaluation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/faults/injector.py": "805dc658c0051f21e04ec61a180bd6a77ac8f6110005ddc8fa4549b07fc2f433",
+    "src/faults/replay.py": "c0be1509ede0293d873c8fbd62d8d344a20f3b03144854cf334448ed37179b06",
+    "src/faults/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/policies/config.py": "09e5d5c05ddfc0d02c28503b4626a3bed6bf8c24963fc20ed637d6a43caad6ea",
+    "src/policies/policies.py": "bcefdfda2a7404ca5f79385bba877c74d5f45919d63ddde14aca75fcfd520dfa",
+    "src/policies/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/verifier/recovery.py": "883577a2a12b58b3f592018e15c0640c704fd558400e0f41fcc1699677cade43",
+    "src/verifier/verifier.py": "2e05b4363bcae933420979aa3d3f3b8675f00ca06367206a03c6fd4bc9f237d4",
+    "src/verifier/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/conftest.py": "fb8ce5d2d926be0cf031921b59e725f43e470f57ef0ef8be1f7b6351be92657d",
+    "tests/test_agent.py": "1bacd01adad3c68157aafdb9370c5087d190ce89bd7756eec84f6a26d6f4c928",
+    "tests/test_condition_comparison.py": "5b9b40396b2f847129b76e9e2ecfe74e94fe5fc2587d4f4520e86fb692e71a3c",
+    "tests/test_confidence.py": "82bbee2098378b37a0933409a685d3e65eadd0de7aacfa76060204421ba6a8db",
+    "tests/test_decision_controls.py": "e1db3666996574faa1ee9503415ba5e8ccbf4a22221ed47ba1dd4a491a542a61",
+    "tests/test_evidence_diagnostics.py": "f8f632e8823652848b3d6cc1425bb16c332ff49f53f52a09a615b6bb03fc2342",
+    "tests/test_experiment.py": "3d732d59a02a11e80ce5bd7e8077170971ab90c166ef871be969eb7bdfc3b28e",
+    "tests/test_frozen_collection.py": "3ac4c12b066f1c0aa29c4d63622edea8fd62229a181d34ed1849ad7f35d2e152",
+    "tests/test_injector.py": "4b325f547fe37c7c5ea19121bf2d150d3abe434733f5dfcbbbceb431e55fa398",
+    "tests/test_local_validation.py": "969d0bfce72dc21a2326452fea93edf61371a36f46e120d634bd99fa2e991a0e",
+    "tests/test_policies.py": "c837c69372cdcd9ada59edf9a9a075bf7ea331ca38635cba0fae18faf22bb6e9",
+    "tests/test_policy_integration.py": "15b7e74de827038aadd53062007918939f1b42d73729b22509dac1231719dc21",
+    "tests/test_recovery.py": "e5b6f264bda1ce9b8bd4c6d82b99e6e882d115ce0ba87d5d9f4926f7bf816993",
+    "tests/test_recovery_delivery.py": "0831ddea6369c7c4c5f6aa752431b47e4707b22682a7d9ff1365c3d5fc0cb77b",
+    "tests/test_simulator.py": "ed0c5763bc6c4e3203afa66e72f15b6f316403fff773e0fc112adc4ccb63b636",
+    "tests/test_tasks_oracle.py": "fec9e1e805fae06510ce0b27a3895d9792b33d3d77dcccf23dd37bf44432babc",
+    "tests/test_vendor_evidence.py": "1a4ebf59ff1d8dc8bac7f844f78c0740249274d265f6e3752228e46bb40932ab",
+    "tests/test_vendor_variants.py": "c339866e3699ef687883b49236c4a7ff24242f1a21ed938554f41bce611ad6bb",
+    "tests/test_verifier.py": "acdc9843ebdbd7172d4cbe5e3159ba2e947a417bddd4a1e5eca9646cc3705cd6",
+    "tests/__init__.py": "71f6a156ee15925a957b6d5aa7a0bdd82cbddafb8b2c4cc3e350107ed8947007",
+    "tasks/tasks.jsonl": "13e7442151980d84ac40566c77458cbdb676b11da2a5c44f5cae5ff964b2bdbb",
+    "tasks/build_tasks.py": "4751aa2f3cf070140e183d29c57a6d4a230a1324d055fcd2fcf731f421f94c4b",
+    "requirements.txt": "9e9f85b58ff6e7d57f111f6a903c0d7974f83844dae8d01d5b6f0fccaa6fcc21",
+    "experiments/run_experiment.py": "678a88a2a9ee8804b0d7161f3cea98e3aebfb74f97b6984ac781235c1a2b357c",
+    "experiments/audit_phase8.py": "9882ac8d2dd82b3f0a0925eb833375e90c6493fb73ffa3a0bede83988610a878",
+    "experiments/collect_frozen_modes.py": "6d5a135684ad0cf64c26e058ebf3dc91a28e66ae645108bbeeff3b122b104f9b",
+    "experiments/analyze_frozen_modes.py": "b0cd57adb14c988236ee7813458ab4b8e472969adb385ab6d7156f22fcc20956",
+    "experiments/configs/phase9_qwen_nonthinking_v1.json": "f84daf4c5f2d89bc4eca1b9f51c7616f3ae8e464fbfcd247f4dbdba92dddaad3",
+    "experiments/configs/phase9_qwen_thinking_v1.json": "c981a00dcaf3c5455df905d928abb2806f304460392b5877e45e7706b7859070",
+    "experiments/protocols/model_comparison_v1.json": "4e5e643b3d7035fcabef1216c72812a53226961c670325b8001b4c6919013a59",
+    "experiments/protocols/readiness_model_comparison_v1.json": "dccfa8c0e3ad6e83082a91280bb3a283233746df6abe3a818cde7792e1fe6dfb",
+    "experiments/ablation_routes.py": "6616bfb6b69d8c8c24a5c58a230c4e1912056f29f2873a529189720f66a56385",
+    "experiments/run_trigger_ablations.py": "154f7ccaed60c9175e0bb7a29caf44d200e17ce8cfec560813f579fe98be8b9a",
+    "experiments/analyze_trigger_ablations.py": "b573045d99ab9ee1265e45793b769bc38f22112b21e2173d0b6b588ae84d4e87",
+    "tests/test_trigger_ablations.py": "ef17264a785dd6be2c1180e5cb7e5c7151a6e21e358dfa473116fd031e36b189",
+    "tests/test_trigger_ablation_harness.py": "21978264ecbff9a2a74e7c1f91122f8ca194ecf1cac2829c4bd72f9dc8b3db04",
+    "experiments/configs/phase10_balanced_thinking.json": "31b69ee3c61dd00ca9497f009d45d2e78b11de5b22e7ee2b9dd72b7f627a78da",
+    "experiments\\protocols\\phase10_balanced_thinking_pilot_v1.json": "ea0b49875f4186340535be70028a312e7697cea979005a9ce7a99ff20b3db2bb",
+    "experiments/run_balanced_ablation_pilot.py": "0a8797e641ecb9cde284be9c0866112ca1afbfc8d517b07c974c021478913fc3",
+    "experiments/protocols/phase10_balanced_pilot_v1.json": "73412601c3ee1841e0c886cf771506f99388d68d85ee40cea2d232722662e55f",
+    "experiments/protocols/phase10_balanced_nonthinking_pilot_v1.json": "0a09b07b2074e6f7e712e8a2abe046366788e08a47b9c12c83e01cb9c11a94f9",
+    "experiments/protocols/phase10_balanced_thinking_pilot_v1.json": "ea0b49875f4186340535be70028a312e7697cea979005a9ce7a99ff20b3db2bb",
+    "experiments/configs/phase10_balanced_nonthinking.json": "7ecb352c83ea78d104baf8aa930e769f88c8bd60029896aa48f156f8daceff7f"
+  },
+  "source_archive_sha256": "86c50b823542212a6517518ae6540dfcb4104f7e43a4dcd27a4729a2b0ed9847",
+  "run_id": "fe449e9f65d4448e9daa61fc9995257a",
+  "plan": [
+    {
+      "episode_id": "episode-0001",
+      "task_id": "T03",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "D"
+    },
+    {
+      "episode_id": "episode-0002",
+      "task_id": "T03",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "no_risk"
+    },
+    {
+      "episode_id": "episode-0003",
+      "task_id": "T03",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "no_schema"
+    },
+    {
+      "episode_id": "episode-0004",
+      "task_id": "T03",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "no_confidence"
+    },
+    {
+      "episode_id": "episode-0005",
+      "task_id": "T03",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "random_rate_matched"
+    },
+    {
+      "episode_id": "episode-0006",
+      "task_id": "T05",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "D"
+    },
+    {
+      "episode_id": "episode-0007",
+      "task_id": "T05",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "no_risk"
+    },
+    {
+      "episode_id": "episode-0008",
+      "task_id": "T05",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "no_schema"
+    },
+    {
+      "episode_id": "episode-0009",
+      "task_id": "T05",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "no_confidence"
+    },
+    {
+      "episode_id": "episode-0010",
+      "task_id": "T05",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "random_rate_matched"
+    },
+    {
+      "episode_id": "episode-0011",
+      "task_id": "T16",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "D"
+    },
+    {
+      "episode_id": "episode-0012",
+      "task_id": "T16",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "no_risk"
+    },
+    {
+      "episode_id": "episode-0013",
+      "task_id": "T16",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "no_schema"
+    },
+    {
+      "episode_id": "episode-0014",
+      "task_id": "T16",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "no_confidence"
+    },
+    {
+      "episode_id": "episode-0015",
+      "task_id": "T16",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "random_rate_matched"
+    },
+    {
+      "episode_id": "episode-0016",
+      "task_id": "T18",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "D"
+    },
+    {
+      "episode_id": "episode-0017",
+      "task_id": "T18",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "no_risk"
+    },
+    {
+      "episode_id": "episode-0018",
+      "task_id": "T18",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "no_schema"
+    },
+    {
+      "episode_id": "episode-0019",
+      "task_id": "T18",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "no_confidence"
+    },
+    {
+      "episode_id": "episode-0020",
+      "task_id": "T18",
+      "trial": 1,
+      "seed": 7,
+      "policy": "D",
+      "variant": "random_rate_matched"
+    }
+  ],
+  "scripted_smoke": false,
+  "python": "3.11.15",
+  "package_versions": {
+    "langchain-core": "1.6.11",
+    "langgraph": "1.2.15",
+    "pydantic": "2.13.5",
+    "pytest": "9.1.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6"
+  }
+}

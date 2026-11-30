@@ -1,0 +1,397 @@
+{
+  "reference": "qwen3:8b",
+  "candidate": "nemotron-3-nano:4b",
+  "protocol_sha256": "4e5e643b3d7035fcabef1216c72812a53226961c670325b8001b4c6919013a59",
+  "paired_candidate_minus_reference": {
+    "nonthinking": {
+      "A": {
+        "success": {
+          "estimate": -0.55,
+          "ci95": [
+            -0.75,
+            -0.35
+          ]
+        },
+        "verifier_tokens": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "total_tokens": {
+          "estimate": 29716.966666666667,
+          "ci95": [
+            17716.073333333334,
+            42279.23916666666
+          ]
+        },
+        "seconds": {
+          "estimate": 2.9488,
+          "ci95": [
+            0.03922208333333334,
+            5.878721249999999
+          ]
+        }
+      },
+      "B": {
+        "success": {
+          "estimate": -0.6166666666666667,
+          "ci95": [
+            -0.8,
+            -0.4166666666666667
+          ]
+        },
+        "verifier_tokens": {
+          "estimate": -398.31666666666666,
+          "ci95": [
+            -6153.723333333333,
+            5400.790833333333
+          ]
+        },
+        "total_tokens": {
+          "estimate": 7725.466666666666,
+          "ci95": [
+            -10127.535,
+            25761.41791666666
+          ]
+        },
+        "seconds": {
+          "estimate": -7.46995,
+          "ci95": [
+            -15.1737725,
+            -0.0906512500000034
+          ]
+        }
+      },
+      "C": {
+        "success": {
+          "estimate": -0.6,
+          "ci95": [
+            -0.78375,
+            -0.4
+          ]
+        },
+        "verifier_tokens": {
+          "estimate": 54.88333333333333,
+          "ci95": [
+            -1873.9679166666667,
+            2135.819999999996
+          ]
+        },
+        "total_tokens": {
+          "estimate": 12144.866666666667,
+          "ci95": [
+            -3132.8479166666666,
+            28440.130833333333
+          ]
+        },
+        "seconds": {
+          "estimate": -2.9845333333333333,
+          "ci95": [
+            -7.650441666666668,
+            1.841805833333333
+          ]
+        }
+      },
+      "D": {
+        "success": {
+          "estimate": -0.6333333333333333,
+          "ci95": [
+            -0.8166666666666667,
+            -0.43333333333333335
+          ]
+        },
+        "verifier_tokens": {
+          "estimate": 2028.1833333333334,
+          "ci95": [
+            -2617.3583333333336,
+            6832.379166666662
+          ]
+        },
+        "total_tokens": {
+          "estimate": 15798.583333333334,
+          "ci95": [
+            -3314.0383333333334,
+            37883.04666666665
+          ]
+        },
+        "seconds": {
+          "estimate": -1.4057833333333336,
+          "ci95": [
+            -7.998962083333335,
+            5.667885833333332
+          ]
+        }
+      }
+    },
+    "thinking": {
+      "A": {
+        "success": {
+          "estimate": -0.5666666666666667,
+          "ci95": [
+            -0.7166666666666667,
+            -0.4166666666666667
+          ]
+        },
+        "verifier_tokens": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "total_tokens": {
+          "estimate": 295.75,
+          "ci95": [
+            -8217.845833333333,
+            9477.459999999997
+          ]
+        },
+        "seconds": {
+          "estimate": -133.61021666666667,
+          "ci95": [
+            -180.77671958333335,
+            -90.87782125000004
+          ]
+        }
+      },
+      "B": {
+        "success": {
+          "estimate": -0.65,
+          "ci95": [
+            -0.7833333333333333,
+            -0.5166666666666667
+          ]
+        },
+        "verifier_tokens": {
+          "estimate": -11598.366666666667,
+          "ci95": [
+            -18536.620000000003,
+            -5765.623333333343
+          ]
+        },
+        "total_tokens": {
+          "estimate": -17648.55,
+          "ci95": [
+            -36651.07083333333,
+            -1690.150000000031
+          ]
+        },
+        "seconds": {
+          "estimate": -288.8067333333333,
+          "ci95": [
+            -384.9474266666666,
+            -205.79506458333339
+          ]
+        }
+      },
+      "C": {
+        "success": {
+          "estimate": -0.5333333333333333,
+          "ci95": [
+            -0.7166666666666667,
+            -0.35
+          ]
+        },
+        "verifier_tokens": {
+          "estimate": -2384.5666666666666,
+          "ci95": [
+            -4658.47875,
+            -211.82125000000025
+          ]
+        },
+        "total_tokens": {
+          "estimate": -1627.9333333333334,
+          "ci95": [
+            -13401.591666666665,
+            8909.269166666663
+          ]
+        },
+        "seconds": {
+          "estimate": -167.07039999999995,
+          "ci95": [
+            -232.82703416666672,
+            -108.44445666666664
+          ]
+        }
+      },
+      "D": {
+        "success": {
+          "estimate": -0.65,
+          "ci95": [
+            -0.7833333333333333,
+            -0.5166666666666667
+          ]
+        },
+        "verifier_tokens": {
+          "estimate": -3681.45,
+          "ci95": [
+            -6569.925,
+            -1118.395833333335
+          ]
+        },
+        "total_tokens": {
+          "estimate": -5119.166666666667,
+          "ci95": [
+            -17555.654583333333,
+            5947.812083333316
+          ]
+        },
+        "seconds": {
+          "estimate": -165.30705000000003,
+          "ci95": [
+            -230.44094124999998,
+            -107.97096
+          ]
+        }
+      }
+    }
+  },
+  "totals": [
+    {
+      "mode": "nonthinking",
+      "model": "qwen3:8b",
+      "policy": "A",
+      "success": 33.0,
+      "verifier_tokens": 0,
+      "total_tokens": 1787501,
+      "seconds": 654.1129999999998
+    },
+    {
+      "mode": "nonthinking",
+      "model": "nemotron-3-nano:4b",
+      "policy": "A",
+      "success": 0.0,
+      "verifier_tokens": 0,
+      "total_tokens": 3570519,
+      "seconds": 831.0409999999999
+    },
+    {
+      "mode": "nonthinking",
+      "model": "qwen3:8b",
+      "policy": "B",
+      "success": 37.0,
+      "verifier_tokens": 902223,
+      "total_tokens": 2911617,
+      "seconds": 1657.7150000000001
+    },
+    {
+      "mode": "nonthinking",
+      "model": "nemotron-3-nano:4b",
+      "policy": "B",
+      "success": 0.0,
+      "verifier_tokens": 878324,
+      "total_tokens": 3375145,
+      "seconds": 1209.5179999999998
+    },
+    {
+      "mode": "nonthinking",
+      "model": "qwen3:8b",
+      "policy": "C",
+      "success": 36.0,
+      "verifier_tokens": 317272,
+      "total_tokens": 2286160,
+      "seconds": 1036.8480000000002
+    },
+    {
+      "mode": "nonthinking",
+      "model": "nemotron-3-nano:4b",
+      "policy": "C",
+      "success": 0.0,
+      "verifier_tokens": 320565,
+      "total_tokens": 3014852,
+      "seconds": 857.7760000000003
+    },
+    {
+      "mode": "nonthinking",
+      "model": "qwen3:8b",
+      "policy": "D",
+      "success": 38.0,
+      "verifier_tokens": 488715,
+      "total_tokens": 2474499,
+      "seconds": 1156.002
+    },
+    {
+      "mode": "nonthinking",
+      "model": "nemotron-3-nano:4b",
+      "policy": "D",
+      "success": 0.0,
+      "verifier_tokens": 610406,
+      "total_tokens": 3422414,
+      "seconds": 1071.6549999999997
+    },
+    {
+      "mode": "thinking",
+      "model": "qwen3:8b",
+      "policy": "A",
+      "success": 43.0,
+      "verifier_tokens": 0,
+      "total_tokens": 2002743,
+      "seconds": 10751.483999999999
+    },
+    {
+      "mode": "thinking",
+      "model": "nemotron-3-nano:4b",
+      "policy": "A",
+      "success": 9.0,
+      "verifier_tokens": 0,
+      "total_tokens": 2020488,
+      "seconds": 2734.8709999999996
+    },
+    {
+      "mode": "thinking",
+      "model": "qwen3:8b",
+      "policy": "B",
+      "success": 53.0,
+      "verifier_tokens": 1433175,
+      "total_tokens": 3716925,
+      "seconds": 22138.969
+    },
+    {
+      "mode": "thinking",
+      "model": "nemotron-3-nano:4b",
+      "policy": "B",
+      "success": 14.0,
+      "verifier_tokens": 737273,
+      "total_tokens": 2658012,
+      "seconds": 4810.5650000000005
+    },
+    {
+      "mode": "thinking",
+      "model": "qwen3:8b",
+      "policy": "C",
+      "success": 42.0,
+      "verifier_tokens": 471706,
+      "total_tokens": 2562602,
+      "seconds": 14262.583000000002
+    },
+    {
+      "mode": "thinking",
+      "model": "nemotron-3-nano:4b",
+      "policy": "C",
+      "success": 10.0,
+      "verifier_tokens": 328632,
+      "total_tokens": 2464926,
+      "seconds": 4238.359
+    },
+    {
+      "mode": "thinking",
+      "model": "qwen3:8b",
+      "policy": "D",
+      "success": 51.0,
+      "verifier_tokens": 582857,
+      "total_tokens": 2575039,
+      "seconds": 13524.364000000001
+    },
+    {
+      "mode": "thinking",
+      "model": "nemotron-3-nano:4b",
+      "policy": "D",
+      "success": 12.0,
+      "verifier_tokens": 361970,
+      "total_tokens": 2267889,
+      "seconds": 3605.941
+    }
+  ]
+}

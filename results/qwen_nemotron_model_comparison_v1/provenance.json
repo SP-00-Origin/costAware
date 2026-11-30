@@ -1,0 +1,54 @@
+{
+  "studies": {
+    "reference": "D:\\costAware\\output\\qwen_mode_baselines_v1_2bf05dc9e50d459d90ee780a0bc30342",
+    "candidate": "D:\\costAware\\output\\qwen_mode_baselines_v1_e1e339f4ccb749d486a1a33b7e934d2a"
+  },
+  "analyses": {
+    "reference": {
+      "release": "D:\\costAware\\results\\qwen_mode_baselines_v1",
+      "bundle_sha256": "7d687f51e827dfc66b3eb3832a6ba8bf063221d4533490dc63ce89500b37eaa2"
+    },
+    "candidate": {
+      "release": "D:\\costAware\\results\\nemotron-3-nano_4b_mode_baselines_v1",
+      "bundle_sha256": "de2d37ba9de27b3d4f2ba6d20f5bcf2ba0bd118f99f5028b30418f1ae06419f6"
+    }
+  },
+  "models": {
+    "reference": {
+      "name": "qwen3:8b",
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "8.2B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 40960,
+        "embedding_length": 4096,
+        "runner": "ggml"
+      },
+      "size": 5225388164
+    },
+    "candidate": {
+      "name": "nemotron-3-nano:4b",
+      "digest": "d94b6dfae26d340fd16599d8cd5301945bb42b6bd7a7c70f2078559562f60cbe",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "nemotron_h",
+        "families": [
+          "nemotron_h"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 262144,
+        "embedding_length": 3136,
+        "runner": "llamacpp"
+      },
+      "size": 2837597147
+    }
+  }
+}

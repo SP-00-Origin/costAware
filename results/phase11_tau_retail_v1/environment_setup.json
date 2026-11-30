@@ -1,0 +1,12 @@
+{
+  "environment": "D:\\Minianaconda\\envs\\costaware_tau312_env",
+  "python": "3.12.14",
+  "native_packages": 62,
+  "all_native_package_versions_preserved": true,
+  "source_environment_changed": false,
+  "user_site_enabled": false,
+  "additional_packages": 48,
+  "copied_by": "Conda clone;Python3.12 upgrade in clone;18 Python-ABI wheels replaced with same versions;missing source packages installed by version",
+  "benchmark": "tau2==2.0.0",
+  "dependency_check": "pip check passed"
+}

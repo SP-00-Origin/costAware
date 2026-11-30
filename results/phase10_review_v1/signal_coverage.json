@@ -1,0 +1,106 @@
+{
+  "nonthinking": {
+    "D": {
+      "episodes": 4,
+      "passed": 2,
+      "independent_signals": {
+        "risk": 10,
+        "schema": 5
+      },
+      "easy_passed": 2,
+      "hard_passed": 0
+    },
+    "no_risk": {
+      "episodes": 4,
+      "passed": 2,
+      "independent_signals": {
+        "risk": 12,
+        "schema": 5
+      },
+      "easy_passed": 2,
+      "hard_passed": 0
+    },
+    "no_schema": {
+      "episodes": 4,
+      "passed": 3,
+      "independent_signals": {
+        "risk": 14,
+        "schema": 6
+      },
+      "easy_passed": 2,
+      "hard_passed": 1
+    },
+    "no_confidence": {
+      "episodes": 4,
+      "passed": 2,
+      "independent_signals": {
+        "risk": 10,
+        "schema": 5
+      },
+      "easy_passed": 2,
+      "hard_passed": 0
+    },
+    "random_rate_matched": {
+      "episodes": 4,
+      "passed": 2,
+      "independent_signals": {
+        "risk": 11,
+        "schema": 4
+      },
+      "easy_passed": 2,
+      "hard_passed": 0
+    }
+  },
+  "thinking": {
+    "D": {
+      "episodes": 4,
+      "passed": 3,
+      "independent_signals": {
+        "risk": 13,
+        "schema": 6
+      },
+      "easy_passed": 2,
+      "hard_passed": 1
+    },
+    "no_risk": {
+      "episodes": 4,
+      "passed": 3,
+      "independent_signals": {
+        "risk": 12,
+        "schema": 10
+      },
+      "easy_passed": 2,
+      "hard_passed": 1
+    },
+    "no_schema": {
+      "episodes": 4,
+      "passed": 4,
+      "independent_signals": {
+        "risk": 11,
+        "schema": 6
+      },
+      "easy_passed": 2,
+      "hard_passed": 2
+    },
+    "no_confidence": {
+      "episodes": 4,
+      "passed": 3,
+      "independent_signals": {
+        "risk": 13,
+        "schema": 6
+      },
+      "easy_passed": 2,
+      "hard_passed": 1
+    },
+    "random_rate_matched": {
+      "episodes": 4,
+      "passed": 3,
+      "independent_signals": {
+        "risk": 13,
+        "schema": 14
+      },
+      "easy_passed": 2,
+      "hard_passed": 1
+    }
+  }
+}

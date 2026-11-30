@@ -1,0 +1,23 @@
+# Keep recorded generation-source and frozen-result bytes stable across checkouts.
+src/** -text
+tests/** -text
+tasks/tasks.jsonl -text
+tasks/build_tasks.py -text
+requirements.txt -text
+experiments/*.py -text
+experiments/configs/phase9_qwen_*thinking_v1.json -text
+experiments/protocols/** -text
+results/qwen_mode_baselines_v1/** -text
+results/nemotron-3-nano_4b_mode_baselines_v1/** -text
+results/qwen_nemotron_model_comparison_v1/** -text
+results/granite_compatibility/** -text
+results/phase9/** -text
+experiments/configs/phase10_*.json -text
+results/phase10_*/** -text
+results/phase11_*/** -text
+results/phase12_*/** -text
+results/phase13_*/** -text
+docs/book_chapter/** -text
+scripts/chapter_layout.py -text
+scripts/build_book_chapter.py -text
+scripts/audit_book_chapter.py -text

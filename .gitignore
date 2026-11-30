@@ -35,3 +35,6 @@ memory/
 
 # Local tool settings
 .claude/
+
+# Local experiment scratch;curated frozen releases live in results/
+output/

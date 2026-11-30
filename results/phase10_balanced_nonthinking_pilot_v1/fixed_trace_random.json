@@ -1,0 +1,557 @@
+{
+  "available": true,
+  "run_id": "ce653999e8b44536b782ab391943e688",
+  "rows": [
+    {
+      "task": "T01",
+      "seed": 7,
+      "original_slots": 10,
+      "selected_slots": 6,
+      "injected_faults": 3,
+      "D_covered": 3,
+      "exact_K_random_expected_covered": 1.8
+    },
+    {
+      "task": "T01",
+      "seed": 12,
+      "original_slots": 8,
+      "selected_slots": 4,
+      "injected_faults": 1,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.5
+    },
+    {
+      "task": "T01",
+      "seed": 23,
+      "original_slots": 9,
+      "selected_slots": 4,
+      "injected_faults": 3,
+      "D_covered": 2,
+      "exact_K_random_expected_covered": 1.3333333333333333
+    },
+    {
+      "task": "T02",
+      "seed": 7,
+      "original_slots": 2,
+      "selected_slots": 1,
+      "injected_faults": 1,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.5
+    },
+    {
+      "task": "T02",
+      "seed": 12,
+      "original_slots": 12,
+      "selected_slots": 6,
+      "injected_faults": 2,
+      "D_covered": 2,
+      "exact_K_random_expected_covered": 1.0
+    },
+    {
+      "task": "T02",
+      "seed": 23,
+      "original_slots": 9,
+      "selected_slots": 5,
+      "injected_faults": 2,
+      "D_covered": 2,
+      "exact_K_random_expected_covered": 1.1111111111111112
+    },
+    {
+      "task": "T03",
+      "seed": 7,
+      "original_slots": 1,
+      "selected_slots": 1,
+      "injected_faults": 0,
+      "D_covered": 0,
+      "exact_K_random_expected_covered": 0.0
+    },
+    {
+      "task": "T03",
+      "seed": 12,
+      "original_slots": 1,
+      "selected_slots": 1,
+      "injected_faults": 0,
+      "D_covered": 0,
+      "exact_K_random_expected_covered": 0.0
+    },
+    {
+      "task": "T03",
+      "seed": 23,
+      "original_slots": 3,
+      "selected_slots": 1,
+      "injected_faults": 1,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.3333333333333333
+    },
+    {
+      "task": "T04",
+      "seed": 7,
+      "original_slots": 4,
+      "selected_slots": 2,
+      "injected_faults": 1,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.5
+    },
+    {
+      "task": "T04",
+      "seed": 12,
+      "original_slots": 4,
+      "selected_slots": 1,
+      "injected_faults": 0,
+      "D_covered": 0,
+      "exact_K_random_expected_covered": 0.0
+    },
+    {
+      "task": "T04",
+      "seed": 23,
+      "original_slots": 4,
+      "selected_slots": 1,
+      "injected_faults": 1,
+      "D_covered": 0,
+      "exact_K_random_expected_covered": 0.25
+    },
+    {
+      "task": "T05",
+      "seed": 7,
+      "original_slots": 6,
+      "selected_slots": 3,
+      "injected_faults": 4,
+      "D_covered": 3,
+      "exact_K_random_expected_covered": 2.0
+    },
+    {
+      "task": "T05",
+      "seed": 12,
+      "original_slots": 5,
+      "selected_slots": 1,
+      "injected_faults": 1,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.2
+    },
+    {
+      "task": "T05",
+      "seed": 23,
+      "original_slots": 3,
+      "selected_slots": 0,
+      "injected_faults": 0,
+      "D_covered": 0,
+      "exact_K_random_expected_covered": 0.0
+    },
+    {
+      "task": "T06",
+      "seed": 7,
+      "original_slots": 9,
+      "selected_slots": 4,
+      "injected_faults": 1,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.4444444444444444
+    },
+    {
+      "task": "T06",
+      "seed": 12,
+      "original_slots": 9,
+      "selected_slots": 3,
+      "injected_faults": 0,
+      "D_covered": 0,
+      "exact_K_random_expected_covered": 0.0
+    },
+    {
+      "task": "T06",
+      "seed": 23,
+      "original_slots": 10,
+      "selected_slots": 3,
+      "injected_faults": 1,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.3
+    },
+    {
+      "task": "T07",
+      "seed": 7,
+      "original_slots": 8,
+      "selected_slots": 5,
+      "injected_faults": 2,
+      "D_covered": 2,
+      "exact_K_random_expected_covered": 1.25
+    },
+    {
+      "task": "T07",
+      "seed": 12,
+      "original_slots": 8,
+      "selected_slots": 3,
+      "injected_faults": 0,
+      "D_covered": 0,
+      "exact_K_random_expected_covered": 0.0
+    },
+    {
+      "task": "T07",
+      "seed": 23,
+      "original_slots": 9,
+      "selected_slots": 3,
+      "injected_faults": 1,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.3333333333333333
+    },
+    {
+      "task": "T08",
+      "seed": 7,
+      "original_slots": 10,
+      "selected_slots": 6,
+      "injected_faults": 4,
+      "D_covered": 4,
+      "exact_K_random_expected_covered": 2.4
+    },
+    {
+      "task": "T08",
+      "seed": 12,
+      "original_slots": 9,
+      "selected_slots": 4,
+      "injected_faults": 1,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.4444444444444444
+    },
+    {
+      "task": "T08",
+      "seed": 23,
+      "original_slots": 11,
+      "selected_slots": 3,
+      "injected_faults": 2,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.5454545454545454
+    },
+    {
+      "task": "T09",
+      "seed": 7,
+      "original_slots": 12,
+      "selected_slots": 7,
+      "injected_faults": 5,
+      "D_covered": 4,
+      "exact_K_random_expected_covered": 2.9166666666666665
+    },
+    {
+      "task": "T09",
+      "seed": 12,
+      "original_slots": 13,
+      "selected_slots": 5,
+      "injected_faults": 3,
+      "D_covered": 3,
+      "exact_K_random_expected_covered": 1.1538461538461537
+    },
+    {
+      "task": "T09",
+      "seed": 23,
+      "original_slots": 11,
+      "selected_slots": 5,
+      "injected_faults": 3,
+      "D_covered": 3,
+      "exact_K_random_expected_covered": 1.3636363636363635
+    },
+    {
+      "task": "T10",
+      "seed": 7,
+      "original_slots": 10,
+      "selected_slots": 8,
+      "injected_faults": 4,
+      "D_covered": 3,
+      "exact_K_random_expected_covered": 3.2
+    },
+    {
+      "task": "T10",
+      "seed": 12,
+      "original_slots": 9,
+      "selected_slots": 4,
+      "injected_faults": 1,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.4444444444444444
+    },
+    {
+      "task": "T10",
+      "seed": 23,
+      "original_slots": 10,
+      "selected_slots": 4,
+      "injected_faults": 2,
+      "D_covered": 2,
+      "exact_K_random_expected_covered": 0.8
+    },
+    {
+      "task": "T11",
+      "seed": 7,
+      "original_slots": 10,
+      "selected_slots": 5,
+      "injected_faults": 1,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.5
+    },
+    {
+      "task": "T11",
+      "seed": 12,
+      "original_slots": 12,
+      "selected_slots": 5,
+      "injected_faults": 2,
+      "D_covered": 2,
+      "exact_K_random_expected_covered": 0.8333333333333334
+    },
+    {
+      "task": "T11",
+      "seed": 23,
+      "original_slots": 11,
+      "selected_slots": 4,
+      "injected_faults": 1,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.36363636363636365
+    },
+    {
+      "task": "T12",
+      "seed": 7,
+      "original_slots": 9,
+      "selected_slots": 4,
+      "injected_faults": 1,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.4444444444444444
+    },
+    {
+      "task": "T12",
+      "seed": 12,
+      "original_slots": 9,
+      "selected_slots": 3,
+      "injected_faults": 0,
+      "D_covered": 0,
+      "exact_K_random_expected_covered": 0.0
+    },
+    {
+      "task": "T12",
+      "seed": 23,
+      "original_slots": 9,
+      "selected_slots": 3,
+      "injected_faults": 2,
+      "D_covered": 2,
+      "exact_K_random_expected_covered": 0.6666666666666666
+    },
+    {
+      "task": "T13",
+      "seed": 7,
+      "original_slots": 7,
+      "selected_slots": 4,
+      "injected_faults": 3,
+      "D_covered": 3,
+      "exact_K_random_expected_covered": 1.7142857142857142
+    },
+    {
+      "task": "T13",
+      "seed": 12,
+      "original_slots": 6,
+      "selected_slots": 2,
+      "injected_faults": 0,
+      "D_covered": 0,
+      "exact_K_random_expected_covered": 0.0
+    },
+    {
+      "task": "T13",
+      "seed": 23,
+      "original_slots": 6,
+      "selected_slots": 2,
+      "injected_faults": 0,
+      "D_covered": 0,
+      "exact_K_random_expected_covered": 0.0
+    },
+    {
+      "task": "T14",
+      "seed": 7,
+      "original_slots": 6,
+      "selected_slots": 4,
+      "injected_faults": 1,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.6666666666666666
+    },
+    {
+      "task": "T14",
+      "seed": 12,
+      "original_slots": 8,
+      "selected_slots": 4,
+      "injected_faults": 2,
+      "D_covered": 2,
+      "exact_K_random_expected_covered": 1.0
+    },
+    {
+      "task": "T14",
+      "seed": 23,
+      "original_slots": 6,
+      "selected_slots": 3,
+      "injected_faults": 0,
+      "D_covered": 0,
+      "exact_K_random_expected_covered": 0.0
+    },
+    {
+      "task": "T15",
+      "seed": 7,
+      "original_slots": 5,
+      "selected_slots": 2,
+      "injected_faults": 3,
+      "D_covered": 2,
+      "exact_K_random_expected_covered": 1.2
+    },
+    {
+      "task": "T15",
+      "seed": 12,
+      "original_slots": 5,
+      "selected_slots": 3,
+      "injected_faults": 2,
+      "D_covered": 2,
+      "exact_K_random_expected_covered": 1.2
+    },
+    {
+      "task": "T15",
+      "seed": 23,
+      "original_slots": 3,
+      "selected_slots": 1,
+      "injected_faults": 0,
+      "D_covered": 0,
+      "exact_K_random_expected_covered": 0.0
+    },
+    {
+      "task": "T16",
+      "seed": 7,
+      "original_slots": 15,
+      "selected_slots": 6,
+      "injected_faults": 2,
+      "D_covered": 2,
+      "exact_K_random_expected_covered": 0.8
+    },
+    {
+      "task": "T16",
+      "seed": 12,
+      "original_slots": 18,
+      "selected_slots": 11,
+      "injected_faults": 4,
+      "D_covered": 4,
+      "exact_K_random_expected_covered": 2.4444444444444446
+    },
+    {
+      "task": "T16",
+      "seed": 23,
+      "original_slots": 20,
+      "selected_slots": 10,
+      "injected_faults": 2,
+      "D_covered": 2,
+      "exact_K_random_expected_covered": 1.0
+    },
+    {
+      "task": "T17",
+      "seed": 7,
+      "original_slots": 15,
+      "selected_slots": 9,
+      "injected_faults": 4,
+      "D_covered": 4,
+      "exact_K_random_expected_covered": 2.4
+    },
+    {
+      "task": "T17",
+      "seed": 12,
+      "original_slots": 19,
+      "selected_slots": 14,
+      "injected_faults": 7,
+      "D_covered": 6,
+      "exact_K_random_expected_covered": 5.157894736842105
+    },
+    {
+      "task": "T17",
+      "seed": 23,
+      "original_slots": 20,
+      "selected_slots": 10,
+      "injected_faults": 4,
+      "D_covered": 2,
+      "exact_K_random_expected_covered": 2.0
+    },
+    {
+      "task": "T18",
+      "seed": 7,
+      "original_slots": 11,
+      "selected_slots": 5,
+      "injected_faults": 1,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.45454545454545453
+    },
+    {
+      "task": "T18",
+      "seed": 12,
+      "original_slots": 12,
+      "selected_slots": 4,
+      "injected_faults": 2,
+      "D_covered": 2,
+      "exact_K_random_expected_covered": 0.6666666666666666
+    },
+    {
+      "task": "T18",
+      "seed": 23,
+      "original_slots": 16,
+      "selected_slots": 7,
+      "injected_faults": 4,
+      "D_covered": 4,
+      "exact_K_random_expected_covered": 1.75
+    },
+    {
+      "task": "T19",
+      "seed": 7,
+      "original_slots": 15,
+      "selected_slots": 6,
+      "injected_faults": 2,
+      "D_covered": 1,
+      "exact_K_random_expected_covered": 0.8
+    },
+    {
+      "task": "T19",
+      "seed": 12,
+      "original_slots": 15,
+      "selected_slots": 6,
+      "injected_faults": 4,
+      "D_covered": 3,
+      "exact_K_random_expected_covered": 1.6
+    },
+    {
+      "task": "T19",
+      "seed": 23,
+      "original_slots": 11,
+      "selected_slots": 4,
+      "injected_faults": 2,
+      "D_covered": 2,
+      "exact_K_random_expected_covered": 0.7272727272727273
+    },
+    {
+      "task": "T20",
+      "seed": 7,
+      "original_slots": 16,
+      "selected_slots": 7,
+      "injected_faults": 4,
+      "D_covered": 3,
+      "exact_K_random_expected_covered": 1.75
+    },
+    {
+      "task": "T20",
+      "seed": 12,
+      "original_slots": 17,
+      "selected_slots": 7,
+      "injected_faults": 6,
+      "D_covered": 4,
+      "exact_K_random_expected_covered": 2.4705882352941178
+    },
+    {
+      "task": "T20",
+      "seed": 23,
+      "original_slots": 15,
+      "selected_slots": 8,
+      "injected_faults": 7,
+      "D_covered": 5,
+      "exact_K_random_expected_covered": 3.7333333333333334
+    }
+  ],
+  "total_selected_slots": 267,
+  "D_covered": 106,
+  "exact_K_random_expected_covered": 61.4678269614802,
+  "mean_coverage_difference": {
+    "estimate": 0.74220288397533,
+    "ci95": [
+      0.5822678921024511,
+      0.9116283019669243
+    ]
+  },
+  "scope": "Identical B traces and exactly K selection slots;offline corruption coverage,not interactive oracle success or equal token expenditure."
+}

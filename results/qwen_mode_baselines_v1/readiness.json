@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-28",
+  "offline_tests_passed": 460,
+  "recovery_review_tests_passed": 457,
+  "new_durable_collection_tests": 3,
+  "saved_episodes_audited": 548,
+  "unique_runs": 26,
+  "complete_error_free_episodes_replayed_with_captured_inputs": 545,
+  "replan_messages_verified_at_next_agent_call": 280,
+  "replans_at_terminal_action_with_no_next_call": 0,
+  "immediately_followed_by_creation_after_write_warning": 9,
+  "hidden_state_leaks_detected": 0,
+  "warning_delivery_mismatches": 0,
+  "reference_negative_empty_controls_passed": true,
+  "production_behavior_changed": false,
+  "finding": "No recovery-delivery defect detected by the code review, offline checks and captured-input replays. Warnings and observed retry evidence reach the acting model. Recorded task failures include selection misses, verifier misses, ignored or incorrect agent recovery, and bounded-resource errors.",
+  "limits": "These checks do not prove every possible implementation behaviour correct or that the model understood all delivered evidence. Source-level delivery does not prove that a backend retained every earlier token at the context boundary. Keep resource warnings and full traces visible.",
+  "freeze_decision": "Retain production prompts, policies, task rules, recovery semantics, fault injection and deterministic oracle. Freeze equal8192 context and4096 output allowances with all20 tasks, four policies and three fault seeds for each model/mode."
+}

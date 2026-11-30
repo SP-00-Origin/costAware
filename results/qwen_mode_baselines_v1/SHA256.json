@@ -1,0 +1,23 @@
+{
+  "comparison.json": "a6762e764c8b1068b7f76b70908a2af54126edc8378252d957dfd761a5ad3774",
+  "comparison_report.md": "0164fb437a80c6457896aec822a2d46bf2d07c589ec14201a4b86529641715f6",
+  "dashboard.html": "136587d24a138eaa898ab5b9ca5c8b859fea35fe3c740db4b8c051be56e24957",
+  "frozen_baselines.zip": "7d687f51e827dfc66b3eb3832a6ba8bf063221d4533490dc63ce89500b37eaa2",
+  "manifest.json": "7326242822fdf542d76e41e6a316bc9202ac81efd93be3f0733ceeff3bae50cd",
+  "protocol.json": "4e5e643b3d7035fcabef1216c72812a53226961c670325b8001b4c6919013a59",
+  "readiness.json": "dccfa8c0e3ad6e83082a91280bb3a283233746df6abe3a818cde7792e1fe6dfb",
+  "nonthinking/audit.json": "047fddd7338cbef7ee226fcd4acc429bb21eefeabb8d5d36818ee56635839358",
+  "nonthinking/collection_report.md": "d93fb4849919e29d9cef77c9fdefcfae658a76a6cd5be52f2bc621de6424fd40",
+  "nonthinking/dashboard.html": "92cfe7c0cce7fc406d078b858ee7c8d4bfa97248e847f173a4ead6622abc9df4",
+  "nonthinking/episode_index.csv": "9f5da170ab3798d18395402da819c5871fc5e35e375157ea3012a51d993eee23",
+  "nonthinking/episode_review.md": "bf2fbe2ff3042ff0d6bff65d2e9027492510d40b01dba509e0dc8d9c7319ad21",
+  "nonthinking/paired.json": "f7b24b82507a146b06e304c81aa79cbc53cf275ef94edbd128779419f09912e6",
+  "nonthinking/summary.json": "8c8987602bf21675cf87e07d500729c813038f82e80039aa8d2cf0695c30f02f",
+  "thinking/audit.json": "02696f271175ac99d7c0d9c4e1e6afe8ff6a1ae7d694d2356c978d8c682ac4f1",
+  "thinking/collection_report.md": "0fbe944cc27f10c9553892f8c75b1b48b145d1b68fcd67f4d19b7a63441f19a6",
+  "thinking/dashboard.html": "92cdad198d09f605516e01fc764715345e30c75e036ed7fb9f774a9ae4c898a9",
+  "thinking/episode_index.csv": "ccd80d3fd1108b05ab836464d386ed6430df13f659b05c552ac828b3058b99e3",
+  "thinking/episode_review.md": "c22374b7a1b2d899742f4d888c472fb8f99c4a084c24cca5908ea7a33e3f64d9",
+  "thinking/paired.json": "00dfa53f6cf2098e8ba61a9aa6efb18b7b4fa86068c26d555a87798ba6538735",
+  "thinking/summary.json": "38e615555eae0d184afe3befb226c7df9fb1e2e4d5dc7cf90b6800b10cf32225"
+}

@@ -1,0 +1,21 @@
+{
+  "categories": [
+    "OFF",
+    "ON"
+  ],
+  "series": {
+    "Agent": [
+      150.436,
+      160.491
+    ],
+    "Verifier": [
+      0.0,
+      46.231
+    ],
+    "User simulator": [
+      15.623,
+      17.569
+    ]
+  },
+  "ylabel": "Tokens thousands"
+}

@@ -1,0 +1,7 @@
+﻿{
+    "observed":  "2026-12-01",
+    "gpu_inventory":  "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 610.91",
+    "cpu":  "13th Gen Intel(R) Core(TM) i7-13620H",
+    "purpose":  "Postcollection hardware inventory;not an assertion of unchanged historical driver versions",
+    "ram_bytes":  16802746368
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "mode": "nonthinking",
+    "variant": "D",
+    "passed": 2,
+    "planned": 4,
+    "verifier_tokens": 26458,
+    "total_tokens": 138998.0,
+    "errors": 0,
+    "verifier_errors": 0
+  },
+  {
+    "mode": "nonthinking",
+    "variant": "no_risk",
+    "passed": 2,
+    "planned": 4,
+    "verifier_tokens": 10072,
+    "total_tokens": 129020.0,
+    "errors": 0,
+    "verifier_errors": 0
+  },
+  {
+    "mode": "nonthinking",
+    "variant": "no_schema",
+    "passed": 3,
+    "planned": 4,
+    "verifier_tokens": 27380,
+    "total_tokens": 166419.0,
+    "errors": 0,
+    "verifier_errors": 0
+  },
+  {
+    "mode": "nonthinking",
+    "variant": "no_confidence",
+    "passed": 2,
+    "planned": 4,
+    "verifier_tokens": 26463,
+    "total_tokens": 139027.0,
+    "errors": 0,
+    "verifier_errors": 0
+  },
+  {
+    "mode": "nonthinking",
+    "variant": "random_rate_matched",
+    "passed": 2,
+    "planned": 4,
+    "verifier_tokens": 21376,
+    "total_tokens": 132079.0,
+    "errors": 0,
+    "verifier_errors": 0
+  },
+  {
+    "mode": "thinking",
+    "variant": "D",
+    "passed": 3,
+    "planned": 4,
+    "verifier_tokens": 47008,
+    "total_tokens": 204919.0,
+    "errors": 0,
+    "verifier_errors": 0
+  },
+  {
+    "mode": "thinking",
+    "variant": "no_risk",
+    "passed": 3,
+    "planned": 4,
+    "verifier_tokens": 24885,
+    "total_tokens": 195345.0,
+    "errors": 0,
+    "verifier_errors": 0
+  },
+  {
+    "mode": "thinking",
+    "variant": "no_schema",
+    "passed": 4,
+    "planned": 4,
+    "verifier_tokens": 28092,
+    "total_tokens": 167848.0,
+    "errors": 0,
+    "verifier_errors": 0
+  },
+  {
+    "mode": "thinking",
+    "variant": "no_confidence",
+    "passed": 3,
+    "planned": 4,
+    "verifier_tokens": 46082,
+    "total_tokens": 187508.0,
+    "errors": 0,
+    "verifier_errors": 0
+  },
+  {
+    "mode": "thinking",
+    "variant": "random_rate_matched",
+    "passed": 3,
+    "planned": 4,
+    "verifier_tokens": 50129,
+    "total_tokens": 247885.0,
+    "errors": 0,
+    "verifier_errors": 0
+  }
+]

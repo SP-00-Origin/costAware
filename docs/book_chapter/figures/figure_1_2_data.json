@@ -1,0 +1,30 @@
+{
+  "categories": [
+    "B",
+    "C",
+    "D"
+  ],
+  "series": {
+    "Qwen off": [
+      902.223,
+      317.272,
+      488.715
+    ],
+    "Qwen on": [
+      1433.175,
+      471.706,
+      582.857
+    ],
+    "Nemotron off": [
+      878.324,
+      320.565,
+      610.406
+    ],
+    "Nemotron on": [
+      737.273,
+      328.632,
+      361.97
+    ]
+  },
+  "ylabel": "Verifier tokens thousands"
+}

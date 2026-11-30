@@ -1,0 +1,22 @@
+{
+  "audit_source.py": "ea8555f6996690c881c611b2919fb23fb70de603e5141419bc57516be188cf96",
+  "bibliography_check.json": "5f990c633b7620766ab3f83220d06debd3c11068bcbe8ac7ab118ec9d277b4df",
+  "chapter_manifest.json": "2e75278f85a03ed1b15e806f14accf4208f535fae12fe35f6314bfe4bc6f6b2c",
+  "chapter_structural_audit.json": "040ef0291114ddf7bb8a87c1c154769cf098ec855d88ae926957649e34ca7a2f",
+  "claim_evidence.json": "7a174ffef2d93f6f01209251c5877e9cd74eca6bc4dcc13ae5e69612a1f72ad1",
+  "document_requirements.txt": "f5c3fd569b8b995fccf104e50ce7892e83dc0b9c1e2f640131fc4488fa062e00",
+  "episode_failures.csv": "728a04977305474ba07c0691227b184a96b12ed81de7ea6d9949ad9f852f894b",
+  "evidence_inventory.json": "1bee5dd02d812480ced573e151913aee4e83968212e3d8d56fdfc8d8dc3abfa2",
+  "failure_taxonomy.json": "7915ee8feb0bd65425c9a25a5c8e73c137be5100c9bcbfaaa48f486533878bb6",
+  "final_checks.json": "8c89f3f836637384b092fb044d6cd26b65aacd9e4d8b96c0ad40d4b16098f606",
+  "hardware.json": "7cfb046c3f13b746d04ceeabca7f1a6b49cee514fba7bc1551f5980db624a566",
+  "hypothesis_assessment.json": "8dfcd9bc319584c587f26cd09ac670f278c4e2365ad32577b1e140805ed7c7b4",
+  "native_requirements.txt": "3a204119cfda5373b0a698e5184074454e0509d53b04eb749d1bb6addc9e0c62",
+  "phase_coverage.json": "22c77c8c3b57f977832e67cdf13ea19f4345f1a2a20a0e2e88f1f13310013674",
+  "README.md": "9457a05c5ee5188dd0075268d74a3e21f63d7fe7f4306e1caf44f9972ceda5ea",
+  "reproduction.json": "49f736191be005011a1c63338e53c1045d1a1a37d6c175ba1b09360cee673d8c",
+  "REPRODUCTION.md": "fa7edca766e8693fd5c9034f1898a9b9257440b9a4c475ab6854d0d50969f183",
+  "review_record.json": "90c9e81b9e006101716f8faa94a84cca0d37d78b99d626f237cbc787656ef31e",
+  "scripted_reproduction.zip": "34b106c166519a01b040c665150d912f0adbadbf679490b4db8bf1b13c8e17db",
+  "task_inventory.json": "e355f7d441cc947de436bb5a944c041f51fd7da55ad3953ab810ce4b54118c2e"
+}

@@ -1,0 +1,150 @@
+{
+  "protocol_sha256": "4e5e643b3d7035fcabef1216c72812a53226961c670325b8001b4c6919013a59",
+  "study": "D:\\costAware\\output\\qwen_mode_baselines_v1_2bf05dc9e50d459d90ee780a0bc30342",
+  "run_ids": {
+    "nonthinking": "ce653999e8b44536b782ab391943e688",
+    "thinking": "bdf7b8cb0d0f4f8e893f6b2285a4f9e9"
+  },
+  "paired_thinking_minus_nonthinking": {
+    "A": {
+      "success": {
+        "estimate": 0.16666666666666666,
+        "ci95": [
+          0.03333333333333333,
+          0.3
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "total_tokens": {
+        "estimate": 3587.366666666667,
+        "ci95": [
+          -361.97999999999996,
+          8258.125833333332
+        ]
+      },
+      "seconds": {
+        "estimate": 168.28951666666669,
+        "ci95": [
+          122.41409166666669,
+          221.11170875000005
+        ]
+      }
+    },
+    "B": {
+      "success": {
+        "estimate": 0.26666666666666666,
+        "ci95": [
+          0.11666666666666667,
+          0.43333333333333335
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 8849.2,
+        "ci95": [
+          6216.474166666667,
+          11725.807916666663
+        ]
+      },
+      "total_tokens": {
+        "estimate": 13421.8,
+        "ci95": [
+          7465.529583333333,
+          19840.89583333333
+        ]
+      },
+      "seconds": {
+        "estimate": 341.3542333333334,
+        "ci95": [
+          260.44836875,
+          430.3123387499998
+        ]
+      }
+    },
+    "C": {
+      "success": {
+        "estimate": 0.1,
+        "ci95": [
+          -0.016666666666666666,
+          0.23333333333333334
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 2573.9,
+        "ci95": [
+          1387.4158333333335,
+          3692.6662499999998
+        ]
+      },
+      "total_tokens": {
+        "estimate": 4607.366666666667,
+        "ci95": [
+          -103.21416666666661,
+          9253.778333333328
+        ]
+      },
+      "seconds": {
+        "estimate": 220.42891666666668,
+        "ci95": [
+          161.68707666666668,
+          289.88663541666676
+        ]
+      }
+    },
+    "D": {
+      "success": {
+        "estimate": 0.21666666666666667,
+        "ci95": [
+          0.08333333333333333,
+          0.38333333333333336
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 1569.0333333333333,
+        "ci95": [
+          687.3454166666667,
+          2564.0749999999994
+        ]
+      },
+      "total_tokens": {
+        "estimate": 1675.6666666666667,
+        "ci95": [
+          -2267.1008333333334,
+          5543.702916666664
+        ]
+      },
+      "seconds": {
+        "estimate": 206.1393666666666,
+        "ci95": [
+          151.2014854166667,
+          265.62002124999987
+        ]
+      }
+    }
+  },
+  "telemetry": {
+    "nonthinking": {
+      "finished_requests": 3767,
+      "request_errors": 0,
+      "length_stops": 0,
+      "near_context_requests": 0,
+      "repeated_administrative_attempts": []
+    },
+    "thinking": {
+      "finished_requests": 3478,
+      "request_errors": 0,
+      "length_stops": 19,
+      "near_context_requests": 9,
+      "repeated_administrative_attempts": [
+        "episode-0071",
+        "episode-0135",
+        "episode-0198"
+      ]
+    }
+  }
+}

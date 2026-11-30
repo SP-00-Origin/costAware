@@ -1,0 +1,35 @@
+{
+  "phase": 10,
+  "provider": "ollama",
+  "model": "qwen3:8b",
+  "verifier_model": "qwen3:8b",
+  "vendor_rule": "qualified",
+  "tasks": [
+    "T03",
+    "T05",
+    "T16",
+    "T18"
+  ],
+  "policies": [
+    "D"
+  ],
+  "seeds": [
+    7
+  ],
+  "fault_rate": 0.25,
+  "max_steps": 30,
+  "policy_config": {
+    "interval": 3,
+    "confidence_threshold": 0.6
+  },
+  "model_options": {
+    "context_length": 8192,
+    "agent_max_tokens": 4096,
+    "verifier_max_tokens": 4096,
+    "temperature": 0.0,
+    "model_seed": 7,
+    "thinking": false,
+    "timeout_s": 600
+  },
+  "max_total_tokens": null
+}

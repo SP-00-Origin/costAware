@@ -1,0 +1,23 @@
+{
+  "comparison.json": "79e8a3e62bb4a8f378917612df916d5df609db36f835ffa87038aa20107b0ab0",
+  "comparison_report.md": "930bcda902f8cb8900c14cbea86eaf91ef06b23ce4e15376aa2ba30747f36cc6",
+  "dashboard.html": "136587d24a138eaa898ab5b9ca5c8b859fea35fe3c740db4b8c051be56e24957",
+  "frozen_baselines.zip": "de2d37ba9de27b3d4f2ba6d20f5bcf2ba0bd118f99f5028b30418f1ae06419f6",
+  "manifest.json": "99bea3eaf51465778e0f02dc598f8fa6190e27c4b1383bf01cb4f70075af7177",
+  "protocol.json": "4e5e643b3d7035fcabef1216c72812a53226961c670325b8001b4c6919013a59",
+  "readiness.json": "dccfa8c0e3ad6e83082a91280bb3a283233746df6abe3a818cde7792e1fe6dfb",
+  "nonthinking/audit.json": "c2779c75d8db05e98a0f38092552c8ef836eda0980f9874e0238d89a5349cd93",
+  "nonthinking/collection_report.md": "2b4034d604651ea3724823bfb252493d56b1f6a2ad2be657b11c0e8553921365",
+  "nonthinking/dashboard.html": "b43587a4d6792d0d21c95a129bc8827b5d0fa97a6e45c8128d5e392c76e21522",
+  "nonthinking/episode_index.csv": "a90afbf3e925f3907312f2712ec8316f5eb0e5ef759408367c4444d41fba097d",
+  "nonthinking/episode_review.md": "cf5ad45685bd92e6bdaa80c73b843e8e65b89b0f2077c779110a08a917feaa56",
+  "nonthinking/paired.json": "0f152786776f9ed7137af2403a10ad7210a03dba46f8720bff929a790b40c5a8",
+  "nonthinking/summary.json": "4dbe3de2cc6639b0670bdb6efe5e468a7c98f4ee125e026e612111af7c2a9dfa",
+  "thinking/audit.json": "6cee820184e4140efc0ef5ead0240bd76d41cd49dc18041dee26ca10dd823dd5",
+  "thinking/collection_report.md": "69610482ea6d750834776131b9d3b0840164584e31ce540c6684bf726e2e5541",
+  "thinking/dashboard.html": "e5928dd6fcc954991757ec5ea64b898eda09dd5d1992e0c42ca5aaa58f259ee0",
+  "thinking/episode_index.csv": "b7e90e3aaeb4aaa26cde0bb5f3660a91a5fb068ae56687316497386747e41220",
+  "thinking/episode_review.md": "bf5542aae307cb49a664131fb70f4f43d3d75ff25b403bad771dc06f955b137f",
+  "thinking/paired.json": "10b079f23431e8d27c0b5b1419de2095995c84d2ef39ef174104e45570d9eac5",
+  "thinking/summary.json": "c7d0be9a4ce58d9df41dbdb7a462eab80c887da75a0e3f6f334c6464e512db83"
+}

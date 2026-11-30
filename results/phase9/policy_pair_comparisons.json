@@ -1,0 +1,626 @@
+[
+  {
+    "model": "qwen3:8b",
+    "mode": "nonthinking",
+    "comparison": "D minus A",
+    "planned_pairs": 60,
+    "totals": {
+      "D": {
+        "success": 38.0,
+        "verifier_tokens": 488715,
+        "total_tokens": 2474499,
+        "seconds": 1156.002
+      },
+      "A": {
+        "success": 33.0,
+        "verifier_tokens": 0,
+        "total_tokens": 1787501,
+        "seconds": 654.1129999999998
+      }
+    },
+    "paired": {
+      "success": {
+        "estimate": 0.08333333333333333,
+        "ci95": [
+          -0.08333333333333333,
+          0.26666666666666666
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 8145.25,
+        "ci95": [
+          5606.144166666667,
+          11028.725416666663
+        ]
+      },
+      "total_tokens": {
+        "estimate": 11449.966666666667,
+        "ci95": [
+          5839.325000000001,
+          18328.575
+        ]
+      },
+      "seconds": {
+        "estimate": 8.364816666666664,
+        "ci95": [
+          5.500542499999999,
+          11.780144999999996
+        ]
+      }
+    },
+    "verifier_token_saving": null,
+    "total_token_saving": -0.38433433044233256
+  },
+  {
+    "model": "qwen3:8b",
+    "mode": "nonthinking",
+    "comparison": "D minus B",
+    "planned_pairs": 60,
+    "totals": {
+      "D": {
+        "success": 38.0,
+        "verifier_tokens": 488715,
+        "total_tokens": 2474499,
+        "seconds": 1156.002
+      },
+      "B": {
+        "success": 37.0,
+        "verifier_tokens": 902223,
+        "total_tokens": 2911617,
+        "seconds": 1657.7150000000001
+      }
+    },
+    "paired": {
+      "success": {
+        "estimate": 0.016666666666666666,
+        "ci95": [
+          0.0,
+          0.05
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": -6891.8,
+        "ci95": [
+          -8920.643333333333,
+          -5148.784583333334
+        ]
+      },
+      "total_tokens": {
+        "estimate": -7285.3,
+        "ci95": [
+          -9313.686666666666,
+          -5468.843333333334
+        ]
+      },
+      "seconds": {
+        "estimate": -8.361883333333335,
+        "ci95": [
+          -10.538957083333335,
+          -6.439028333333334
+        ]
+      }
+    },
+    "verifier_token_saving": 0.45832127977229575,
+    "total_token_saving": 0.1501289489654718
+  },
+  {
+    "model": "qwen3:8b",
+    "mode": "nonthinking",
+    "comparison": "D minus C",
+    "planned_pairs": 60,
+    "totals": {
+      "D": {
+        "success": 38.0,
+        "verifier_tokens": 488715,
+        "total_tokens": 2474499,
+        "seconds": 1156.002
+      },
+      "C": {
+        "success": 36.0,
+        "verifier_tokens": 317272,
+        "total_tokens": 2286160,
+        "seconds": 1036.8480000000002
+      }
+    },
+    "paired": {
+      "success": {
+        "estimate": 0.03333333333333333,
+        "ci95": [
+          -0.11666666666666667,
+          0.16666666666666666
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 2857.383333333333,
+        "ci95": [
+          1597.9508333333333,
+          4378.281666666665
+        ]
+      },
+      "total_tokens": {
+        "estimate": 3138.983333333333,
+        "ci95": [
+          -276.11375,
+          6585.052916666663
+        ]
+      },
+      "seconds": {
+        "estimate": 1.9858999999999996,
+        "ci95": [
+          0.603863333333333,
+          3.4081791666666676
+        ]
+      }
+    },
+    "verifier_token_saving": -0.5403659951082982,
+    "total_token_saving": -0.08238224796164739
+  },
+  {
+    "model": "qwen3:8b",
+    "mode": "thinking",
+    "comparison": "D minus A",
+    "planned_pairs": 60,
+    "totals": {
+      "D": {
+        "success": 51.0,
+        "verifier_tokens": 582857,
+        "total_tokens": 2575039,
+        "seconds": 13524.364000000001
+      },
+      "A": {
+        "success": 43.0,
+        "verifier_tokens": 0,
+        "total_tokens": 2002743,
+        "seconds": 10751.483999999999
+      }
+    },
+    "paired": {
+      "success": {
+        "estimate": 0.13333333333333333,
+        "ci95": [
+          0.016666666666666666,
+          0.25
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 9714.283333333333,
+        "ci95": [
+          6795.99875,
+          12960.4675
+        ]
+      },
+      "total_tokens": {
+        "estimate": 9538.266666666666,
+        "ci95": [
+          5833.215416666667,
+          13069.850833333332
+        ]
+      },
+      "seconds": {
+        "estimate": 46.21466666666666,
+        "ci95": [
+          20.575384166666666,
+          71.16786666666665
+        ]
+      }
+    },
+    "verifier_token_saving": null,
+    "total_token_saving": -0.28575608552869736
+  },
+  {
+    "model": "qwen3:8b",
+    "mode": "thinking",
+    "comparison": "D minus B",
+    "planned_pairs": 60,
+    "totals": {
+      "D": {
+        "success": 51.0,
+        "verifier_tokens": 582857,
+        "total_tokens": 2575039,
+        "seconds": 13524.364000000001
+      },
+      "B": {
+        "success": 53.0,
+        "verifier_tokens": 1433175,
+        "total_tokens": 3716925,
+        "seconds": 22138.969
+      }
+    },
+    "paired": {
+      "success": {
+        "estimate": -0.03333333333333333,
+        "ci95": [
+          -0.11666666666666667,
+          0.06666666666666667
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": -14171.966666666667,
+        "ci95": [
+          -18287.182500000003,
+          -10496.747916666667
+        ]
+      },
+      "total_tokens": {
+        "estimate": -19031.433333333334,
+        "ci95": [
+          -25479.66416666667,
+          -13467.679583333338
+        ]
+      },
+      "seconds": {
+        "estimate": -143.57675,
+        "ci95": [
+          -188.55662333333336,
+          -104.07426416666671
+        ]
+      }
+    },
+    "verifier_token_saving": 0.5933106564097197,
+    "total_token_saving": 0.3072125480067529
+  },
+  {
+    "model": "qwen3:8b",
+    "mode": "thinking",
+    "comparison": "D minus C",
+    "planned_pairs": 60,
+    "totals": {
+      "D": {
+        "success": 51.0,
+        "verifier_tokens": 582857,
+        "total_tokens": 2575039,
+        "seconds": 13524.364000000001
+      },
+      "C": {
+        "success": 42.0,
+        "verifier_tokens": 471706,
+        "total_tokens": 2562602,
+        "seconds": 14262.583000000002
+      }
+    },
+    "paired": {
+      "success": {
+        "estimate": 0.15,
+        "ci95": [
+          0.03333333333333333,
+          0.26666666666666666
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 1852.5166666666667,
+        "ci95": [
+          601.3974999999999,
+          3213.0629166666663
+        ]
+      },
+      "total_tokens": {
+        "estimate": 207.28333333333333,
+        "ci95": [
+          -2405.835,
+          2977.229999999998
+        ]
+      },
+      "seconds": {
+        "estimate": -12.303649999999998,
+        "ci95": [
+          -31.92198375000001,
+          9.10582249999999
+        ]
+      }
+    },
+    "verifier_token_saving": -0.23563618016306775,
+    "total_token_saving": -0.004853270230804396
+  },
+  {
+    "model": "nemotron-3-nano:4b",
+    "mode": "nonthinking",
+    "comparison": "D minus A",
+    "planned_pairs": 60,
+    "totals": {
+      "D": {
+        "success": 0.0,
+        "verifier_tokens": 610406,
+        "total_tokens": 3422414,
+        "seconds": 1071.6549999999997
+      },
+      "A": {
+        "success": 0.0,
+        "verifier_tokens": 0,
+        "total_tokens": 3570519,
+        "seconds": 831.0409999999999
+      }
+    },
+    "paired": {
+      "success": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 10173.433333333332,
+        "ci95": [
+          6883.72625,
+          14261.377916666665
+        ]
+      },
+      "total_tokens": {
+        "estimate": -2468.4166666666665,
+        "ci95": [
+          -19170.86625,
+          15956.312916666644
+        ]
+      },
+      "seconds": {
+        "estimate": 4.010233333333335,
+        "ci95": [
+          -0.6094037499999994,
+          9.365824583333332
+        ]
+      }
+    },
+    "verifier_token_saving": null,
+    "total_token_saving": 0.0414799641172614
+  },
+  {
+    "model": "nemotron-3-nano:4b",
+    "mode": "nonthinking",
+    "comparison": "D minus B",
+    "planned_pairs": 60,
+    "totals": {
+      "D": {
+        "success": 0.0,
+        "verifier_tokens": 610406,
+        "total_tokens": 3422414,
+        "seconds": 1071.6549999999997
+      },
+      "B": {
+        "success": 0.0,
+        "verifier_tokens": 878324,
+        "total_tokens": 3375145,
+        "seconds": 1209.5179999999998
+      }
+    },
+    "paired": {
+      "success": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": -4465.3,
+        "ci95": [
+          -9181.391666666666,
+          -150.44875000000246
+        ]
+      },
+      "total_tokens": {
+        "estimate": 787.8166666666667,
+        "ci95": [
+          -10541.294583333332,
+          15634.924166666651
+        ]
+      },
+      "seconds": {
+        "estimate": -2.297716666666666,
+        "ci95": [
+          -6.3115912499999975,
+          2.317785416666662
+        ]
+      }
+    },
+    "verifier_token_saving": 0.3050332223644122,
+    "total_token_saving": -0.014005027932133318
+  },
+  {
+    "model": "nemotron-3-nano:4b",
+    "mode": "nonthinking",
+    "comparison": "D minus C",
+    "planned_pairs": 60,
+    "totals": {
+      "D": {
+        "success": 0.0,
+        "verifier_tokens": 610406,
+        "total_tokens": 3422414,
+        "seconds": 1071.6549999999997
+      },
+      "C": {
+        "success": 0.0,
+        "verifier_tokens": 320565,
+        "total_tokens": 3014852,
+        "seconds": 857.7760000000003
+      }
+    },
+    "paired": {
+      "success": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 4830.683333333333,
+        "ci95": [
+          2167.76,
+          8161.259166666667
+        ]
+      },
+      "total_tokens": {
+        "estimate": 6792.7,
+        "ci95": [
+          -6697.2458333333325,
+          23215.814999999988
+        ]
+      },
+      "seconds": {
+        "estimate": 3.564650000000001,
+        "ci95": [
+          -0.16325041666666676,
+          8.31648583333333
+        ]
+      }
+    },
+    "verifier_token_saving": -0.904156723285449,
+    "total_token_saving": -0.13518474538716996
+  },
+  {
+    "model": "nemotron-3-nano:4b",
+    "mode": "thinking",
+    "comparison": "D minus A",
+    "planned_pairs": 60,
+    "totals": {
+      "D": {
+        "success": 12.0,
+        "verifier_tokens": 361970,
+        "total_tokens": 2267889,
+        "seconds": 3605.941
+      },
+      "A": {
+        "success": 9.0,
+        "verifier_tokens": 0,
+        "total_tokens": 2020488,
+        "seconds": 2734.8709999999996
+      }
+    },
+    "paired": {
+      "success": {
+        "estimate": 0.05,
+        "ci95": [
+          -0.06666666666666667,
+          0.16666666666666666
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 6032.833333333333,
+        "ci95": [
+          4394.448333333334,
+          7788.258333333331
+        ]
+      },
+      "total_tokens": {
+        "estimate": 4123.35,
+        "ci95": [
+          -2988.846666666667,
+          11119.817916666665
+        ]
+      },
+      "seconds": {
+        "estimate": 14.51783333333333,
+        "ci95": [
+          1.5839962500000002,
+          27.32399833333333
+        ]
+      }
+    },
+    "verifier_token_saving": null,
+    "total_token_saving": -0.122446161521375
+  },
+  {
+    "model": "nemotron-3-nano:4b",
+    "mode": "thinking",
+    "comparison": "D minus B",
+    "planned_pairs": 60,
+    "totals": {
+      "D": {
+        "success": 12.0,
+        "verifier_tokens": 361970,
+        "total_tokens": 2267889,
+        "seconds": 3605.941
+      },
+      "B": {
+        "success": 14.0,
+        "verifier_tokens": 737273,
+        "total_tokens": 2658012,
+        "seconds": 4810.5650000000005
+      }
+    },
+    "paired": {
+      "success": {
+        "estimate": -0.03333333333333333,
+        "ci95": [
+          -0.15041666666666664,
+          0.08333333333333333
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": -6255.05,
+        "ci95": [
+          -8783.667083333332,
+          -3749.1879166666713
+        ]
+      },
+      "total_tokens": {
+        "estimate": -6502.05,
+        "ci95": [
+          -15329.044999999998,
+          1984.3154166666563
+        ]
+      },
+      "seconds": {
+        "estimate": -20.077066666666674,
+        "ci95": [
+          -45.91882125,
+          3.5462045833333082
+        ]
+      }
+    },
+    "verifier_token_saving": 0.5090421051632164,
+    "total_token_saving": 0.14677247506783264
+  },
+  {
+    "model": "nemotron-3-nano:4b",
+    "mode": "thinking",
+    "comparison": "D minus C",
+    "planned_pairs": 60,
+    "totals": {
+      "D": {
+        "success": 12.0,
+        "verifier_tokens": 361970,
+        "total_tokens": 2267889,
+        "seconds": 3605.941
+      },
+      "C": {
+        "success": 10.0,
+        "verifier_tokens": 328632,
+        "total_tokens": 2464926,
+        "seconds": 4238.359
+      }
+    },
+    "paired": {
+      "success": {
+        "estimate": 0.03333333333333333,
+        "ci95": [
+          -0.05,
+          0.13333333333333333
+        ]
+      },
+      "verifier_tokens": {
+        "estimate": 555.6333333333333,
+        "ci95": [
+          -1392.4254166666667,
+          2646.2316666666666
+        ]
+      },
+      "total_tokens": {
+        "estimate": -3283.95,
+        "ci95": [
+          -14997.966666666667,
+          7777.06458333333
+        ]
+      },
+      "seconds": {
+        "estimate": -10.540299999999998,
+        "ci95": [
+          -41.69765666666666,
+          19.718982083333312
+        ]
+      }
+    },
+    "verifier_token_saving": -0.10144477713673661,
+    "total_token_saving": 0.07993627394899483
+  }
+]

@@ -1,0 +1,456 @@
+[
+  {
+    "id": 1,
+    "authors": "S. Yao et al.",
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "year": 2022,
+    "url": "https://arxiv.org/abs/2210.03629",
+    "kind": "paper",
+    "review": "ReAct interleaves language reasoning with actions and observations, making external interaction part of the reasoning process. It provides an important foundation for tool-using agents, but its central intervention is the reasoning-and-action pattern. Our experiment holds the agent loop fixed and changes when an additional verifier is invoked after an observed tool result. The distinction matters because improvements from a better agent prompt must not be attributed to the verification selector. We do not claim to introduce the action-observation loop.",
+    "difference": "Agent reasoning and acting versus controlled post-result verification timing.",
+    "original_id": 1
+  },
+  {
+    "id": 2,
+    "authors": "T. Schick et al.",
+    "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2302.04761",
+    "kind": "paper",
+    "review": "Toolformer learns API use through self-supervised training, including which tool to invoke, its arguments and incorporation of the returned information. costAware does not train a tool-use model or learn a selector from demonstrations. It evaluates fixed checkpoints and an explicit rule that selects verification using action risk, observable schema or sanity failures, and self-reported confidence. This reduces the training burden of the experiment, while also limiting what the selector can learn about errors that remain plausible and structurally valid.",
+    "difference": "Learned tool-use training versus an untrained,inspectable verification rule.",
+    "original_id": 2
+  },
+  {
+    "id": 3,
+    "authors": "N. Shinn et al.",
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2303.11366",
+    "kind": "paper",
+    "review": "Reflexion uses verbal feedback and episodic reflective memory to improve subsequent attempts without changing model weights. Our recovery operates inside a single task episode: a selected result can lead to a permitted reread or a concern supplied to the next agent decision. Episodes are reset, and we do not learn reusable reflections across the evaluation grid. The shared lesson is that feedback must influence later actions. Our traces additionally show that delivering a correct warning does not guarantee that the agent completes the required repair.",
+    "difference": "Cross-attempt reflective memory versus bounded recovery within a reset episode.",
+    "original_id": 3
+  },
+  {
+    "id": 4,
+    "authors": "A. Madaan et al.",
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2303.17651",
+    "kind": "paper",
+    "review": "Self-Refine iteratively generates feedback and revises an output using the same language model. Its focus is refinement of generated responses across several tasks. In our study,the separate verifier invocation uses the same checkpoint as the agent but receives only permitted observations and the current task context. It cannot inspect the simulator's true state or declare final success. Evaluation therefore separates an accepted model judgement from a correct final environment. This distinction prevents verbal agreement between generator and critic from being mistaken for verified task completion.",
+    "difference": "Iterative response refinement versus state-based evaluation of tool workflows.",
+    "original_id": 4
+  },
+  {
+    "id": 5,
+    "authors": "Z. Gou et al.",
+    "title": "CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2305.11738",
+    "kind": "paper",
+    "review": "CRITIC obtains external tool feedback to critique and revise an initial output. It motivates grounding corrections in evidence rather than relying entirely on intrinsic reconsideration. costAware asks a narrower scheduling question: which observed tool actions should incur a verifier call,and what happens after the resulting concern? It also measures the resources consumed by checks and recovery. Our findings are consistent with the importance of external evidence,but they show a further failure point: the agent can receive an accurate concern and still leave a required order missing or an invalid draft active.",
+    "difference": "Tool-grounded critique versus explicit allocation and accounting of verification calls.",
+    "original_id": 5
+  },
+  {
+    "id": 6,
+    "authors": "S. Dhuliawala et al.",
+    "title": "Chain-of-Verification Reduces Hallucination in Large Language Models",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2309.11495",
+    "kind": "paper",
+    "review": "Chain-of-Verification drafts an answer,constructs verification questions,answers them independently and then produces a revised answer. It studies factual reliability in generated text. Our check is attached to an executed action and its observed result,so the underlying action may already have changed persistent state. A broken write response cannot safely be treated like an incorrect sentence: repeating the action may create a duplicate. The contribution of our task design is to make that difference observable in both the trajectory and the final-state score.",
+    "difference": "Answer fact-checking versus post-execution checks with persistent side effects.",
+    "original_id": 6
+  },
+  {
+    "id": 7,
+    "authors": "P. Manakul,A. Liusie,and M. J. F. Gales",
+    "title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2303.08896",
+    "kind": "paper",
+    "review": "SelfCheckGPT estimates factual inconsistency by comparing multiple sampled responses without requiring a reference database. It addresses uncertainty when direct truth labels are unavailable. In our native simulator,the offline evaluator does have hidden state and injected-fault labels,but the running selector and verifier do not. We therefore measure selection coverage and verdict errors against those labels after execution. This supplies diagnostic information that a purely sampling-based check cannot provide,while avoiding the claim that synthetic fault labels capture every semantic or procedural error.",
+    "difference": "Sampling-based factuality estimates versus offline fault labels with runtime truth isolation.",
+    "original_id": 7
+  },
+  {
+    "id": 8,
+    "authors": "J. Huang et al.",
+    "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2310.01798",
+    "kind": "paper",
+    "review": "Huang and colleagues examine intrinsic self-correction and report that reconsideration without external feedback can fail to improve reasoning or can degrade it. This cautions against assuming that extra model deliberation is automatically beneficial. Our simulator permits observational rereads,but the verifier and agent remain fallible and can share model-specific weaknesses. The ablation pilot contains a valid shipping-inclusive total that a verifier questions incorrectly. We retain this behaviour as evidence about the deployed critic rather than treating every additional check as a reliability improvement.",
+    "difference": "Limits of intrinsic correction versus observed critic and recovery failures in tool execution.",
+    "original_id": 8
+  },
+  {
+    "id": 9,
+    "authors": "Y. Ruan et al.",
+    "title": "Identifying the Risks of LM Agents with an LM-Emulated Sandbox",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2309.15817",
+    "kind": "paper",
+    "review": "ToolEmu uses language models to emulate tools and evaluate safety risks across scenarios. This supports broad testing when implementing every environment would be expensive. Our native environment instead executes explicit Python state transitions and applies a deterministic final-state oracle. That choice reduces ambiguity about whether an order was created,approved or released. It also narrows domain coverage and requires hand-authored tasks. The distinction is methodological: deterministic state replay supports our within-environment attribution,but it does not make a small procurement simulator representative of all real deployments.",
+    "difference": "Language-model emulation and judgement versus executable state and deterministic scoring.",
+    "original_id": 9
+  },
+  {
+    "id": 10,
+    "authors": "X. Liu et al.",
+    "title": "AgentBench: Evaluating LLMs as Agents",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2308.03688",
+    "kind": "paper",
+    "review": "AgentBench evaluates agents across multiple interactive environments and identifies weaknesses in long-term reasoning,decision making and instruction following. Its breadth helps establish that agent capability is environment dependent. costAware concentrates on verification timing within one controllable simulator and keeps the fault mechanism,recovery and scoring fixed across policies. Our cross-model results support the need for this qualification: verification does not compensate for a checkpoint that frequently produces invalid calls or cannot complete the underlying workflow. We do not interpret the two-model comparison as a model-family ranking.",
+    "difference": "Broad capability benchmarking versus controlled verification-policy comparisons.",
+    "original_id": 10
+  },
+  {
+    "id": 11,
+    "authors": "J. Lu et al.",
+    "title": "ToolSandbox: A Stateful,Conversational,Interactive Evaluation Benchmark for LLM Tool Use Capabilities",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2408.04682",
+    "kind": "paper",
+    "review": "ToolSandbox includes stateful tools,implicit dependencies,on-policy conversations and intermediate or final milestones. Its design illustrates why isolated function-call accuracy does not establish successful agent behaviour. We similarly evaluate persistent effects,but introduce labelled observation faults and separately log selector decisions,verifier judgements and recovery. Our native goal is fixed rather than supplied through a dynamic simulated customer. The external retail pilot then makes that interaction difference visible: a correct database state can coexist with a conversation that fails to terminate within its budget.",
+    "difference": "Conversational milestone evaluation versus labelled faults and separated verification stages.",
+    "original_id": 11
+  },
+  {
+    "id": 12,
+    "authors": "E. Debenedetti et al.",
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2406.13352",
+    "kind": "paper",
+    "review": "AgentDojo evaluates agents exposed to adversarial instructions embedded in untrusted tool data. It distinguishes legitimate user tasks from attacker goals. Our observations are also treated as untrusted,but our eight fault operators primarily alter values,fields,statuses or response structure. They do not constitute an adaptive prompt-injection attack suite. The relevant comparison is the information boundary: neither an embedded instruction nor an offline truth label should become authority for the agent. We make no claim that the reported verification policy provides prompt-injection security.",
+    "difference": "Adversarial instruction attacks versus seeded observation-corruption operators.",
+    "original_id": 12
+  },
+  {
+    "id": 13,
+    "authors": "S. Yao,N. Shinn,P. Razavi,and K. Narasimhan",
+    "title": "tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2406.12045",
+    "kind": "paper",
+    "review": "The original tau-bench combines a simulated user,domain tools and policy guidelines,with outcome evaluation tied to final database state. It also studies consistency across repeated trials. Our native study borrows the importance of state-based outcomes but uses fixed synthetic goals and controlled observation corruption. The external experiment uses a pinned later implementation rather than silently treating all tau-family releases as identical. Its scores are reported separately because conversation termination,the local user simulator and the selected reward components differ from the native task protocol.",
+    "difference": "Dynamic customer interaction and consistency versus controlled native fault-policy matching.",
+    "original_id": 13
+  },
+  {
+    "id": 14,
+    "authors": "V. Barres,H. Dong,S. Ray,X. Si,and K. Narasimhan",
+    "title": "tau2-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2506.07982",
+    "kind": "paper",
+    "review": "tau2-Bench extends conversational evaluation to settings where both the agent and user can influence a shared world,including a dual-control telecom domain. This highlights coordination and user-simulator fidelity as separate sources of difficulty. Our small external pilot uses retail tasks from release v2.0.0 and does not evaluate the telecom dual-control contribution. It demonstrates that the observation-only verifier can be connected to an external tool workflow,but the local user model invents details and delays termination. Those limitations prevent a strong external reliability conclusion.",
+    "difference": "Dual-control coordination benchmark versus a narrowly scoped retail transfer pilot.",
+    "original_id": 14
+  },
+  {
+    "id": 15,
+    "authors": "L. Chen,M. Zaharia,and J. Zou",
+    "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2305.05176",
+    "kind": "paper",
+    "review": "FrugalGPT investigates cost reduction through prompt adaptation,model approximation and learned model cascades. Its central allocation decision concerns which model combination should answer a query. Our policies hold the deployed checkpoint fixed within each comparison and decide whether to obtain an additional verification invocation during a multi-step trajectory. Consequently,our local token savings are not interchangeable with FrugalGPT's API-price savings. We measure repeated input and generated tokens explicitly,and do not infer electricity consumption or monetary savings from token counts alone.",
+    "difference": "Model cascades across queries versus verifier invocation timing within trajectories.",
+    "original_id": 15
+  },
+  {
+    "id": 16,
+    "authors": "I. Ong et al.",
+    "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2406.18665",
+    "kind": "paper",
+    "review": "RouteLLM learns routers that choose between stronger and weaker models using preference information. This is relevant to the broader objective of allocating expensive computation only where it is useful. costAware does not train such a router or switch verifier strength. Its selector uses predefined signals and is evaluated with the same checkpoint in the agent and verifier roles. A future heterogeneous-verifier study would require a new protocol,including the cost and calibration of each model;it is not an outcome established by the present experiment.",
+    "difference": "Preference-trained model routing versus fixed-signal routing to an additional check.",
+    "original_id": 16
+  },
+  {
+    "id": 17,
+    "authors": "K. Zou et al.",
+    "title": "SWE-VERIFIER: Selective Verification for Cost-Efficient Coding Agents",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.30284",
+    "kind": "paper",
+    "review": "SWE-VERIFIER is close prior work: it learns a lightweight model that identifies coding-agent steps requiring candidate sampling and verification,and ranks alternative actions before execution. It directly establishes that selective verification predates this chapter. Our selector is not trained and our central fault model corrupts observations after tool execution. We evaluate bounded recovery,hidden-state scoring and resource use in a synthetic operational workflow. These differences support a distinct experimental contribution,but neither a priority claim for selective verification nor a claim to outperform SWE-VERIFIER on its coding benchmark.",
+    "difference": "Learned pre-execution coding action selection versus rule-based post-execution fault checks.",
+    "original_id": 17
+  },
+  {
+    "id": 18,
+    "authors": "Y. Zhang,F. Shen,T. Yan,and H. Zhang",
+    "title": "CASEL: Consequence-Aware Selective Execution for Reliable Long-Horizon Tool-Using Agents",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.36570",
+    "kind": "paper",
+    "review": "CASEL allocates actions among execution,verification,sandboxing,clarification,approval and abstention using failure probability,consequence,reversibility and other signals. Its reported allocation study explicitly distinguishes simulated intervention assumptions from deployment effectiveness. Our fixed D policy has a smaller decision menu: invoke the verifier or continue. We execute actual local model calls and observe whether recovery succeeds,rather than assuming that selected interventions correct the task. The simpler selector is easier to inspect,but it lacks CASEL's calibrated consequence model and should not be presented as a more complete risk-control framework.",
+    "difference": "Consequence-aware intervention routing versus binary check selection with measured recovery.",
+    "original_id": 18
+  },
+  {
+    "id": 19,
+    "authors": "A. Afoud and J. J. W. Wu",
+    "title": "VReAct: Verification as an Architectural Layer for LLM Agents: A V-Model Design,and a Pilot Study of Its Deterministic Core",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2609.31937",
+    "kind": "paper",
+    "review": "VReAct separates verification levels and uses deterministic control to enforce outcomes,with a pilot of its deterministic core. It makes termination behaviour and low-cost gates explicit research concerns. Our verifier's concerns are advisory inputs to replanning;they do not guarantee that the agent cancels an unsafe draft or completes a missing purchase. Our trace evidence therefore characterizes a weaker enforcement model and documents its failures. This difference helps explain why a correct verifier judgement can coexist with an incorrect final state without implying an oracle defect.",
+    "difference": "Enforced architectural verification versus advisory concerns and independently scored state.",
+    "original_id": 19
+  },
+  {
+    "id": 20,
+    "authors": "S. Adeli",
+    "title": "Strategic Verification for Long-Running LLM Agents",
+    "year": 2026,
+    "url": "https://www.preprints.org/manuscript/202608.2057/v2",
+    "kind": "paper",
+    "review": "Adeli's BAVAR formulates verification allocation as a resource-constrained sequential decision and considers verifier reliability,critical events and persistent memories or skills. The cited November2026 preprint also reports runtime experiments and identifies recovery as a limiting factor. This is a particularly close conceptual predecessor. Our study addresses reset,within-episode procurement workflows with fixed heuristic triggers,explicit observation faults,two quantized local deployments and a replayable state oracle. We do not implement BAVAR's asymmetric learning rewards or persistent-artifact gates. The defensible novelty is the particular controlled evidence and diagnostic protocol,not the general idea of budget-aware verification.",
+    "difference": "Adaptive verifier allocation with persistent learning gates versus fixed reset-episode diagnostics.",
+    "original_id": 20
+  },
+  {
+    "id": 21,
+    "authors": "National Institute of Standards and Technology",
+    "title": "Secure Hash Standard,FIPS PUB180-4",
+    "url": "https://doi.org/10.6028/NIST.FIPS.180-4",
+    "year": "2015",
+    "kind": "software_or_primary_documentation",
+    "original_id": 38
+  },
+  {
+    "id": 22,
+    "authors": "A. Yang et al.",
+    "title": "Qwen3 Technical Report",
+    "url": "https://arxiv.org/abs/2505.09388",
+    "year": "2025",
+    "kind": "software_or_primary_documentation",
+    "original_id": 21
+  },
+  {
+    "id": 23,
+    "authors": "NVIDIA",
+    "title": "NVIDIA Nemotron3 Nano4B model card",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 22
+  },
+  {
+    "id": 24,
+    "authors": "Ollama",
+    "title": "Thinking and local model API documentation",
+    "url": "https://docs.ollama.com/capabilities/thinking",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 23
+  },
+  {
+    "id": 25,
+    "authors": "LangChain",
+    "title": "LangGraph overview",
+    "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 24
+  },
+  {
+    "id": 26,
+    "authors": "LangChain",
+    "title": "LangChain Python documentation",
+    "url": "https://docs.langchain.com/oss/python/langchain/overview",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 25
+  },
+  {
+    "id": 27,
+    "authors": "Pydantic",
+    "title": "Pydantic documentation",
+    "url": "https://docs.pydantic.dev/latest/",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 26
+  },
+  {
+    "id": 28,
+    "authors": "Python Software Foundation",
+    "title": "Python3 documentation",
+    "url": "https://docs.python.org/3/",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 27
+  },
+  {
+    "id": 29,
+    "authors": "pytest developers",
+    "title": "pytest documentation",
+    "url": "https://docs.pytest.org/en/stable/",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 28
+  },
+  {
+    "id": 30,
+    "authors": "NumPy developers",
+    "title": "NumPy documentation",
+    "url": "https://numpy.org/doc/",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 29
+  },
+  {
+    "id": 31,
+    "authors": "Matplotlib developers",
+    "title": "Matplotlib documentation",
+    "url": "https://matplotlib.org/stable/",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 30
+  },
+  {
+    "id": 32,
+    "authors": "python-docx developers",
+    "title": "python-docx documentation",
+    "url": "https://python-docx.readthedocs.io/en/latest/",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 31
+  },
+  {
+    "id": 33,
+    "authors": "python-pptx developers",
+    "title": "python-pptx documentation",
+    "url": "https://python-pptx.readthedocs.io/en/latest/",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 32
+  },
+  {
+    "id": 34,
+    "authors": "openpyxl developers",
+    "title": "openpyxl documentation",
+    "url": "https://openpyxl.readthedocs.io/en/stable/",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 33
+  },
+  {
+    "id": 35,
+    "authors": "Conda developers",
+    "title": "Managing environments",
+    "url": "https://docs.conda.io/projects/conda/en/stable/user-guide/tasks/manage-environments.html",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 34
+  },
+  {
+    "id": 36,
+    "authors": "Git developers",
+    "title": "Git documentation",
+    "url": "https://git-scm.com/doc",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 35
+  },
+  {
+    "id": 37,
+    "authors": "Microsoft",
+    "title": "Word Document.ExportAsFixedFormat method",
+    "url": "https://learn.microsoft.com/en-us/office/vba/api/word.document.exportasfixedformat",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 41
+  },
+  {
+    "id": 38,
+    "authors": "PyMuPDF developers",
+    "title": "PyMuPDF documentation",
+    "url": "https://pymupdf.readthedocs.io/en/latest/",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 42
+  },
+  {
+    "id": 39,
+    "authors": "Groq",
+    "title": "Groq API documentation",
+    "url": "https://console.groq.com/docs/overview",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 39
+  },
+  {
+    "id": 40,
+    "authors": "Google",
+    "title": "Gemini API documentation",
+    "url": "https://ai.google.dev/gemini-api/docs",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 40
+  },
+  {
+    "id": 41,
+    "authors": "B. Efron",
+    "title": "Bootstrap Methods:Another Look at the Jackknife",
+    "url": "https://doi.org/10.1214/aos/1176344552",
+    "year": "1979",
+    "kind": "software_or_primary_documentation",
+    "original_id": 45
+  },
+  {
+    "id": 42,
+    "authors": "Sierra Research",
+    "title": "tau2-bench release v2.0.0",
+    "url": "https://github.com/sierra-research/tau2-bench/releases/tag/v2.0.0",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 36
+  },
+  {
+    "id": 43,
+    "authors": "costAware project team",
+    "title": "costAware source and frozen experiment artifacts",
+    "url": "https://github.com/SP-00-Origin/costAware",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 43
+  },
+  {
+    "id": 44,
+    "authors": "IEEE Author Center Books",
+    "title": "Book templates and original graphics guidance",
+    "url": "https://books.ieeeauthorcenter.ieee.org/prepare-your-book-manuscript/",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 37
+  },
+  {
+    "id": 45,
+    "authors": "OpenAI",
+    "title": "ChatGPT and Codex user documentation",
+    "url": "https://developers.openai.com/codex/",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 46
+  },
+  {
+    "id": 46,
+    "authors": "IEEE Author Center Books",
+    "title": "IEEE submission policies and AI-generated content disclosure",
+    "url": "https://books.ieeeauthorcenter.ieee.org/book-publishing-at-ieee/publishing-ethics/guidelines-and-policies/ieee-submission-policies/",
+    "year": "2026",
+    "kind": "software_or_primary_documentation",
+    "original_id": 44
+  }
+]
